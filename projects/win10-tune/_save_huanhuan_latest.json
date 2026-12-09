@@ -1,0 +1,2482 @@
+{
+ "yaya_progress_v1_%E6%AC%A2%E6%AC%A2": {
+  "v": "6.5",
+  "profile": {
+   "name": "欢欢",
+   "avatar": "🌱",
+   "created": 1790326072869,
+   "updated": 1790408616666
+  },
+  "levels": {
+   "exam_math": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790326421107
+   },
+   "exam_yuwen": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790329156597
+   },
+   "exam_final": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790329359908
+   },
+   "mid_daily": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790329489764
+   },
+   "paper_math": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790330206556
+   },
+   "paper_yuwen": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790334822221
+   },
+   "paper_bmath": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790339229723
+   },
+   "eng_abc": {
+    "stars": 2,
+    "done": true,
+    "lastPlay": 1790387850257
+   },
+   "eng_phonics": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790386731823
+   },
+   "eng_words": {
+    "stars": 2,
+    "done": true,
+    "lastPlay": 1790387945536
+   },
+   "eng_talk": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790388041435
+   },
+   "math_num05": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790388215433
+   },
+   "math_ordinal": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790388628301
+   },
+   "math_zero": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790388732808
+   },
+   "math_compare05": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790388801321
+   },
+   "math_add05": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790389189942
+   },
+   "math_sub05": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790390982885
+   },
+   "math_position": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790391576486
+   },
+   "math_num69": {
+    "stars": 2,
+    "done": true,
+    "lastPlay": 1790391747025
+   },
+   "math_addsub69": {
+    "stars": 2,
+    "done": true,
+    "lastPlay": 1790392251062
+   },
+   "math_lian": {
+    "stars": 2,
+    "done": true,
+    "lastPlay": 1790395170502
+   },
+   "math_shape": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790398232711
+   },
+   "hanzi_look": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790398384949
+   },
+   "hanzi_sound": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790398517802
+   },
+   "hanzi_match": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790398574321
+   },
+   "hanzi_stroke": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790398755659
+   },
+   "hanzi_antonym": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790398857412
+   },
+   "hanzi_liangci": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790398923454
+   },
+   "pinyin_listen": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790399005188
+   },
+   "pinyin_initial": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790399077627
+   },
+   "pinyin_train": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790399197977
+   },
+   "mind_unit": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790405005479
+   },
+   "mind_chain": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790408030628
+   },
+   "mind_switch": {
+    "stars": 3,
+    "done": true,
+    "lastPlay": 1790408245343
+   }
+  },
+  "moduleStats": {
+   "exam": {
+    "correct": 28,
+    "wrong": 13,
+    "recent": [
+     true,
+     true,
+     true,
+     false,
+     false
+    ]
+   },
+   "mid": {
+    "correct": 5,
+    "wrong": 0,
+    "recent": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "paper": {
+    "correct": 89,
+    "wrong": 43,
+    "recent": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "math": {
+    "correct": 95,
+    "wrong": 45,
+    "recent": [
+     true,
+     false,
+     false,
+     true,
+     true
+    ]
+   },
+   "eng": {
+    "correct": 74,
+    "wrong": 41,
+    "recent": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "hanzi": {
+    "correct": 47,
+    "wrong": 14,
+    "recent": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   },
+   "pinyin": {
+    "correct": 24,
+    "wrong": 5,
+    "recent": [
+     true,
+     true,
+     false,
+     true,
+     true
+    ]
+   },
+   "mind": {
+    "correct": 29,
+    "wrong": 15,
+    "recent": [
+     true,
+     true,
+     true,
+     true,
+     true
+    ]
+   }
+  },
+  "stars": 87,
+  "bonusStars": 1,
+  "seeds": 76,
+  "seedTypes": [
+   "🏅",
+   "🥇",
+   "🎓",
+   "📅",
+   "🧮",
+   "📖",
+   "📐",
+   "🏝️",
+   "⭐",
+   "🍇",
+   "💬",
+   "🚤",
+   "🦆",
+   "🪣",
+   "⚖️",
+   "🦐",
+   "🐟",
+   "🧭",
+   "🥚",
+   "🧊",
+   "✏️",
+   "📝",
+   "🔤",
+   "🖊️",
+   "🔁",
+   "📏",
+   "🌳",
+   "🍄",
+   "🚂",
+   "🪞",
+   "🚦"
+  ],
+  "garden": [
+   {
+    "seed": "🏅",
+    "growth": 5,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🥇",
+    "growth": 5,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🎓",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "📅",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🧮",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "📖",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "📐",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🏝️",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "⭐",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🍇",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "💬",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "⚖️",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🧭",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🧊",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "✏️",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "📝",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🔤",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🖊️",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🔁",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "📏",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🌳",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🍄",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   },
+   {
+    "seed": "🚂",
+    "growth": 4,
+    "plantTimes": 1,
+    "menace": null,
+    "watered": false,
+    "gold": false
+   }
+  ],
+  "farm": {
+   "coins": 301,
+   "xp": 644,
+   "scarecrow": 0
+  },
+  "game": {
+   "energy": 18,
+   "tickets": 0,
+   "ticketDay": "2026-09-26",
+   "ticketsToday": 3,
+   "greeted": true,
+   "jumpBest": 1449,
+   "sokoDone": 4,
+   "skin": "butterfly",
+   "bounceDone": 0,
+   "memBest": 0,
+   "ravenBest": 0,
+   "redoEnergy": 0,
+   "redoTicketsToday": 0,
+   "pipeBest": 0
+  },
+  "quests": {
+   "day": "2026-09-26",
+   "answered": 235,
+   "played": true,
+   "harvested": true,
+   "claimed": false
+  },
+  "settings": {
+   "dailyMinutes": 9999,
+   "restInterval": 9999,
+   "volume": 0.8,
+   "voiceRate": 1,
+   "voiceOn": true,
+   "readOptions": true,
+   "voiceEngine": "auto",
+   "ttsVoice": "zh-CN-XiaoxiaoNeural",
+   "customPraise": [],
+   "customGently": [],
+   "highContrast": false,
+   "lastRestTs": 1790337911123,
+   "questionsPerLevel": 6,
+   "showKnowledgeTag": true,
+   "unlockAll": true
+  },
+  "daily": {
+   "date": "2026-09-26",
+   "minutes": 36,
+   "lastStudy": 1790408245345,
+   "limitRestShown": false
+  },
+  "restUntil": 0,
+  "interests": {
+   "exam_math": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790341509701
+   },
+   "exam_yuwen": {
+    "like": 0,
+    "seen": 14,
+    "lastTime": 1790329151731
+   },
+   "exam_final": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790329346529
+   },
+   "mid_daily": {
+    "like": 0,
+    "seen": 5,
+    "lastTime": 1790329475010
+   },
+   "paper_math": {
+    "like": 0,
+    "seen": 17,
+    "lastTime": 1790338682283
+   },
+   "paper_yuwen": {
+    "like": 0,
+    "seen": 47,
+    "lastTime": 1790334811258
+   },
+   "paper_bmath": {
+    "like": 0,
+    "seen": 38,
+    "lastTime": 1790339224800
+   },
+   "math_num05": {
+    "like": 0,
+    "seen": 15,
+    "lastTime": 1790392708786
+   },
+   "eng_abc": {
+    "like": 0,
+    "seen": 55,
+    "lastTime": 1790387844167
+   },
+   "eng_phonics": {
+    "like": 0,
+    "seen": 9,
+    "lastTime": 1790386725074
+   },
+   "eng_words": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790387937866
+   },
+   "eng_talk": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790388032075
+   },
+   "math_ordinal": {
+    "like": 0,
+    "seen": 16,
+    "lastTime": 1790388622841
+   },
+   "math_zero": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790388722507
+   },
+   "math_compare05": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790388794330
+   },
+   "math_add05": {
+    "like": 0,
+    "seen": 9,
+    "lastTime": 1790389172042
+   },
+   "math_sub05": {
+    "like": 0,
+    "seen": 11,
+    "lastTime": 1790390970773
+   },
+   "math_shiji": {
+    "like": 0,
+    "seen": 3,
+    "lastTime": 1790390379509
+   },
+   "math_position": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790391554258
+   },
+   "math_num69": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790391730042
+   },
+   "math_addsub69": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790392201324
+   },
+   "math_lian": {
+    "like": 0,
+    "seen": 9,
+    "lastTime": 1790395161018
+   },
+   "math_shape": {
+    "like": 0,
+    "seen": 11,
+    "lastTime": 1790398285849
+   },
+   "hanzi_look": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790398375509
+   },
+   "hanzi_sound": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790398509366
+   },
+   "hanzi_match": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790398569491
+   },
+   "hanzi_stroke": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790398750879
+   },
+   "hanzi_antonym": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790398843839
+   },
+   "hanzi_liangci": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790398918948
+   },
+   "pinyin_listen": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790398998108
+   },
+   "pinyin_initial": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790399070777
+   },
+   "pinyin_train": {
+    "like": 0,
+    "seen": 8,
+    "lastTime": 1790399192151
+   },
+   "paper_byuwen": {
+    "like": 0,
+    "seen": 1,
+    "lastTime": 1790399227324
+   },
+   "mind_unit": {
+    "like": 0,
+    "seen": 15,
+    "lastTime": 1790404944198
+   },
+   "math_num10": {
+    "like": 0,
+    "seen": 1,
+    "lastTime": 1790401636172
+   },
+   "mind_chain": {
+    "like": 0,
+    "seen": 7,
+    "lastTime": 1790408011335
+   },
+   "mind_switch": {
+    "like": 0,
+    "seen": 6,
+    "lastTime": 1790408205101
+   },
+   "mind_bank": {
+    "like": 0,
+    "seen": 5,
+    "lastTime": 1790408616666
+   }
+  },
+  "errors": [
+   {
+    "id": 1790392025242,
+    "fp": "左边 3 条鱼，右边 4 条鱼。下面哪个算式<b>不对</b>？||||||||三加四等于七||brace||{\"parts\":[{\"emoji\":\"🐟\",\"count\":3},{\"emoji\":\"🐟\",\"count\":4}],\"total\":7,\"ask\":\"total\"}||7 - 3 = 4~4 + 3 = 7~3 + 4 = 7~3 + 4 = 8",
+    "roomId": "math",
+    "levelId": "addsub69",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "🐟",
+      "text": "左边 3 条鱼，右边 4 条鱼。下面哪个算式<b>不对</b>？",
+      "speak": "三加四等于七"
+     },
+     "options": [
+      {
+       "id": "C",
+       "text": "7 - 3 = 4"
+      },
+      {
+       "id": "B",
+       "text": "4 + 3 = 7"
+      },
+      {
+       "id": "A",
+       "text": "3 + 4 = 7"
+      },
+      {
+       "id": "D",
+       "text": "3 + 4 = 8"
+      }
+     ],
+     "answer": "D",
+     "explanation": "一幅图能写四道算式：3+4=7、4+3=7、7-3=4、7-4=3。最后一道得数写错了。",
+     "display": "brace",
+     "extra": {
+      "parts": [
+       {
+        "emoji": "🐟",
+        "count": 3
+       },
+       {
+        "emoji": "🐟",
+        "count": 4
+       }
+      ],
+      "total": 7,
+      "ask": "total"
+     },
+     "explain": "一幅图能写四道算式：3+4=7、4+3=7、7-3=4、7-4=3。最后一道得数写错了。"
+    },
+    "time": 1790392025241
+   },
+   {
+    "id": 1790392090106,
+    "fp": "一幅图能写出两道加法和两道减法。一共能写几道算式？||||||||一幅图能写出两道加法和两道减法。一共能写几道算式？||||2道~1道~3道~4道",
+    "roomId": "math",
+    "levelId": "addsub69",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "🔢",
+      "text": "一幅图能写出两道加法和两道减法。一共能写几道算式？",
+      "speak": "一幅图能写出两道加法和两道减法。一共能写几道算式？"
+     },
+     "options": [
+      {
+       "id": "A",
+       "text": "2道"
+      },
+      {
+       "id": "D",
+       "text": "1道"
+      },
+      {
+       "id": "B",
+       "text": "3道"
+      },
+      {
+       "id": "C",
+       "text": "4道"
+      }
+     ],
+     "answer": "C",
+     "explanation": "这叫\"一图四式\"：两道加法（交换位置）+ 两道减法。",
+     "explain": "这叫\"一图四式\"：两道加法（交换位置）+ 两道减法。"
+    },
+    "time": 1790392090104
+   },
+   {
+    "id": 1790395057063,
+    "fp": "网里 8 条鱼，先跳走 2 条，又跳走 3 条。还剩几条？||||||||八减二减三等于三||liansteps||{\"steps\":[8,-2,-3],\"emoji\":\"🐟\"}||3条~2条~5条~4条",
+    "roomId": "math",
+    "levelId": "lian",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "🐟",
+      "text": "网里 8 条鱼，先跳走 2 条，又跳走 3 条。还剩几条？",
+      "speak": "八减二减三等于三"
+     },
+     "options": [
+      {
+       "id": "B",
+       "text": "3条"
+      },
+      {
+       "id": "A",
+       "text": "2条"
+      },
+      {
+       "id": "D",
+       "text": "5条"
+      },
+      {
+       "id": "C",
+       "text": "4条"
+      }
+     ],
+     "answer": "B",
+     "explanation": "连减从左往右：8 - 2 = 6，6 - 3 = 3。",
+     "display": "liansteps",
+     "extra": {
+      "steps": [
+       8,
+       -2,
+       -3
+      ],
+      "emoji": "🐟"
+     },
+     "explain": "连减从左往右：8 - 2 = 6，6 - 3 = 3。"
+    },
+    "time": 1790395057062
+   },
+   {
+    "id": 1790395156205,
+    "fp": "网里 8 条鱼，先跳走 2 条，又跳走 3 条。还剩几条？||||||||八减二减三等于三||liansteps||{\"steps\":[8,-2,-3],\"emoji\":\"🐟\"}||4条~5条~2条~3条",
+    "roomId": "math",
+    "levelId": "lian",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "🐟",
+      "text": "网里 8 条鱼，先跳走 2 条，又跳走 3 条。还剩几条？",
+      "speak": "八减二减三等于三"
+     },
+     "options": [
+      {
+       "id": "C",
+       "text": "4条"
+      },
+      {
+       "id": "D",
+       "text": "5条"
+      },
+      {
+       "id": "A",
+       "text": "2条"
+      },
+      {
+       "id": "B",
+       "text": "3条"
+      }
+     ],
+     "answer": "B",
+     "explanation": "连减从左往右：8 - 2 = 6，6 - 3 = 3。",
+     "display": "liansteps",
+     "extra": {
+      "steps": [
+       8,
+       -2,
+       -3
+      ],
+      "emoji": "🐟"
+     },
+     "explain": "连减从左往右：8 - 2 = 6，6 - 3 = 3。"
+    },
+    "time": 1790395156203
+   },
+   {
+    "id": 1790398193701,
+    "fp": "看图，这个纸箱是什么图形？||||||||看图，这个纸箱是什么图形？||||长方体~正方体~圆柱~球",
+    "roomId": "math",
+    "levelId": "shape",
+    "q": {
+     "type": "choice",
+     "d": 1,
+     "prompt": {
+      "emoji": "shape_cuboid",
+      "text": "看图，这个纸箱是什么图形？",
+      "speak": "看图，这个纸箱是什么图形？"
+     },
+     "options": [
+      {
+       "id": "B",
+       "text": "长方体"
+      },
+      {
+       "id": "A",
+       "text": "正方体"
+      },
+      {
+       "id": "C",
+       "text": "圆柱"
+      },
+      {
+       "id": "D",
+       "text": "球"
+      }
+     ],
+     "answer": "B",
+     "explanation": "长方体长长方方，有 6 个面，纸箱就是长方体！",
+     "img": "shape_cuboid",
+     "explain": "长方体长长方方，有 6 个面，纸箱就是长方体！"
+    },
+    "time": 1790398193700
+   },
+   {
+    "id": 1790398267245,
+    "fp": "正方体和长方体都有一个特点，下面哪句是对的？||||||||正方体和长方体都有一个特点，下面哪句是对的？||||它们都能滚~它们都是圆的~它们都只有 1 个面~它们都有 6 个面",
+    "roomId": "math",
+    "levelId": "shape",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "shape_cube",
+      "text": "正方体和长方体都有一个特点，下面哪句是对的？",
+      "speak": "正方体和长方体都有一个特点，下面哪句是对的？"
+     },
+     "options": [
+      {
+       "id": "B",
+       "text": "它们都能滚"
+      },
+      {
+       "id": "C",
+       "text": "它们都是圆的"
+      },
+      {
+       "id": "D",
+       "text": "它们都只有 1 个面"
+      },
+      {
+       "id": "A",
+       "text": "它们都有 6 个面"
+      }
+     ],
+     "answer": "A",
+     "explanation": "正方体和长方体都有 6 个面，都不能滚——能滚的是圆柱和球！",
+     "img": "shape_cube",
+     "explain": "正方体和长方体都有 6 个面，都不能滚——能滚的是圆柱和球！"
+    },
+    "time": 1790398267243
+   },
+   {
+    "id": 1790398425116,
+    "fp": "听一听，选出你听到的汉字||||||||niǎo||||鸟~鱼~马~乌",
+    "roomId": "hanzi",
+    "levelId": "sound",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🔊",
+      "text": "听一听，选出你听到的汉字",
+      "speak": "niǎo",
+      "pinyin": "niǎo"
+     },
+     "options": [
+      {
+       "id": "B",
+       "char": "鸟",
+       "pinyin": "niǎo"
+      },
+      {
+       "id": "D",
+       "char": "鱼",
+       "pinyin": "yú"
+      },
+      {
+       "id": "C",
+       "char": "马",
+       "pinyin": "mǎ"
+      },
+      {
+       "id": "A",
+       "char": "乌",
+       "pinyin": "wū"
+      }
+     ],
+     "answer": "B",
+     "explanation": "读 niǎo 的是「鸟」，字里有一点是它的眼睛！",
+     "explain": "读 niǎo 的是「鸟」，字里有一点是它的眼睛！"
+    },
+    "time": 1790398425113
+   },
+   {
+    "id": 1790398534299,
+    "fp": "「森」字是什么意思？||||森||||「森」字是什么意思？||hanziChar||一棵树~很多很多树~两棵树~一片草",
+    "roomId": "hanzi",
+    "levelId": "match",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "prompt": {
+      "emoji": "🌱",
+      "text": "「森」字是什么意思？",
+      "speak": "「森」字是什么意思？",
+      "char": "森",
+      "pinyin": "sēn"
+     },
+     "options": [
+      {
+       "id": "A",
+       "text": "一棵树"
+      },
+      {
+       "id": "B",
+       "text": "很多很多树"
+      },
+      {
+       "id": "C",
+       "text": "两棵树"
+      },
+      {
+       "id": "D",
+       "text": "一片草"
+      }
+     ],
+     "answer": "B",
+     "explanation": "三个木叠在一起是「森」，表示树木又多又密！",
+     "display": "hanziChar",
+     "explain": "三个木叠在一起是「森」，表示树木又多又密！"
+    },
+    "time": 1790398534295
+   },
+   {
+    "id": 1790398660032,
+    "fp": "写「月」字，应该先写外面还是里面？||||||||写「月」字，应该先写外面还是里面？||||随便写~先内后外~先外后内~先中间",
+    "roomId": "hanzi",
+    "levelId": "stroke",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🌱",
+      "text": "写「月」字，应该先写外面还是里面？",
+      "speak": "写「月」字，应该先写外面还是里面？"
+     },
+     "options": [
+      {
+       "id": "D",
+       "char": "随便写",
+       "text": "随便写"
+      },
+      {
+       "id": "B",
+       "char": "先内后外",
+       "text": "先内后外"
+      },
+      {
+       "id": "A",
+       "char": "先外后内",
+       "text": "先外后内"
+      },
+      {
+       "id": "C",
+       "char": "先中间",
+       "text": "先中间"
+      }
+     ],
+     "answer": "A",
+     "explanation": "「月、同、问、用」这类字要先写外面，再写里面！",
+     "explain": "「月、同、问、用」这类字要先写外面，再写里面！"
+    },
+    "time": 1790398660027
+   },
+   {
+    "id": 1790398706358,
+    "fp": "写「十」字，正确的笔顺是？||||||||写「十」字，正确的笔顺是？||||一起写~先横后竖~先竖后横~先写横折",
+    "roomId": "hanzi",
+    "levelId": "stroke",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🌱",
+      "text": "写「十」字，正确的笔顺是？",
+      "speak": "写「十」字，正确的笔顺是？"
+     },
+     "options": [
+      {
+       "id": "D",
+       "char": "一起写",
+       "text": "一起写"
+      },
+      {
+       "id": "A",
+       "char": "先横后竖",
+       "text": "先横后竖"
+      },
+      {
+       "id": "B",
+       "char": "先竖后横",
+       "text": "先竖后横"
+      },
+      {
+       "id": "C",
+       "char": "先写横折",
+       "text": "先写横折"
+      }
+     ],
+     "answer": "A",
+     "explanation": "笔顺规则：先横后竖，先写一横再写一竖！",
+     "explain": "笔顺规则：先横后竖，先写一横再写一竖！"
+    },
+    "time": 1790398706352
+   },
+   {
+    "id": 1790398718373,
+    "fp": "写「人」字，正确的笔顺是？||||||||写「人」字，正确的笔顺是？||||从左到右~先写点~先撇后捺~先捺后撇",
+    "roomId": "hanzi",
+    "levelId": "stroke",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🌱",
+      "text": "写「人」字，正确的笔顺是？",
+      "speak": "写「人」字，正确的笔顺是？"
+     },
+     "options": [
+      {
+       "id": "D",
+       "char": "从左到右",
+       "text": "从左到右"
+      },
+      {
+       "id": "C",
+       "char": "先写点",
+       "text": "先写点"
+      },
+      {
+       "id": "A",
+       "char": "先撇后捺",
+       "text": "先撇后捺"
+      },
+      {
+       "id": "B",
+       "char": "先捺后撇",
+       "text": "先捺后撇"
+      }
+     ],
+     "answer": "A",
+     "explanation": "笔顺规则：先撇后捺，先写一撇再写一捺！",
+     "explain": "笔顺规则：先撇后捺，先写一撇再写一捺！"
+    },
+    "time": 1790398718366
+   },
+   {
+    "id": 1790398743442,
+    "fp": "写「水」字，中间和两边先写哪边？||||||||写「水」字，中间和两边先写哪边？||||随便写~先中间后两边~先上后下~先两边后中间",
+    "roomId": "hanzi",
+    "levelId": "stroke",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🌱",
+      "text": "写「水」字，中间和两边先写哪边？",
+      "speak": "写「水」字，中间和两边先写哪边？"
+     },
+     "options": [
+      {
+       "id": "D",
+       "char": "随便写",
+       "text": "随便写"
+      },
+      {
+       "id": "A",
+       "char": "先中间后两边",
+       "text": "先中间后两边"
+      },
+      {
+       "id": "C",
+       "char": "先上后下",
+       "text": "先上后下"
+      },
+      {
+       "id": "B",
+       "char": "先两边后中间",
+       "text": "先两边后中间"
+      }
+     ],
+     "answer": "A",
+     "explanation": "「小、水、山」这类字要先写中间，再写两边！",
+     "explain": "「小、水、山」这类字要先写中间，再写两边！"
+    },
+    "time": 1790398743434
+   },
+   {
+    "id": 1790398806032,
+    "fp": "「来」的反义词是什么？||||||||「来」的反义词是什么？||||走~回~到~去",
+    "roomId": "hanzi",
+    "levelId": "antonym",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🌱",
+      "text": "「来」的反义词是什么？",
+      "speak": "「来」的反义词是什么？"
+     },
+     "options": [
+      {
+       "id": "B",
+       "char": "走",
+       "text": "走"
+      },
+      {
+       "id": "C",
+       "char": "回",
+       "text": "回"
+      },
+      {
+       "id": "D",
+       "char": "到",
+       "text": "到"
+      },
+      {
+       "id": "A",
+       "char": "去",
+       "text": "去"
+      }
+     ],
+     "answer": "A",
+     "explanation": "来对去，小朋友来上学，放学回家去！",
+     "explain": "来对去，小朋友来上学，放学回家去！"
+    },
+    "time": 1790398806023
+   },
+   {
+    "id": 1790398834700,
+    "fp": "「高」的反义词是什么？||||||||「高」的反义词是什么？||||大~远~长~矮",
+    "roomId": "hanzi",
+    "levelId": "antonym",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🌱",
+      "text": "「高」的反义词是什么？",
+      "speak": "「高」的反义词是什么？"
+     },
+     "options": [
+      {
+       "id": "C",
+       "char": "大",
+       "text": "大"
+      },
+      {
+       "id": "D",
+       "char": "远",
+       "text": "远"
+      },
+      {
+       "id": "B",
+       "char": "长",
+       "text": "长"
+      },
+      {
+       "id": "A",
+       "char": "矮",
+       "text": "矮"
+      }
+     ],
+     "answer": "A",
+     "explanation": "高对矮（也说「低」），长颈鹿高，小兔矮！",
+     "explain": "高对矮（也说「低」），长颈鹿高，小兔矮！"
+    },
+    "time": 1790398834690
+   },
+   {
+    "id": 1790398847075,
+    "fp": "「远」的反义词是什么？||||||||「远」的反义词是什么？||||近~快~长~深",
+    "roomId": "hanzi",
+    "levelId": "antonym",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "kind": "hanzi",
+     "prompt": {
+      "emoji": "🌱",
+      "text": "「远」的反义词是什么？",
+      "speak": "「远」的反义词是什么？"
+     },
+     "options": [
+      {
+       "id": "A",
+       "char": "近",
+       "text": "近"
+      },
+      {
+       "id": "D",
+       "char": "快",
+       "text": "快"
+      },
+      {
+       "id": "B",
+       "char": "长",
+       "text": "长"
+      },
+      {
+       "id": "C",
+       "char": "深",
+       "text": "深"
+      }
+     ],
+     "answer": "A",
+     "explanation": "远对近，学校离家很近，外婆家很远！",
+     "explain": "远对近，学校离家很近，外婆家很远！"
+    },
+    "time": 1790398847064
+   },
+   {
+    "id": 1790398954037,
+    "fp": "听一听，是谁在叫？||||||||niú||||小牛~鸭子~小马~小猪",
+    "roomId": "pinyin",
+    "levelId": "listen",
+    "q": {
+     "type": "choice",
+     "d": 1,
+     "prompt": {
+      "emoji": "🔊",
+      "text": "听一听，是谁在叫？",
+      "speak": "niú",
+      "pinyin": "niú"
+     },
+     "options": [
+      {
+       "id": "B",
+       "emoji": "🐮",
+       "text": "小牛"
+      },
+      {
+       "id": "D",
+       "emoji": "🦆",
+       "text": "鸭子"
+      },
+      {
+       "id": "A",
+       "emoji": "🐴",
+       "text": "小马"
+      },
+      {
+       "id": "C",
+       "emoji": "🐷",
+       "text": "小猪"
+      }
+     ],
+     "answer": "B",
+     "explanation": "niú 是小牛，小牛哞哞叫！",
+     "explain": "niú 是小牛，小牛哞哞叫！"
+    },
+    "time": 1790398954025
+   },
+   {
+    "id": 1790398983751,
+    "fp": "听一听，是谁在叫？||||||||māo||||小狗~小猫~小鸡~小牛",
+    "roomId": "pinyin",
+    "levelId": "listen",
+    "q": {
+     "type": "choice",
+     "d": 1,
+     "prompt": {
+      "emoji": "🔊",
+      "text": "听一听，是谁在叫？",
+      "speak": "māo",
+      "pinyin": "māo"
+     },
+     "options": [
+      {
+       "id": "B",
+       "emoji": "🐶",
+       "text": "小狗"
+      },
+      {
+       "id": "A",
+       "emoji": "🐱",
+       "text": "小猫"
+      },
+      {
+       "id": "D",
+       "emoji": "🐔",
+       "text": "小鸡"
+      },
+      {
+       "id": "C",
+       "emoji": "🐮",
+       "text": "小牛"
+      }
+     ],
+     "answer": "A",
+     "explanation": "māo 是小猫，小猫喵喵叫！",
+     "explain": "māo 是小猫，小猫喵喵叫！"
+    },
+    "time": 1790398983738
+   },
+   {
+    "id": 1790399026395,
+    "fp": "「b」和「d」怎么分清？||||||||「波」和「得」怎么分清？||||b 的肚子在左下，d 的肚子在右下~b 有两竖~b 的肚子在右下，d 的肚子在左下~两个一样",
+    "roomId": "pinyin",
+    "levelId": "initial",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "🌱",
+      "text": "「b」和「d」怎么分清？",
+      "speak": "「波」和「得」怎么分清？"
+     },
+     "options": [
+      {
+       "id": "B",
+       "text": "b 的肚子在左下，d 的肚子在右下"
+      },
+      {
+       "id": "D",
+       "text": "b 有两竖"
+      },
+      {
+       "id": "A",
+       "text": "b 的肚子在右下，d 的肚子在左下"
+      },
+      {
+       "id": "C",
+       "text": "两个一样"
+      }
+     ],
+     "answer": "A",
+     "explanation": "记住口诀：右下半圆 b b b，左下半圆 d d d！",
+     "explain": "记住口诀：右下半圆 b b b，左下半圆 d d d！"
+    },
+    "time": 1790399026381
+   },
+   {
+    "id": 1790399043893,
+    "fp": "下面哪一组都是平舌音声母？||||||||下面哪一组都是平舌音声母？||||z、c、s~j、q、x~n、l~zh、ch、sh",
+    "roomId": "pinyin",
+    "levelId": "initial",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "prompt": {
+      "emoji": "🌱",
+      "text": "下面哪一组都是平舌音声母？",
+      "speak": "下面哪一组都是平舌音声母？"
+     },
+     "options": [
+      {
+       "id": "A",
+       "text": "z、c、s"
+      },
+      {
+       "id": "C",
+       "text": "j、q、x"
+      },
+      {
+       "id": "D",
+       "text": "n、l"
+      },
+      {
+       "id": "B",
+       "text": "zh、ch、sh"
+      }
+     ],
+     "answer": "A",
+     "explanation": "z、c、s 是平舌音，舌头放平！",
+     "explain": "z、c、s 是平舌音，舌头放平！"
+    },
+    "time": 1790399043878
+   },
+   {
+    "id": 1790399189259,
+    "fp": "小火车开起来：b 和 ā 拼在一起读什么？||||||||波和啊拼在一起读什么？||||mā~dā~bā~pā",
+    "roomId": "pinyin",
+    "levelId": "train",
+    "q": {
+     "type": "choice",
+     "d": 1,
+     "prompt": {
+      "emoji": "🌱",
+      "text": "小火车开起来：b 和 ā 拼在一起读什么？",
+      "speak": "波和啊拼在一起读什么？"
+     },
+     "options": [
+      {
+       "id": "D",
+       "text": "mā"
+      },
+      {
+       "id": "C",
+       "text": "dā"
+      },
+      {
+       "id": "A",
+       "text": "bā"
+      },
+      {
+       "id": "B",
+       "text": "pā"
+      }
+     ],
+     "answer": "A",
+     "explanation": "b—ā→bā，就是「八」！",
+     "train": {
+      "ini": "b",
+      "fin": "ā"
+     },
+     "explain": "b—ā→bā，就是「八」！"
+    },
+    "time": 1790399189243
+   },
+   {
+    "id": 1790404106760,
+    "fp": "5 张 1 元 和 1 张 5 元，钱一样多吗？||||||||5 张 1 元 和 1 张 5 元，钱一样多吗？||piles||{\"left\":{\"emoji\":\"💵\",\"count\":5,\"label\":\"1元\"},\"right\":{\"emoji\":\"💴\",\"count\":1,\"label\":\"5元\"}}||1 张 5 元多~没法比~一样多~5 张 1 元多",
+    "roomId": "mind",
+    "levelId": "unit",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "💵",
+      "text": "5 张 1 元 和 1 张 5 元，钱一样多吗？",
+      "speak": "5 张 1 元 和 1 张 5 元，钱一样多吗？"
+     },
+     "options": [
+      {
+       "id": "C",
+       "text": "1 张 5 元多"
+      },
+      {
+       "id": "D",
+       "text": "没法比"
+      },
+      {
+       "id": "A",
+       "text": "一样多"
+      },
+      {
+       "id": "B",
+       "text": "5 张 1 元多"
+      }
+     ],
+     "answer": "A",
+     "explanation": "5 个 1 元加起来是 5 元，和 1 张 5 元一样多。张数不同，钱一样！",
+     "display": "piles",
+     "extra": {
+      "left": {
+       "emoji": "💵",
+       "count": 5,
+       "label": "1元"
+      },
+      "right": {
+       "emoji": "💴",
+       "count": 1,
+       "label": "5元"
+      }
+     },
+     "hints": [
+      "5 个 1 元，一共几元？",
+      "1+1+1+1+1 = 5。",
+      "5 元 = 5 元，一样多。"
+     ],
+     "explain": "5 个 1 元加起来是 5 元，和 1 张 5 元一样多。张数不同，钱一样！"
+    },
+    "time": 1790404106759
+   },
+   {
+    "id": 1790404259748,
+    "fp": "左边 10 枚 1 角，右边 1 枚 1 元。哪一边的<b>硬币数量</b>多？||||||||左边十枚一角，右边一枚一元。哪一边的硬币数量多？||piles||{\"left\":{\"emoji\":\"🪙\",\"count\":10,\"label\":\"1角\"},\"right\":{\"emoji\":\"💰\",\"count\":1,\"label\":\"1元\"}}||右边~数不出来~左边~一样多",
+    "roomId": "mind",
+    "levelId": "unit",
+    "q": {
+     "type": "choice",
+     "d": 1,
+     "prompt": {
+      "emoji": "🪙",
+      "text": "左边 10 枚 1 角，右边 1 枚 1 元。哪一边的<b>硬币数量</b>多？",
+      "speak": "左边十枚一角，右边一枚一元。哪一边的硬币数量多？"
+     },
+     "options": [
+      {
+       "id": "B",
+       "text": "右边"
+      },
+      {
+       "id": "D",
+       "text": "数不出来"
+      },
+      {
+       "id": "A",
+       "text": "左边"
+      },
+      {
+       "id": "C",
+       "text": "一样多"
+      }
+     ],
+     "answer": "A",
+     "explanation": "数\"枚数\"就是数个数：10 枚比 1 枚多，所以左边数量多！",
+     "display": "piles",
+     "extra": {
+      "left": {
+       "emoji": "🪙",
+       "count": 10,
+       "label": "1角"
+      },
+      "right": {
+       "emoji": "💰",
+       "count": 1,
+       "label": "1元"
+      }
+     },
+     "hints": [
+      "别看钱，只看\"有几个\"。",
+      "左边一排有 10 个圆片，右边只有 1 个。",
+      "比多少个数：10 ＞ 1，左边多。"
+     ],
+     "explain": "数\"枚数\"就是数个数：10 枚比 1 枚多，所以左边数量多！"
+    },
+    "time": 1790404259747
+   },
+   {
+    "id": 1790404743084,
+    "fp": "1 元 和 10 角，哪个钱多？||||||||1 元 和 10 角，哪个钱多？||||一样多~10 角多~1 元多",
+    "roomId": "mind",
+    "levelId": "unit",
+    "q": {
+     "type": "choice",
+     "d": 2,
+     "prompt": {
+      "emoji": "⚖️",
+      "text": "1 元 和 10 角，哪个钱多？",
+      "speak": "1 元 和 10 角，哪个钱多？"
+     },
+     "options": [
+      {
+       "id": "A",
+       "text": "一样多"
+      },
+      {
+       "id": "C",
+       "text": "10 角多"
+      },
+      {
+       "id": "B",
+       "text": "1 元多"
+      }
+     ],
+     "answer": "A",
+     "explanation": "1 元 = 10 角，只是单位不一样，钱一样多！",
+     "hints": [
+      "1 元能换成几个 1 角？",
+      "能换 10 个。",
+      "所以 1 元 = 10 角。"
+     ],
+     "explain": "1 元 = 10 角，只是单位不一样，钱一样多！"
+    },
+    "time": 1790404743082
+   },
+   {
+    "id": 1790404870350,
+    "fp": "一大瓶 2 升的饮料，和 2 瓶 1 升的饮料，哪个多？||||||||一大瓶 2 升的饮料，和 2 瓶 1 升的饮料，哪个多？||||2 瓶多~一样多~没法比~大瓶多",
+    "roomId": "mind",
+    "levelId": "unit",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "prompt": {
+      "emoji": "🥤",
+      "text": "一大瓶 2 升的饮料，和 2 瓶 1 升的饮料，哪个多？",
+      "speak": "一大瓶 2 升的饮料，和 2 瓶 1 升的饮料，哪个多？"
+     },
+     "options": [
+      {
+       "id": "C",
+       "text": "2 瓶多"
+      },
+      {
+       "id": "A",
+       "text": "一样多"
+      },
+      {
+       "id": "D",
+       "text": "没法比"
+      },
+      {
+       "id": "B",
+       "text": "大瓶多"
+      }
+     ],
+     "answer": "A",
+     "explanation": "2 瓶 1 升 = 2 升，和大瓶一样多！瓶数不同，总量相同。",
+     "hints": [
+      "2 个 1 升加起来是几升？",
+      "2 升。",
+      "2 升 = 2 升，一样多。"
+     ],
+     "explain": "2 瓶 1 升 = 2 升，和大瓶一样多！瓶数不同，总量相同。"
+    },
+    "time": 1790404870347
+   },
+   {
+    "id": 1790404899689,
+    "fp": "一个本子 8 角，付 1 元，应该找回多少？||||||||一个本子 8 角，付 1 元，应该找回多少？||||1 元 8 角~2 角~8 角~2 元",
+    "roomId": "mind",
+    "levelId": "unit",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "prompt": {
+      "emoji": "📓",
+      "text": "一个本子 8 角，付 1 元，应该找回多少？",
+      "speak": "一个本子 8 角，付 1 元，应该找回多少？"
+     },
+     "options": [
+      {
+       "id": "D",
+       "text": "1 元 8 角"
+      },
+      {
+       "id": "A",
+       "text": "2 角"
+      },
+      {
+       "id": "C",
+       "text": "8 角"
+      },
+      {
+       "id": "B",
+       "text": "2 元"
+      }
+     ],
+     "answer": "A",
+     "explanation": "1 元 = 10 角，10 角 - 8 角 = 2 角。",
+     "hints": [
+      "1 元是几角？",
+      "10 角。",
+      "10 - 8 = 2，找回 2 角。"
+     ],
+     "explain": "1 元 = 10 角，10 角 - 8 角 = 2 角。"
+    },
+    "time": 1790404899685
+   },
+   {
+    "id": 1790404939726,
+    "fp": "小明的零花钱是 2 张 1 元，小红的是 15 枚 1 角。谁的钱多？||||||||小明的零花钱是两张一元，小红的是十五枚一角。谁的钱多？||piles||{\"left\":{\"emoji\":\"💵\",\"count\":2,\"label\":\"1元\"},\"right\":{\"emoji\":\"🪙\",\"count\":15,\"label\":\"1角\"}}||小红~小明~小红的枚数多所以小红多~一样多",
+    "roomId": "mind",
+    "levelId": "unit",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "prompt": {
+      "emoji": "🎒",
+      "text": "小明的零花钱是 2 张 1 元，小红的是 15 枚 1 角。谁的钱多？",
+      "speak": "小明的零花钱是两张一元，小红的是十五枚一角。谁的钱多？"
+     },
+     "options": [
+      {
+       "id": "B",
+       "text": "小红"
+      },
+      {
+       "id": "A",
+       "text": "小明"
+      },
+      {
+       "id": "D",
+       "text": "小红的枚数多所以小红多"
+      },
+      {
+       "id": "C",
+       "text": "一样多"
+      }
+     ],
+     "answer": "A",
+     "explanation": "小明 2 元；小红 15 角 = 1 元 5 角。2 元比 1 元 5 角多，所以小明钱多。<b>枚数多不等于钱多</b>！",
+     "display": "piles",
+     "extra": {
+      "left": {
+       "emoji": "💵",
+       "count": 2,
+       "label": "1元"
+      },
+      "right": {
+       "emoji": "🪙",
+       "count": 15,
+       "label": "1角"
+      }
+     },
+     "hints": [
+      "先都换成\"元\"来比。",
+      "15 角 = 1 元 5 角。",
+      "2 元 ＞ 1 元 5 角，小明多。"
+     ],
+     "explain": "小明 2 元；小红 15 角 = 1 元 5 角。2 元比 1 元 5 角多，所以小明钱多。<b>枚数多不等于钱多</b>！"
+    },
+    "time": 1790404939721
+   },
+   {
+    "id": 1790404951429,
+    "fp": "还是小明 2 张 1 元、小红 15 枚 1 角。谁的<b>张数（枚数）</b>多？||||||||还是小明两张一元、小红十五枚一角。谁的张数多？||piles||{\"left\":{\"emoji\":\"💵\",\"count\":2,\"label\":\"1元\"},\"right\":{\"emoji\":\"🪙\",\"count\":15,\"label\":\"1角\"}}||没法比~一样多~小明~小红",
+    "roomId": "mind",
+    "levelId": "unit",
+    "q": {
+     "type": "choice",
+     "d": 3,
+     "prompt": {
+      "emoji": "🔄",
+      "text": "还是小明 2 张 1 元、小红 15 枚 1 角。谁的<b>张数（枚数）</b>多？",
+      "speak": "还是小明两张一元、小红十五枚一角。谁的张数多？"
+     },
+     "options": [
+      {
+       "id": "D",
+       "text": "没法比"
+      },
+      {
+       "id": "C",
+       "text": "一样多"
+      },
+      {
+       "id": "B",
+       "text": "小明"
+      },
+      {
+       "id": "A",
+       "text": "小红"
+      }
+     ],
+     "answer": "A",
+     "explanation": "数个数：2 张 vs 15 枚，小红多。可是上一题问\"钱\"，是小明多——<b>问的问题不一样，答案就不一样</b>，这就是会转弯！",
+     "display": "piles",
+     "extra": {
+      "left": {
+       "emoji": "💵",
+       "count": 2,
+       "label": "1元"
+      },
+      "right": {
+       "emoji": "🪙",
+       "count": 15,
+       "label": "1角"
+      }
+     },
+     "hints": [
+      "这一题只看数量，不看钱。",
+      "2 和 15，谁大？",
+      "15 ＞ 2，小红的多。"
+     ],
+     "explain": "数个数：2 张 vs 15 枚，小红多。可是上一题问\"钱\"，是小明多——<b>问的问题不一样，答案就不一样</b>，这就是会转弯！"
+    },
+    "time": 1790404951423
+   },
+   {
+    "id": 1790407839528,
+    "fp": "两袋糖，看仔细||||||||两袋糖，看仔细||piles||{\"left\":{\"emoji\":\"🍬\",\"count\":8,\"label\":\"1 颗糖（小包）\",\"unit\":1},\"right\":{\"emoji\":\"🎁\",\"count\":2,\"label\":\"4 颗糖（大包）\",\"unit\":4},\"unitName\":\"颗糖\",\"totalName\":\"糖\",\"countName\":\"包\"}",
+    "roomId": "mind",
+    "levelId": "chain",
+    "q": {
+     "d": 2,
+     "type": "chain",
+     "prompt": {
+      "emoji": "🍬",
+      "text": "两袋糖，看仔细",
+      "speak": "两袋糖，看仔细"
+     },
+     "display": "piles",
+     "extra": {
+      "left": {
+       "emoji": "🍬",
+       "count": 8,
+       "label": "1 颗糖（小包）",
+       "unit": 1
+      },
+      "right": {
+       "emoji": "🎁",
+       "count": 2,
+       "label": "4 颗糖（大包）",
+       "unit": 4
+      },
+      "unitName": "颗糖",
+      "totalName": "糖",
+      "countName": "包"
+     },
+     "steps": [
+      {
+       "ask": "哪一边的<b>包数</b>多？",
+       "speak": "哪一边的包数多",
+       "options": [
+        {
+         "id": "A",
+         "text": "左边"
+        },
+        {
+         "id": "B",
+         "text": "右边"
+        },
+        {
+         "id": "C",
+         "text": "一样多"
+        }
+       ],
+       "answer": "A",
+       "ok": "对，左边 8 包，右边 2 包。"
+      },
+      {
+       "ask": "哪一边的<b>糖</b>多？",
+       "speak": "哪一边的糖多",
+       "options": [
+        {
+         "id": "A",
+         "text": "左边"
+        },
+        {
+         "id": "B",
+         "text": "右边"
+        },
+        {
+         "id": "C",
+         "text": "一样多"
+        }
+       ],
+       "answer": "C",
+       "ok": "两边都是 8 颗糖！"
+      }
+     ],
+     "clash": "包数左边多，糖数却一样多！",
+     "explain": "左边 8 包，每包 1 颗，共 8 颗。右边 2 包，每包 4 颗，也是 8 颗。要看\"每包几个\"，不能只看\"有几包\"。",
+     "explanation": "左边 8 包，每包 1 颗，共 8 颗。右边 2 包，每包 4 颗，也是 8 颗。要看\"每包几个\"，不能只看\"有几包\"。"
+    },
+    "time": 1790407839528
+   },
+   {
+    "id": 1790407967138,
+    "fp": "先看清楚这两堆，别急着答||||||||先看清楚这两堆，别急着答||piles||{\"left\":{\"emoji\":\"🪙\",\"count\":10,\"label\":\"1角\",\"unit\":1,\"coin\":\"1角\"},\"right\":{\"emoji\":\"🪙\",\"count\":1,\"label\":\"1元\",\"unit\":10,\"coin\":\"1元\"},\"unitName\":\"角\",\"totalName\":\"钱\",\"countName\":\"枚\"}",
+    "roomId": "mind",
+    "levelId": "chain",
+    "q": {
+     "d": 1,
+     "type": "chain",
+     "prompt": {
+      "emoji": "🪙",
+      "text": "先看清楚这两堆，别急着答",
+      "speak": "先看清楚这两堆，别急着答"
+     },
+     "display": "piles",
+     "extra": {
+      "left": {
+       "emoji": "🪙",
+       "count": 10,
+       "label": "1角",
+       "unit": 1,
+       "coin": "1角"
+      },
+      "right": {
+       "emoji": "🪙",
+       "count": 1,
+       "label": "1元",
+       "unit": 10,
+       "coin": "1元"
+      },
+      "unitName": "角",
+      "totalName": "钱",
+      "countName": "枚"
+     },
+     "steps": [
+      {
+       "ask": "哪一边的<b>硬币</b>多一些？",
+       "speak": "哪一边的硬币多一些",
+       "options": [
+        {
+         "id": "A",
+         "text": "左边"
+        },
+        {
+         "id": "B",
+         "text": "右边"
+        },
+        {
+         "id": "C",
+         "text": "一样多"
+        }
+       ],
+       "answer": "A",
+       "ok": "对！左边 10 枚，右边 1 枚，左边的枚数多。"
+      },
+      {
+       "ask": "还是这两堆，哪一边的<b>钱</b>多一些？",
+       "speak": "还是这两堆，哪一边的钱多一些",
+       "options": [
+        {
+         "id": "A",
+         "text": "左边"
+        },
+        {
+         "id": "B",
+         "text": "右边"
+        },
+        {
+         "id": "C",
+         "text": "一样多"
+        }
+       ],
+       "answer": "C",
+       "ok": "对！10 个 1 角 = 10 角 = 1 元，两边一样多。"
+      }
+     ],
+     "clash": "咦？刚才说\"左边多\"，现在说\"一样多\"——两个答案不一样，可两个都对！",
+     "explain": "因为问的东西不一样啦：第一问数\"有几枚\"，第二问数\"值多少钱\"。10 枚 1 角，合起来正好是 1 元。",
+     "explanation": "因为问的东西不一样啦：第一问数\"有几枚\"，第二问数\"值多少钱\"。10 枚 1 角，合起来正好是 1 元。"
+    },
+    "time": 1790407967136
+   },
+   {
+    "id": 1790408025948,
+    "fp": "两个小朋友写作业||||||||两个小朋友写作业||piles||{\"left\":{\"emoji\":\"✏️\",\"count\":10,\"label\":\"1 分钟\",\"unit\":1},\"right\":{\"emoji\":\"📝\",\"count\":4,\"label\":\"3 分钟\",\"unit\":3},\"unitName\":\"分钟\",\"totalName\":\"花了多少时间\",\"countName\":\"题\"}",
+    "roomId": "mind",
+    "levelId": "chain",
+    "q": {
+     "d": 5,
+     "type": "chain",
+     "prompt": {
+      "emoji": "⏰",
+      "text": "两个小朋友写作业",
+      "speak": "两个小朋友写作业"
+     },
+     "display": "piles",
+     "extra": {
+      "left": {
+       "emoji": "✏️",
+       "count": 10,
+       "label": "1 分钟",
+       "unit": 1
+      },
+      "right": {
+       "emoji": "📝",
+       "count": 4,
+       "label": "3 分钟",
+       "unit": 3
+      },
+      "unitName": "分钟",
+      "totalName": "花了多少时间",
+      "countName": "题"
+     },
+     "steps": [
+      {
+       "ask": "谁做的<b>题数</b>多？",
+       "speak": "谁做的题数多",
+       "options": [
+        {
+         "id": "A",
+         "text": "左边"
+        },
+        {
+         "id": "B",
+         "text": "右边"
+        },
+        {
+         "id": "C",
+         "text": "一样多"
+        }
+       ],
+       "answer": "A",
+       "ok": "对，左边做了 10 题。"
+      },
+      {
+       "ask": "谁<b>花的时间</b>长？",
+       "speak": "谁花的时间长",
+       "options": [
+        {
+         "id": "A",
+         "text": "左边"
+        },
+        {
+         "id": "B",
+         "text": "右边"
+        },
+        {
+         "id": "C",
+         "text": "一样多"
+        }
+       ],
+       "answer": "B",
+       "ok": "右边！4 题 ×3 分 = 12 分钟，比左边的 10 分钟还长。"
+      }
+     ],
+     "clash": "这次反过来了！题数左边多，花的时间却右边多。",
+     "explain": "这次她要自己发现冲突反过来了：10 题×1 分=10 分，4 题×3 分=12 分。做得多的不一定花时间多，要看\"一题要多久\"。",
+     "explanation": "这次她要自己发现冲突反过来了：10 题×1 分=10 分，4 题×3 分=12 分。做得多的不一定花时间多，要看\"一题要多久\"。"
+    },
+    "time": 1790408025945
+   },
+   {
+    "id": 1790408095816,
+    "fp": "小动物要回家，听规则！||||||||小动物要回家，听规则||",
+    "roomId": "mind",
+    "levelId": "switch",
+    "q": {
+     "d": 2,
+     "type": "switch",
+     "prompt": {
+      "emoji": "🐾",
+      "text": "小动物要回家，听规则！",
+      "speak": "小动物要回家，听规则"
+     },
+     "tip": "先看清规则，再送它回家。",
+     "perRule": 3,
+     "ruleSeq": [
+      {
+       "rule": "legs",
+       "label": "几条腿",
+       "say": "按腿的数量分",
+       "bins": [
+        {
+         "id": "A",
+         "emoji": "🦵",
+         "name": "两条腿",
+         "bg": "#FFE8CC",
+         "val": "two"
+        },
+        {
+         "id": "B",
+         "emoji": "🐾",
+         "name": "四条腿",
+         "bg": "#E8D6FF",
+         "val": "four"
+        }
+       ]
+      },
+      {
+       "rule": "size",
+       "label": "大小",
+       "say": "按大小分",
+       "bins": [
+        {
+         "id": "A",
+         "emoji": "🐘",
+         "name": "大大的",
+         "bg": "#D6D6D6",
+         "val": "big"
+        },
+        {
+         "id": "B",
+         "emoji": "🐜",
+         "name": "小小的",
+         "bg": "#FFF0D6",
+         "val": "small"
+        }
+       ]
+      }
+     ],
+     "cards": [
+      {
+       "emoji": "🐔",
+       "bg": "#FFF3CC",
+       "legs": "two",
+       "size": "small",
+       "name": "小鸡"
+      },
+      {
+       "emoji": "🐄",
+       "bg": "#EAEAEA",
+       "legs": "four",
+       "size": "big",
+       "name": "奶牛"
+      },
+      {
+       "emoji": "🐧",
+       "bg": "#FFF3CC",
+       "legs": "two",
+       "size": "big",
+       "name": "企鹅"
+      },
+      {
+       "emoji": "🐱",
+       "bg": "#EAEAEA",
+       "legs": "four",
+       "size": "small",
+       "name": "小猫"
+      }
+     ],
+     "explain": "小鸡是两条腿、也是小小的。它有两个家可以去！一个东西可以有好几个\"对\"的答案哦。",
+     "explanation": "小鸡是两条腿、也是小小的。它有两个家可以去！一个东西可以有好几个\"对\"的答案哦。"
+    },
+    "time": 1790408095812
+   }
+  ],
+  "exams": [],
+  "grow": {
+   "brave": 16,
+   "tells": 0,
+   "hints": 15,
+   "calms": 0,
+   "guesses": 1,
+   "yet": 0,
+   "switches": 14,
+   "switchWin": 14,
+   "flexPay": 4,
+   "planbOk": 0,
+   "moodChecks": 0,
+   "days": [
+    "2026-09-26"
+   ],
+   "mood": {
+    "2026-09-25": "sun",
+    "2026-09-26": "sun"
+   }
+  }
+ },
+ "yaya_progress_v1_%E6%B5%8B%E8%AF%95%E5%B0%8F%E6%9C%8B%E5%8F%8B": {
+  "v": "6.5",
+  "profile": {
+   "name": "测试小朋友",
+   "avatar": "🌱",
+   "created": 1790342177754,
+   "updated": 1790399317130,
+   "granted": true
+  },
+  "levels": {
+   "math_num05": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "hanzi_look": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "pinyin_listen": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "logic_bridge": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "iq_seq": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "aoshu_queue": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "life_shop": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "memory_match": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "science_shadow": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "nature_weather": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "animal_babies": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "art_colors": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "lab_mix": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "why_sky": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "exam_math": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "mid_daily": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "after_addsub10": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "paper_math": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "eng_abc": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "mind_unit": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "heart_feel": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "teach_math": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   },
+   "habit_brush": {
+    "stars": 1,
+    "done": true,
+    "lastPlay": 1790342177755
+   }
+  },
+  "moduleStats": {},
+  "stars": 23,
+  "bonusStars": 0,
+  "seeds": 12,
+  "seedTypes": [],
+  "garden": [],
+  "farm": {
+   "coins": 200,
+   "xp": 0,
+   "scarecrow": 0
+  },
+  "game": {
+   "energy": 0,
+   "tickets": 0,
+   "ticketDay": "2026-09-26",
+   "ticketsToday": 0,
+   "greeted": true,
+   "jumpBest": 0,
+   "sokoDone": 0,
+   "skin": "butterfly",
+   "bounceDone": 0,
+   "memBest": 0,
+   "ravenBest": 0
+  },
+  "quests": {
+   "day": "",
+   "answered": 0,
+   "played": false,
+   "harvested": false,
+   "claimed": false
+  },
+  "settings": {
+   "dailyMinutes": 15,
+   "restInterval": 10,
+   "volume": 0.8,
+   "voiceRate": 1,
+   "voiceOn": true,
+   "readOptions": true,
+   "voiceEngine": "auto",
+   "ttsVoice": "zh-CN-XiaoxiaoNeural",
+   "customPraise": [],
+   "customGently": [],
+   "highContrast": false,
+   "lastRestTs": 0,
+   "questionsPerLevel": 6,
+   "showKnowledgeTag": true
+  },
+  "daily": {
+   "date": "2026-09-26",
+   "minutes": 0,
+   "lastStudy": 0,
+   "limitRestShown": false
+  },
+  "restUntil": 0,
+  "interests": {},
+  "errors": [],
+  "exams": [],
+  "grow": {
+   "brave": 0,
+   "tells": 0,
+   "hints": 0,
+   "calms": 0,
+   "guesses": 0,
+   "yet": 0,
+   "switches": 0,
+   "switchWin": 0,
+   "flexPay": 0,
+   "planbOk": 0,
+   "moodChecks": 0,
+   "days": [],
+   "mood": {
+    "2026-09-25": "sun",
+    "2026-09-26": "storm"
+   }
+  }
+ },
+ "yaya_progress_v1_index": [
+  {
+   "name": "欢欢",
+   "avatar": "🌱"
+  },
+  {
+   "name": "测试小朋友",
+   "avatar": "🌱"
+  }
+ ]
+}
