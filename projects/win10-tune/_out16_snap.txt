@@ -1,0 +1,907 @@
+# _whatchanged.ps1   2026-09-13 12:56:26
+# 目标区间: 2026-02-25 ~ 2026-03-15
+
+==============================================================================
+  1. 关键目录里在 2026-02-25 ~ 03-15 之间被改动的文件
+==============================================================================
+
+--- C:\Windows\System32\drivers ---
+  命中 158 个
+      2026-03-04 14:58:08        66,048 B  Microsoft.Bluetooth.AvrcpTransport.sys
+      2026-03-04 14:58:08        43,008 B  BtaMPM.sys
+      2026-03-04 14:58:09       340,480 B  xboxgip.sys
+      2026-03-04 14:58:09        47,104 B  devauthe.sys
+      2026-03-04 14:58:09        61,952 B  xinputhid.sys
+      2026-03-04 14:58:09       135,168 B  hdaudbus.sys
+      2026-03-04 14:58:09       207,872 B  USBAUDIO.sys
+      2026-03-04 14:58:09        97,792 B  drmk.sys
+      2026-03-04 14:58:09        17,360 B  drmkaud.sys
+      2026-03-04 14:58:09       388,608 B  portcls.sys
+      2026-03-04 14:58:12        83,456 B  monitor.sys
+      2026-03-04 14:58:12        43,008 B  usbprint.sys
+      2026-03-04 14:58:12       420,448 B  intelpep.sys
+      2026-03-04 14:58:12        27,784 B  IntelTA.sys
+      2026-03-04 14:58:12        37,888 B  TsUsbGD.sys
+      2026-03-04 14:58:12       812,416 B  acpi.sys
+      2026-03-04 14:58:12       175,616 B  cdrom.sys
+      2026-03-04 14:58:12       219,560 B  processr.sys
+      2026-03-04 14:58:12       235,920 B  intelppm.sys
+      2026-03-04 14:58:12       210,856 B  amdk8.sys
+      2026-03-04 14:58:12       214,912 B  amdppm.sys
+      2026-03-04 14:58:12       101,856 B  disk.sys
+      2026-03-04 14:58:12       119,272 B  sbp2port.sys
+      2026-03-04 14:58:12        92,136 B  volmgr.sys
+      2026-03-04 14:58:13       294,256 B  msiscsi.sys
+      2026-03-04 14:58:13       118,704 B  IPMIDrv.sys
+      2026-03-04 14:58:13        21,480 B  msisadrv.sys
+      2026-03-04 14:58:13        24,040 B  isapnp.sys
+      2026-03-04 14:58:13        31,200 B  atapi.sys
+      2026-03-04 14:58:13       225,256 B  ataport.sys
+      2026-03-04 14:58:13        17,896 B  pciide.sys
+      2026-03-04 14:58:13        57,832 B  pciidex.sys
+      2026-03-04 14:58:13        20,976 B  intelide.sys
+      2026-03-04 14:58:13       187,376 B  storahci.sys
+      2026-03-04 14:58:13       473,488 B  pci.sys
+      2026-03-04 14:58:13       142,304 B  pmem.sys
+      2026-03-04 14:58:13       159,728 B  scmbus.sys
+      2026-03-04 14:58:13       165,232 B  stornvme.sys
+      2026-03-04 14:58:13        66,528 B  storufs.sys
+      2026-03-04 14:58:13        83,824 B  uaspstor.sys
+      2026-03-04 14:58:13        81,408 B  usbser.sys
+      2026-03-04 14:58:14       106,496 B  Microsoft.Bluetooth.Legacy.LEEnumerator.sys
+      2026-03-04 14:58:14       120,320 B  hidbth.sys
+      2026-03-04 14:58:14        44,032 B  hidusb.sys
+      2026-03-04 14:58:14       233,472 B  hidclass.sys
+      2026-03-04 14:58:14        46,080 B  hidparse.sys
+      2026-03-04 14:58:14        62,976 B  hidi2c.sys
+      2026-03-04 14:58:14       104,448 B  hidspi.sys
+      2026-03-04 14:58:14       169,440 B  ufxsynopsys.sys
+      2026-03-04 14:58:14       191,872 B  usbccgp.sys
+      2026-03-04 14:58:14       649,600 B  USBHUB3.SYS
+      2026-03-04 14:58:14        30,208 B  usbohci.sys
+      2026-03-04 14:58:14       474,512 B  usbport.sys
+      2026-03-04 14:58:14       527,232 B  usbhub.sys
+      2026-03-04 14:58:14        87,424 B  usbehci.sys
+      2026-03-04 14:58:14        39,424 B  usbuhci.sys
+      2026-03-04 14:58:14        34,192 B  usbd.sys
+      2026-03-04 14:58:14       139,632 B  USBSTOR.SYS
+      2026-03-04 14:58:14       308,168 B  sdbus.sys
+      2026-03-04 14:58:14       198,560 B  dumpsd.sys
+      2026-03-04 14:58:14       105,328 B  sdstor.sys
+      2026-03-04 14:58:14       259,528 B  tpm.sys
+      2026-03-04 14:58:17       642,992 B  Vid.sys
+      2026-03-04 14:58:18        42,880 B  HyperVideo.sys
+      2026-03-04 14:58:18        55,272 B  vmstorfl.sys
+      2026-03-04 14:58:18        45,424 B  storvsc.sys
+      2026-03-04 14:58:18       169,344 B  vmbus.sys
+      2026-03-04 14:58:18        36,208 B  hvcrash.sys
+      2026-03-04 14:58:18        91,504 B  vpci.sys
+      2026-03-04 14:58:18         6,656 B  Synth3dVsc.sys
+      2026-03-04 14:58:18         8,192 B  RfxVmt.sys
+      2026-03-04 14:58:21       137,728 B  tsusbhub.sys
+      2026-03-04 14:58:36        58,328 B  iorate.sys
+      2026-03-04 14:58:37        32,256 B  KNetPwrDepBroker.sys
+      2026-03-04 14:58:38       434,576 B  fastfat.sys
+      2026-03-04 14:58:41       261,632 B  winnat.sys
+      2026-03-04 14:58:46       118,784 B  UCPD.sys
+      2026-03-04 14:58:47       106,472 B  sdport.sys
+      2026-03-04 14:58:47       699,392 B  Acx01000.sys
+      2026-03-04 14:58:48        71,152 B  fsdepends.sys
+      2026-03-04 14:58:48       166,784 B  pdc.sys
+      2026-03-04 14:58:50       823,808 B  PEAuth.sys
+      2026-03-04 14:58:52       117,760 B  bowser.sys
+      2026-03-04 14:59:00        77,824 B  vwififlt.sys
+      2026-03-04 14:59:28        74,752 B  watchdog.sys
+      2026-03-04 14:59:29       189,896 B  msgpioclx.sys
+      2026-03-04 15:00:02        82,312 B  CEA.sys
+      2026-03-04 15:00:02       162,784 B  pacer.sys
+      2026-03-04 15:00:08        95,232 B  cimfs.sys
+      2026-03-04 15:00:08       146,872 B  bindflt.sys
+      2026-03-04 15:00:08        93,184 B  wcnfs.sys
+      2026-03-04 15:00:08       228,352 B  ipnat.sys
+      2026-03-04 15:00:08        58,336 B  condrv.sys
+      2026-03-04 15:00:09        47,104 B  IndirectKmd.sys
+      2026-03-04 15:00:10        92,160 B  HidSpiCx.sys
+      2026-03-04 15:00:10        90,096 B  SpbCx.sys
+      2026-03-04 15:00:10       160,256 B  UcmCx.sys
+      2026-03-04 15:00:10       113,152 B  UcmUcsiCx.sys
+      2026-03-04 15:00:10       325,608 B  ufx01000.sys
+      2026-03-04 15:00:10        32,768 B  dumpsdport.sys
+      2026-03-04 15:00:11        84,056 B  WindowsTrustedRT.sys
+      2026-03-04 15:00:11        94,152 B  storqosflt.sys
+      2026-03-04 15:00:35        40,832 B  Dumpata.sys
+      2026-03-04 15:00:38       235,376 B  wof.sys
+      2026-03-04 15:00:44       323,440 B  msquic.sys
+      2026-03-04 15:00:49        54,664 B  werkernel.sys
+      2026-03-04 15:00:50       446,456 B  Classpnp.sys
+      2026-03-04 15:00:50       429,968 B  fltMgr.sys
+      2026-03-04 15:00:50        34,288 B  hwpolicy.sys
+      2026-03-04 15:00:50        90,056 B  npfs.sys
+      2026-03-04 15:00:53       184,704 B  partmgr.sys
+      2026-03-04 15:00:53       829,880 B  Wdf01000.sys
+      2026-03-04 15:00:53        60,288 B  WdfLdr.sys
+      2026-03-04 15:00:54       210,944 B  NetAdapterCx.sys
+      2026-03-04 15:00:55       102,832 B  crashdmp.sys
+      2026-03-04 15:00:58       150,960 B  tm.sys
+      2026-03-04 15:00:58       154,112 B  dfsc.sys
+      2026-03-04 15:00:58       136,080 B  mup.sys
+      2026-03-04 15:00:58       463,744 B  rdbss.sys
+      2026-03-04 15:00:59        41,344 B  Diskdump.sys
+      2026-03-04 15:00:59        38,384 B  Dumpstorport.sys
+      2026-03-04 15:00:59        20,480 B  Dmpusbstor.sys
+      2026-03-04 15:01:06       189,296 B  scsiport.sys
+      2026-03-04 15:01:17       456,704 B  ks.sys
+      2026-03-04 15:01:17        43,520 B  mskssrv.sys
+      2026-03-04 15:01:17        36,864 B  ksthunk.sys
+      2026-03-04 15:01:19       305,152 B  ahcache.sys
+      2026-03-04 15:01:21       102,320 B  dam.sys
+      2026-03-04 15:01:32       129,024 B  tunnel.sys
+      2026-03-04 15:01:33       348,160 B  netbt.sys
+      2026-03-04 15:01:33       135,168 B  NdisImPlatform.sys
+      2026-03-04 15:01:33        48,128 B  afunix.sys
+      2026-03-04 15:01:41        20,480 B  rasacd.sys
+      2026-03-04 15:01:41        91,648 B  ipfltdrv.sys
+      2026-03-04 15:01:42       208,384 B  ndiswan.sys
+      2026-03-04 15:01:42       112,640 B  rasl2tp.sys
+      2026-03-04 15:01:42       105,984 B  raspptp.sys
+      2026-03-04 15:01:42        87,552 B  rassstp.sys
+      2026-03-04 15:01:42        89,088 B  raspppoe.sys
+      2026-03-04 15:01:43        24,064 B  usb8023.sys
+      2026-03-04 15:01:49       431,088 B  volsnap.sys
+      2026-03-04 15:03:20       100,320 B  winhvr.sys
+      2026-03-04 15:03:32       100,864 B  cdfs.sys
+      2026-03-04 15:03:36        96,232 B  EhStorClass.sys
+      2026-03-04 15:03:37       129,536 B  bridge.sys
+      2026-03-04 15:03:55       160,768 B  rmcast.sys
+      2026-03-04 15:04:12       131,560 B  PktMon.sys
+      2026-03-04 15:04:15        47,104 B  modem.sys
+      2026-03-04 15:04:18        42,368 B  winhv.sys
+      2026-03-04 15:04:18       119,200 B  vmbkmcl.sys
+      2026-03-04 15:04:23       165,888 B  mrxdav.sys
+      2026-03-04 15:05:03       175,472 B  AppvVemgr.sys
+      2026-03-04 15:05:03       156,016 B  AppvVfs.sys
+      2026-03-04 15:05:03       140,144 B  AppVStrm.sys
+      2026-03-04 15:05:06        42,456 B  UevAgentDriver.sys
+      2026-03-04 15:05:11        30,088 B  kbldfltr.sys
+      2026-03-04 15:17:20            <目录>  mde
+      2026-03-04 15:17:34            <目录>  en-US
+
+--- C:\Windows\INF ---
+  命中 278 个
+      2026-03-04 14:42:59       436,594 B  oem6.inf
+      2026-03-04 14:43:01       575,380 B  oem6.PNF
+      2026-03-04 14:58:08        12,906 B  microsoft_bluetooth_a2dp.inf
+      2026-03-04 14:58:08         3,664 B  microsoft_bluetooth_avrcptransport.inf
+      2026-03-04 14:58:08         2,560 B  btampm.inf
+      2026-03-04 14:58:08        12,500 B  microsoft_bluetooth_hfp.inf
+      2026-03-04 14:58:08         8,316 B  dc1-controller.inf
+      2026-03-04 14:58:09         4,672 B  xboxgip.inf
+      2026-03-04 14:58:09        20,974 B  xinputhid.inf
+      2026-03-04 14:58:09         6,292 B  xusb22.inf
+      2026-03-04 14:58:09         7,728 B  netwmbclass.inf
+      2026-03-04 14:58:09         4,062 B  tsprint.inf
+      2026-03-04 14:58:09       106,864 B  acxhdaudiop.inf
+      2026-03-04 14:58:09         7,502 B  ehstorpwddrv.inf
+      2026-03-04 14:58:09         6,200 B  hdaudbus.inf
+      2026-03-04 14:58:09        55,744 B  mdmbtmdm.inf
+      2026-03-04 14:58:09        93,008 B  wdma_usb.inf
+      2026-03-04 14:58:09        26,966 B  wdmaudio.inf
+      2026-03-04 14:58:09       137,070 B  mdmirmdm.inf
+      2026-03-04 14:58:09         9,076 B  modemcsa.inf
+      2026-03-04 14:58:11        14,142 B  sti.inf
+      2026-03-04 14:58:12         5,822 B  wsdprint.inf
+      2026-03-04 14:58:12         5,660 B  wsdscdrv.inf
+      2026-03-04 14:58:12       790,442 B  monitor.inf
+      2026-03-04 14:58:12         3,642 B  usbprint.inf
+      2026-03-04 14:58:12         5,694 B  tpmvsc.inf
+      2026-03-04 14:58:12         9,084 B  rdpidd.inf
+      2026-03-04 14:58:12         4,140 B  intelpep.inf
+      2026-03-04 14:58:12         2,480 B  c_diskdrive.inf
+      2026-03-04 14:58:12         3,802 B  intelta.inf
+      2026-03-04 14:58:12         5,016 B  tsgenericusbdriver.inf
+      2026-03-04 14:58:12         4,152 B  acpi.inf
+      2026-03-04 14:58:12         8,620 B  cdrom.inf
+      2026-03-04 14:58:12        13,760 B  cpu.inf
+      2026-03-04 14:58:12        12,790 B  disk.inf
+      2026-03-04 14:58:12         2,900 B  sbp2.inf
+      2026-03-04 14:58:12         3,688 B  volmgr.inf
+      2026-03-04 14:58:12         7,162 B  iscsi.inf
+      2026-03-04 14:58:13         4,016 B  ipmidrv.inf
+      2026-03-04 14:58:13       147,750 B  machine.inf
+      2026-03-04 14:58:13        62,510 B  mshdc.inf
+      2026-03-04 14:58:13        16,940 B  pci.inf
+      2026-03-04 14:58:13         2,694 B  pmem.inf
+      2026-03-04 14:58:13         3,496 B  scmbus.inf
+      2026-03-04 14:58:13        18,152 B  stornvme.inf
+      2026-03-04 14:58:13        17,380 B  storufs.inf
+      2026-03-04 14:58:13         4,068 B  uaspstor.inf
+      2026-03-04 14:58:13         6,704 B  usbser.inf
+      2026-03-04 14:58:13         4,546 B  basicdisplay.inf
+      2026-03-04 14:58:13         3,516 B  basicrender.inf
+      2026-03-04 14:58:13         4,718 B  mdmagm64.inf
+      2026-03-04 14:58:13        77,118 B  mdmags64.inf
+      2026-03-04 14:58:13         7,356 B  mdmmot64.inf
+      2026-03-04 14:58:13         3,788 B  remoteposdrv.inf
+      2026-03-04 14:58:13        15,122 B  UsbccidDriver.inf
+      2026-03-04 14:58:13         5,918 B  miradisp.inf
+      2026-03-04 14:58:13        14,834 B  SensorsHidClassDriver.inf
+      2026-03-04 14:58:14        10,940 B  bthleenum.inf
+      2026-03-04 14:58:14         4,158 B  hidbth.inf
+      2026-03-04 14:58:14         7,746 B  hidbthle.inf
+      2026-03-04 14:58:14        74,518 B  input.inf
+      2026-03-04 14:58:14         5,160 B  hidi2c.inf
+      2026-03-04 14:58:14         6,698 B  hidspi_km.inf
+      2026-03-04 14:58:14         7,674 B  ufxsynopsys.inf
+      2026-03-04 14:58:14        41,484 B  usb.inf
+      2026-03-04 14:58:14        11,162 B  usbhub3.inf
+      2026-03-04 14:58:14        77,558 B  usbport.inf
+      2026-03-04 14:58:14        31,538 B  usbstor.inf
+      2026-03-04 14:58:14         3,012 B  storfwupdate.inf
+      2026-03-04 14:58:14        41,704 B  sdbus.inf
+      2026-03-04 14:58:14         4,694 B  sdstor.inf
+      2026-03-04 14:58:14        11,420 B  tpm.inf
+      2026-03-04 14:58:15         4,014 B  bthprint.inf
+      2026-03-04 14:58:15         8,144 B  sensorsalsdriver.inf
+      2026-03-04 14:58:15         3,480 B  display.inf
+      2026-03-04 14:58:15         5,196 B  sensorsservicedriver.inf
+      2026-03-04 14:58:17         6,774 B  wvid.inf
+      2026-03-04 14:58:17         4,074 B  HidTelephonyDriver.inf
+      2026-03-04 14:58:18         7,510 B  rdcameradriver.inf
+      2026-03-04 14:58:18         4,850 B  wfcvsc.inf
+      2026-03-04 14:58:18         3,824 B  wvmbusvideo.inf
+      2026-03-04 14:58:18         3,760 B  wstorflt.inf
+      2026-03-04 14:58:18         3,792 B  wstorvsc.inf
+      2026-03-04 14:58:18         4,622 B  wvmbus.inf
+      2026-03-04 14:58:18         3,254 B  whvcrash.inf
+      2026-03-04 14:58:18         4,944 B  wvpci.inf
+      2026-03-04 14:58:18         4,518 B  wsynth3dvsc.inf
+      2026-03-04 14:58:21        93,408 B  rdvgwddmdx11.inf
+      2026-03-04 14:58:21         4,414 B  tsusbhub.inf
+      2026-03-04 14:58:21        11,138 B  wpdcomp.inf
+      2026-03-04 14:58:21         4,650 B  wpdfs.inf
+      2026-03-04 14:58:21        25,868 B  wpdmtp.inf
+      2026-03-04 14:58:47        29,410 B  defltwk.inf
+      2026-03-04 14:58:47        39,580 B  defltrdsh.inf
+      2026-03-04 14:58:47         1,142 B  rdshup.inf
+      2026-03-04 14:58:47         9,546 B  puwk.inf
+      2026-03-04 14:58:47        29,410 B  defltbase.inf
+      2026-03-04 14:58:47        31,456 B  dwup-noregkeys.inf
+      2026-03-04 14:58:47        39,628 B  dwup.inf
+      2026-03-04 15:01:13       726,510 B  fontsetup.inf
+      2026-03-04 15:01:40         7,740 B  printupg.inf
+      2026-03-04 15:01:43        31,646 B  sceregvl.inf
+      2026-03-04 15:01:43        18,674 B  secrecs.inf
+      2026-03-04 15:20:33         6,012 B  audioendpoint.PNF
+      2026-03-04 15:25:35     1,163,660 B  monitor.PNF
+      2026-03-04 15:26:12       153,348 B  machine.PNF
+      2026-03-04 15:26:13        66,668 B  usb.PNF
+      2026-03-04 15:26:13       161,572 B  rt640x64.PNF
+      2026-03-04 15:26:13       113,356 B  keyboard.PNF
+      2026-03-04 15:26:13         9,876 B  cmbatt.PNF
+      2026-03-04 15:26:13        92,884 B  msmouse.PNF
+      2026-03-04 15:26:13         7,148 B  printqueue.PNF
+      2026-03-04 15:26:13         8,484 B  volmgr.PNF
+      2026-03-04 15:26:13        23,284 B  netrasa.PNF
+      2026-03-04 15:26:13        10,660 B  hdaudbus.PNF
+      2026-03-04 15:26:13         7,964 B  basicdisplay.PNF
+      2026-03-04 15:26:13        21,284 B  pci.PNF
+      2026-03-04 15:26:13       134,716 B  usbport.PNF
+      2026-03-04 15:26:13        66,028 B  mshdc.PNF
+      2026-03-04 15:26:13         8,692 B  wmiacpi.PNF
+      2026-03-04 15:26:13         9,260 B  wvid.PNF
+      2026-03-04 15:26:13         6,972 B  netavpna.PNF
+      2026-03-04 15:26:13         7,620 B  compositebus.PNF
+      2026-03-04 15:26:13        16,716 B  disk.PNF
+      2026-03-04 15:26:13         8,172 B  vdrvroot.PNF
+      2026-03-04 15:26:13         9,740 B  kdnic.PNF
+      2026-03-04 15:26:13        10,116 B  netvwifimp.PNF
+      2026-03-04 15:26:13         6,028 B  volume.PNF
+      2026-03-04 15:26:14        10,100 B  umbus.PNF
+      2026-03-04 15:26:14         7,476 B  ChargeArbitration.PNF
+      2026-03-04 15:26:14         5,188 B  hal.PNF
+      2026-03-04 15:26:14        10,380 B  acpi.PNF
+      2026-03-04 15:26:14         7,732 B  basicrender.PNF
+      2026-03-04 15:26:14         6,772 B  netsstpa.PNF
+      2026-03-04 15:26:14         6,284 B  ndisvirtualbus.PNF
+      2026-03-04 15:26:14         7,796 B  mssmbios.PNF
+      2026-03-04 15:26:14         7,372 B  swenum.PNF
+      2026-03-04 15:26:14        20,028 B  cpu.PNF
+      2026-03-04 15:26:14        18,996 B  1394.PNF
+      2026-03-04 15:26:14         9,948 B  3ware.PNF
+      2026-03-04 15:26:14         7,420 B  acpidev.PNF
+      2026-03-04 15:26:14         6,892 B  acpipagr.PNF
+      2026-03-04 15:26:14         7,468 B  acpipmi.PNF
+      2026-03-04 15:26:14         7,516 B  acpitime.PNF
+      2026-03-04 15:26:15        27,940 B  adp80xx.PNF
+      2026-03-04 15:26:15         8,844 B  amdgpio2.PNF
+      2026-03-04 15:26:15         6,780 B  amdi2c.PNF
+      2026-03-04 15:26:15        14,548 B  amdsata.PNF
+      2026-03-04 15:26:15        12,028 B  amdsbs.PNF
+      2026-03-04 15:26:15        63,276 B  arcsas.PNF
+      2026-03-04 15:26:15        13,060 B  netbvbda.PNF
+      2026-03-04 15:26:15         7,708 B  display.PNF
+      2026-03-04 15:26:15         5,140 B  microsoft_bluetooth_a2dp_src.PNF
+      2026-03-04 15:26:15         5,428 B  microsoft_bluetooth_hfp_hf.PNF
+      2026-03-04 15:26:15        15,740 B  bthleenum.PNF
+      2026-03-04 15:26:15         5,100 B  bthspp.PNF
+      2026-03-04 15:26:15         8,524 B  virtdisk.PNF
+      2026-03-04 15:26:15         7,924 B  buttonconverter.PNF
+      2026-03-04 15:26:15        11,500 B  cdrom.PNF
+      2026-03-04 15:26:15        18,804 B  cht4sx64.PNF
+      2026-03-04 15:26:15        94,100 B  cht4vx64.PNF
+      2026-03-04 15:26:15        20,748 B  circlass.PNF
+      2026-03-04 15:26:16         7,932 B  wstorflt.PNF
+      2026-03-04 15:26:16         6,564 B  wdmvsc.PNF
+      2026-03-04 15:26:16        26,420 B  wdmaudio.PNF
+      2026-03-04 15:26:16       259,572 B  netevbda.PNF
+      2026-03-04 15:26:16         8,428 B  ehstortcgdrv.PNF
+      2026-03-04 15:26:16         6,140 B  fdc.PNF
+      2026-03-04 15:26:16         9,668 B  flpydisk.PNF
+      2026-03-04 15:26:16         7,364 B  wgencounter.PNF
+      2026-03-04 15:26:16         8,924 B  genericusbfn.PNF
+      2026-03-04 15:26:16         7,468 B  hidbatt.PNF
+      2026-03-04 15:26:16        10,044 B  hidbth.PNF
+      2026-03-04 15:26:16         9,428 B  hidi2c.PNF
+      2026-03-04 15:26:16         9,620 B  hidinterrupt.PNF
+      2026-03-04 15:26:16        34,444 B  hidir.PNF
+      2026-03-04 15:26:16        10,772 B  hidspi_km.PNF
+      2026-03-04 15:26:16       142,172 B  input.PNF
+      2026-03-04 15:26:16        27,756 B  hpsamd.PNF
+      2026-03-04 15:26:16         6,596 B  whvcrash.PNF
+      2026-03-04 15:26:16         6,924 B  whyperkbd.PNF
+      2026-03-04 15:26:16         7,732 B  wvmbusvideo.PNF
+      2026-03-04 15:26:17         7,452 B  iagpio.PNF
+      2026-03-04 15:26:17         8,116 B  iai2c.PNF
+      2026-03-04 15:26:17        13,668 B  iaLPSS2i_GPIO2_SKL.PNF
+      2026-03-04 15:26:17        12,692 B  iaLPSS2i_GPIO2_BXT_P.PNF
+      2026-03-04 15:26:17        13,308 B  iaLPSS2i_GPIO2_CNL.PNF
+      2026-03-04 15:26:17        12,620 B  iaLPSS2i_GPIO2_GLK.PNF
+      2026-03-04 15:26:17        20,668 B  iaLPSS2i_I2C_SKL.PNF
+      2026-03-04 15:26:17        17,124 B  iaLPSS2i_I2C_BXT_P.PNF
+      2026-03-04 15:26:17        25,796 B  iaLPSS2i_I2C_CNL.PNF
+      2026-03-04 15:26:17        17,220 B  iaLPSS2i_I2C_GLK.PNF
+      2026-03-04 15:26:17        12,396 B  ialpssi_gpio.PNF
+      2026-03-04 15:26:17        13,380 B  ialpssi_i2c.PNF
+      2026-03-04 15:26:17        21,388 B  iastorav.PNF
+      2026-03-04 15:26:17        16,412 B  iastorv.PNF
+      2026-03-04 15:26:17        81,092 B  mlx4_bus.PNF
+      2026-03-04 15:26:17         7,404 B  intelpep.PNF
+      2026-03-04 15:26:17         6,788 B  intelpmax.PNF
+      2026-03-04 15:26:17         7,076 B  ipmidrv.PNF
+      2026-03-04 15:26:17        11,124 B  iscsi.PNF
+      2026-03-04 15:26:17        34,316 B  ItSas35i.PNF
+      2026-03-04 15:26:17        11,828 B  lsi_sas.PNF
+      2026-03-04 15:26:17        26,428 B  lsi_sas2i.PNF
+      2026-03-04 15:26:17        33,172 B  lsi_sas3i.PNF
+      2026-03-04 15:26:17         9,764 B  lsi_sss.PNF
+      2026-03-04 15:26:17         8,596 B  mausbhost.PNF
+      2026-03-04 15:26:17        15,060 B  megasas.PNF
+      2026-03-04 15:26:17        12,596 B  megasas2i.PNF
+      2026-03-04 15:26:17        21,460 B  megasas35i.PNF
+      2026-03-04 15:26:18       364,892 B  megasr.PNF
+      2026-03-04 15:26:18         7,628 B  microsoft_bluetooth_avrcptransport.PNF
+      2026-03-04 15:26:18        11,908 B  msgpiowin32.PNF
+      2026-03-04 15:26:18        12,916 B  hidbthle.PNF
+      2026-03-04 15:26:18        18,532 B  ksfilter.PNF
+      2026-03-04 15:26:18        13,148 B  mvumis.PNF
+      2026-03-04 15:26:19         8,780 B  nvdimm.PNF
+      2026-03-04 15:26:19        20,324 B  nvraid.PNF
+      2026-03-04 15:26:19        36,484 B  msports.PNF
+      2026-03-04 15:26:19        90,180 B  pcmcia.PNF
+      2026-03-04 15:26:19        27,828 B  percsas2i.PNF
+      2026-03-04 15:26:19        18,220 B  percsas3i.PNF
+      2026-03-04 15:26:19         7,892 B  pmem.PNF
+      2026-03-04 15:26:19         8,908 B  memory.PNF
+      2026-03-04 15:26:19         7,732 B  rhproxy.PNF
+      2026-03-04 15:26:19         7,444 B  ws3cap.PNF
+      2026-03-04 15:26:19         7,764 B  sbp2.PNF
+      2026-03-04 15:26:19         8,260 B  scmbus.PNF
+      2026-03-04 15:26:19        52,348 B  sdbus.PNF
+      2026-03-04 15:26:19         6,292 B  SDFRd.PNF
+      2026-03-04 15:26:19         9,332 B  sdstor.PNF
+      2026-03-04 15:26:20         9,380 B  sisraid2.PNF
+      2026-03-04 15:26:20         8,356 B  sisraid4.PNF
+      2026-03-04 15:26:20        13,068 B  SmartSAMD.PNF
+      2026-03-04 15:26:20        20,564 B  stexstor.PNF
+      2026-03-04 15:26:20        19,956 B  stornvme.PNF
+      2026-03-04 15:26:20        21,700 B  storufs.PNF
+      2026-03-04 15:26:20         8,476 B  wstorvsc.PNF
+      2026-03-04 15:26:20         7,468 B  wsynth3dvsc.PNF
+      2026-03-04 15:26:20         7,980 B  intelta.PNF
+      2026-03-04 15:26:20         7,340 B  termmou.PNF
+      2026-03-04 15:26:20        13,356 B  tpm.PNF
+      2026-03-04 15:26:20         8,508 B  tsgenericusbdriver.PNF
+      2026-03-04 15:26:20         8,372 B  tsusbhub.PNF
+      2026-03-04 15:26:20         8,356 B  uaspstor.PNF
+      2026-03-04 15:26:20         6,796 B  UcmUcsiAcpiClient.PNF
+      2026-03-04 15:26:20         8,292 B  ufxchipidea.PNF
+      2026-03-04 15:26:20        10,620 B  ufxsynopsys.PNF
+      2026-03-04 15:26:20         7,404 B  urschipidea.PNF
+      2026-03-04 15:26:20         6,972 B  urssynopsys.PNF
+      2026-03-04 15:26:21        96,492 B  wdma_usb.PNF
+      2026-03-04 15:26:21        21,668 B  usbaudio2.PNF
+      2026-03-04 15:26:21        60,212 B  usbcir.PNF
+      2026-03-04 15:26:21        19,148 B  usbhub3.PNF
+      2026-03-04 15:26:21         7,260 B  usbprint.PNF
+      2026-03-04 15:26:21         9,868 B  usbser.PNF
+      2026-03-04 15:26:21        57,996 B  usbstor.PNF
+      2026-03-04 15:26:21         5,980 B  BthLCPen.PNF
+      2026-03-04 15:26:21         8,740 B  vrd.PNF
+      2026-03-04 15:26:21         8,636 B  wvmbus.PNF
+      2026-03-04 15:26:21         7,508 B  wvmbushid.PNF
+      2026-03-04 15:26:21         6,588 B  wvmgid.PNF
+      2026-03-04 15:26:21         8,676 B  wvpci.PNF
+      2026-03-04 15:26:21        10,180 B  vsmraid.PNF
+      2026-03-04 15:26:21        10,676 B  vstxraid.PNF
+      2026-03-04 15:26:21         8,556 B  hiddigi.PNF
+      2026-03-04 15:26:21         8,124 B  WindowsTrustedRTProxy.PNF
+      2026-03-04 15:26:21         9,420 B  winusb.PNF
+      2026-03-04 15:26:21         8,388 B  HidTelephonyDriver.PNF
+      2026-03-04 15:26:21         9,492 B  wpdfs.PNF
+      2026-03-04 15:26:22         6,892 B  xboxgip.PNF
+      2026-03-04 15:26:22        19,404 B  xinputhid.PNF
+      2026-03-06 17:53:56        18,164 B  microsoft_bluetooth_a2dp.PNF
+      2026-03-06 17:53:56        18,316 B  microsoft_bluetooth_hfp.PNF
+      2026-03-06 17:53:56        62,876 B  mdmbtmdm.PNF
+      2026-03-06 17:53:56         6,388 B  umpass.PNF
+      2026-03-06 17:53:56         9,260 B  hidvhf.PNF
+      2026-03-06 18:09:00         6,860 B  c_swdevice.PNF
+
+--- C:\Windows\Fonts ---
+  命中 16 个
+      2026-03-04 14:59:44    19,704,352 B  msyh.ttc
+      2026-03-04 14:59:44       264,272 B  segmdl2.ttf
+      2026-03-04 14:59:44    18,316,748 B  simsun.ttc
+      2026-03-04 15:00:12    21,894,056 B  simsunb.ttf
+      2026-03-04 15:00:12     3,549,508 B  SimsunExtG.ttf
+      2026-03-04 15:01:13    19,267,584 B  StaticCache.dat
+      2026-03-04 15:03:33    12,189,612 B  msyhl.ttc
+      2026-03-04 15:03:34    16,883,552 B  msyhbd.ttc
+      2026-03-04 15:03:34    14,441,192 B  msjhbd.ttc
+      2026-03-04 15:05:49    17,773,244 B  NotoSansSC-VF.ttf
+      2026-03-04 15:05:50    16,324,168 B  Deng.ttf
+      2026-03-04 15:05:50    16,450,596 B  Dengb.ttf
+      2026-03-04 15:05:51    15,437,648 B  Dengl.ttf
+      2026-03-04 15:05:51    10,570,564 B  simfang.ttf
+      2026-03-04 15:05:52     9,745,792 B  simhei.ttf
+      2026-03-04 15:05:52    11,779,732 B  simkai.ttf
+
+--- C:\Windows\System32\config ---
+  命中 1 个
+      2026-03-04 15:18:14            <目录>  TxR
+
+--- C:\Windows\System32\spool\drivers\x64\3 ---
+  命中 1 个
+      2026-03-04 14:58:10     1,025,024 B  PCL5URES.DLL
+
+--- C:\Windows\System32\DriverStore\FileRepository ---
+  命中 89 个
+      2026-03-04 14:42:57            <目录>  netathrx.inf_amd64_220db23f5419ea8d
+      2026-03-04 14:43:04            <目录>  athw10x.inf_amd64_88ea2a32ba460039
+      2026-03-04 15:14:01            <目录>  c_diskdrive.inf_amd64_b9514774871140a4
+      2026-03-04 15:14:01            <目录>  dc1-controller.inf_amd64_5f5a4694d0b5b341
+      2026-03-04 15:14:01            <目录>  xusb22.inf_amd64_51b746a2b2ed948e
+      2026-03-04 15:14:02            <目录>  wsdprint.inf_amd64_ad8fe1d9f235e0bc
+      2026-03-04 15:14:02            <目录>  remoteposdrv.inf_amd64_7ff2bbe159952174
+      2026-03-04 15:14:02            <目录>  miradisp.inf_amd64_7f254eee92b9fd3d
+      2026-03-04 15:14:02            <目录>  rdcameradriver.inf_amd64_6b96af32ac739e86
+      2026-03-04 15:14:02            <目录>  microsoft_bluetooth_a2dp.inf_amd64_b2e16a3e473a4a6a
+      2026-03-04 15:14:02            <目录>  microsoft_bluetooth_avrcptransport.inf_amd64_3654b1e927c93743
+      2026-03-04 15:14:02            <目录>  btampm.inf_amd64_5ac4d73ded7041d4
+      2026-03-04 15:14:02            <目录>  microsoft_bluetooth_hfp.inf_amd64_9ff3bab41e6dcf05
+      2026-03-04 15:14:02            <目录>  xboxgip.inf_amd64_cb88427933a363bb
+      2026-03-04 15:14:02            <目录>  xinputhid.inf_amd64_f3c38a4683540971
+      2026-03-04 15:14:02            <目录>  netwmbclass.inf_amd64_6b443bc10f9a96b8
+      2026-03-04 15:14:05            <目录>  acxhdaudiop.inf_amd64_4998b15ad9e88fb7
+      2026-03-04 15:14:05            <目录>  ehstorpwddrv.inf_amd64_a90493ff6434682e
+      2026-03-04 15:14:05            <目录>  hdaudbus.inf_amd64_fe1b9107a6b38e04
+      2026-03-04 15:14:05            <目录>  mdmbtmdm.inf_amd64_866e6a2600605be4
+      2026-03-04 15:14:05            <目录>  wdma_usb.inf_amd64_ed931396884d4034
+      2026-03-04 15:14:06            <目录>  wdmaudio.inf_amd64_b1ec200173d2d6aa
+      2026-03-04 15:14:06            <目录>  mdmirmdm.inf_amd64_ae1f167e12ddb854
+      2026-03-04 15:14:06            <目录>  modemcsa.inf_amd64_0ead899aeb6cb9a8
+      2026-03-04 15:14:07            <目录>  sti.inf_amd64_13cb4c639b27cb07
+      2026-03-04 15:14:07            <目录>  wsdscdrv.inf_amd64_91b1d3c9004ca424
+      2026-03-04 15:14:08            <目录>  monitor.inf_amd64_619fca89b0812a99
+      2026-03-04 15:14:09            <目录>  usbprint.inf_amd64_333d729b7f50acc5
+      2026-03-04 15:14:09            <目录>  tpmvsc.inf_amd64_cb91328051de4e73
+      2026-03-04 15:14:09            <目录>  rdpidd.inf_amd64_eebd7428e7688799
+      2026-03-04 15:14:09            <目录>  intelpep.inf_amd64_a4f1e99d9c4ad9d6
+      2026-03-04 15:14:09            <目录>  intelta.inf_amd64_bf3c0f37c937104d
+      2026-03-04 15:14:09            <目录>  tsgenericusbdriver.inf_amd64_83e8abb4a748a2e1
+      2026-03-04 15:14:09            <目录>  acpi.inf_amd64_5eb9402fa41cbe2f
+      2026-03-04 15:14:10            <目录>  cdrom.inf_amd64_f618268e6b943f2d
+      2026-03-04 15:14:10            <目录>  cpu.inf_amd64_df60880565828e51
+      2026-03-04 15:14:10            <目录>  disk.inf_amd64_8398eaa246ab3f17
+      2026-03-04 15:14:10            <目录>  sbp2.inf_amd64_76e1b89751cd652f
+      2026-03-04 15:14:10            <目录>  volmgr.inf_amd64_32c77fdb30d7514d
+      2026-03-04 15:14:11            <目录>  iscsi.inf_amd64_260e9b4b7d61bc83
+      2026-03-04 15:14:11            <目录>  ipmidrv.inf_amd64_14c2291b73fdd12b
+      2026-03-04 15:14:12            <目录>  machine.inf_amd64_72ab89a5cc3218be
+      2026-03-04 15:14:12            <目录>  mshdc.inf_amd64_f6ccd5b2c8226c4a
+      2026-03-04 15:14:12            <目录>  pci.inf_amd64_8f3dda2ec2f2e027
+      2026-03-04 15:14:12            <目录>  pmem.inf_amd64_2cca8a439f8a71e8
+      2026-03-04 15:14:12            <目录>  scmbus.inf_amd64_5ed4d064db1c1769
+      2026-03-04 15:14:12            <目录>  stornvme.inf_amd64_e0c126d55d25ccad
+      2026-03-04 15:14:12            <目录>  storufs.inf_amd64_043d7587663e74cc
+      2026-03-04 15:14:12            <目录>  uaspstor.inf_amd64_5e080aa49043ecea
+      2026-03-04 15:14:12            <目录>  basicdisplay.inf_amd64_19e58b6267591a82
+      2026-03-04 15:14:12            <目录>  basicrender.inf_amd64_eebb5a8467eb88ec
+      2026-03-04 15:14:13            <目录>  mdmagm64.inf_amd64_596c8fd6d9bb0499
+      2026-03-04 15:14:13            <目录>  mdmags64.inf_amd64_1415985e2751dc24
+      2026-03-04 15:14:17            <目录>  mdmmot64.inf_amd64_9bff7f90de78bfd6
+      2026-03-04 15:14:20            <目录>  usbcciddriver.inf_amd64_ea4609f0896eafe2
+      2026-03-04 15:14:20            <目录>  sensorshidclassdriver.inf_amd64_fdeca87de78d4742
+      2026-03-04 15:14:21            <目录>  bthleenum.inf_amd64_537421752c2d18ef
+      2026-03-04 15:14:21            <目录>  hidbth.inf_amd64_b5de0e7e45555968
+      2026-03-04 15:14:21            <目录>  hidbthle.inf_amd64_17c9ab3e600cbd22
+      2026-03-04 15:14:21            <目录>  input.inf_amd64_71e43a6eaa912e56
+      2026-03-04 15:14:21            <目录>  hidi2c.inf_amd64_61e8ec2ae1fc2111
+      2026-03-04 15:14:21            <目录>  hidspi_km.inf_amd64_886a0a18aa097582
+      2026-03-04 15:14:21            <目录>  ufxsynopsys.inf_amd64_fc630a18f07bcc4b
+      2026-03-04 15:14:21            <目录>  usb.inf_amd64_6fffe3214006f904
+      2026-03-04 15:14:21            <目录>  usbhub3.inf_amd64_cb1fdcef970a4ad9
+      2026-03-04 15:14:21            <目录>  usbport.inf_amd64_512967ed0fa7c1cf
+      2026-03-04 15:14:21            <目录>  usbstor.inf_amd64_bd83368502a389b3
+      2026-03-04 15:14:21            <目录>  storfwupdate.inf_amd64_ccad14ca37132a1e
+      2026-03-04 15:14:21            <目录>  sdbus.inf_amd64_2d1f6e3c230607ee
+      2026-03-04 15:14:21            <目录>  sdstor.inf_amd64_c60f7964a96b8aab
+      2026-03-04 15:14:21            <目录>  tpm.inf_amd64_1d878197ebb9a0c0
+      2026-03-04 15:14:21            <目录>  bthprint.inf_amd64_4a1b026c7ef99750
+      2026-03-04 15:14:21            <目录>  display.inf_amd64_35d5534e5de21a4b
+      2026-03-04 15:14:21            <目录>  sensorsalsdriver.inf_amd64_3d871eb8eb330681
+      2026-03-04 15:14:21            <目录>  sensorsservicedriver.inf_amd64_ce1d18b9e867a63d
+      2026-03-04 15:14:22            <目录>  wvid.inf_amd64_122adeca9929473f
+      2026-03-04 15:14:22            <目录>  hidtelephonydriver.inf_amd64_3a53178ee4e5481e
+      2026-03-04 15:14:22            <目录>  wfcvsc.inf_amd64_8652ff56b01a8c9c
+      2026-03-04 15:14:23            <目录>  wvmbusvideo.inf_amd64_1c6bcd43f98d094f
+      2026-03-04 15:14:23            <目录>  wstorflt.inf_amd64_9cf53b4cba8481f3
+      2026-03-04 15:14:23            <目录>  wstorvsc.inf_amd64_2777a5f918cb041e
+      2026-03-04 15:14:23            <目录>  wvmbus.inf_amd64_9aed570ceef61e3b
+      2026-03-04 15:14:23            <目录>  whvcrash.inf_amd64_38ca62866d7d6293
+      2026-03-04 15:14:23            <目录>  wvpci.inf_amd64_e68d32e25309e80f
+      2026-03-04 15:14:23            <目录>  wsynth3dvsc.inf_amd64_c3e22b816a4ee043
+      2026-03-04 15:14:23            <目录>  rdvgwddmdx11.inf_amd64_e13e2b9679795ab8
+      2026-03-04 15:14:23            <目录>  tsusbhub.inf_amd64_4a438b43b1734917
+      2026-03-04 15:14:23            <目录>  wpdcomp.inf_amd64_5c27f29a2f87b820
+      2026-03-04 15:22:42            <目录>  tsprint.inf_amd64_d082bd3b25291d70
+
+==============================================================================
+  2. 字体缓存文件（老机器 vs 本机对照：本机 19.44MB / 2025-10-14）
+==============================================================================
+  C:\Windows\Fonts\StaticCache.dat                                                                18.38 MB  改于 3/4/2026 3:01:13 PM
+  C:\Windows\System32\FNTCACHE.DAT                                                                 0.29 MB  改于 6/23/2026 8:52:04 AM
+  C:\Windows\ServiceProfiles\LocalService\AppData\Local\FontCache\StaticCache.dat            (不存在)
+  C:\Windows\ServiceProfiles\LocalService\AppData\Local\FontCache\FontCache-S-1-5-18.dat           8.00 MB  改于 6/28/2026 4:01:49 AM
+
+  FontCache 目录内容:
+      2026-06-28 04:01:49           252 B  FontCache-FontSet-S-1-5-18.dat
+      2026-06-28 04:01:49     8,388,608 B  FontCache-S-1-5-18.dat
+      2026-06-28 04:01:48    16,777,216 B  ~FontCache-FontFace.dat
+      2026-06-28 04:01:57           252 B  ~FontCache-FontSet-S-1-5-21-3061614414-1848562303-3148780868-1000.dat
+      2026-06-28 04:01:57     8,388,608 B  ~FontCache-S-1-5-21-3061614414-1848562303-3148780868-1000.dat
+      2026-06-28 04:01:49       342,528 B  ~FontCache-System.dat
+      2017-05-17 06:58:00       356,906 B  fontset-2017-04.json
+
+==============================================================================
+  3. 已安装的更新（最近 40 条，按安装日期）
+==============================================================================
+  6/23/2026 12:00:00 AM  KB5094127        Security Update
+  6/22/2026 12:00:00 AM  KB5094145        Security Update
+  6/21/2026 12:00:00 AM  KB5098815        Security Update
+  5/13/2026 12:00:00 AM  KB5087064        Update
+  4/18/2026 12:00:00 AM  KB5084130        Security Update
+  3/4/2026 12:00:00 AM  KB5077456        Security Update
+  2/20/2026 12:00:00 AM  KB5026037        Update
+  10/6/2021 12:00:00 AM  KB5003791        Update
+  10/6/2021 12:00:00 AM  KB5005699        Security Update
+
+==============================================================================
+  4. 已安装程序里 InstallDate 落在 2026-02/03 的
+==============================================================================
+  命中 34 个（共 72 个已安装项）
+  20260221  CCC Help Spanish
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Czech
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Russian
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Norwegian
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Italian
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Chinese Standard
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Thai
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help English
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  Catalyst Control Center InstallProxy
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Dutch
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.50727
+        
+  20260221  CCC Help Finnish
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help French
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Hungarian
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Polish
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Chinese Traditional
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Swedish
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Danish
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  AMD Fuel
+        C:\Program Files\ATI Technologies\
+  20260221  CCC Help Turkish
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.50727
+        
+  20260221  Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.50727
+        
+  20260221  Catalyst Control Center - Branding
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  ccc-utility64
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Korean
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  Catalyst Control Center Localization All
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Japanese
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help Portuguese
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  CCC Help German
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.50727
+        
+  20260221  CCC Help Greek
+        C:\Program Files (x86)\ATI Technologies\
+  20260221  AMD Catalyst Control Center
+        C:\Program Files (x86)\ATI Technologies\
+  20260223  SoundWire Server version 2.5
+        C:\Program Files (x86)\SoundWire Server\
+  20260331  Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.17
+        
+
+==============================================================================
+  5. setupapi 轮转日志里 2026-02-25 ~ 03-15 的设备安装
+==============================================================================
+  setupapi.dev.20260429_102531.log  4,478,056 B  改于 4/29/2026 10:25:31 AM
+  共 52,218 行
+  解析出 91 个 Section
+  日期范围: 2/21/2026 7:54:28 AM ~ 4/29/2026 10:25:13 AM
+
+--- 区间内的 Section ---
+  共 23 个
+  2026-03-04 14:42:57      6.299s  Device Install (Install Windows Update driver) - pci\ven_168c&dev_002b&subsys_3040103c
+  2026-03-04 15:13:54      0.000s  Disable Device Install
+  2026-03-04 15:13:57     25.781s  Stage Driver Updates
+  2026-03-04 15:14:23     31.576s  Install Driver Updates
+  2026-03-04 15:14:55      1.407s  Uninstall Driver Updates
+  2026-03-04 15:16:47     26.307s  Install Driver Updates
+  2026-03-04 15:17:13      1.219s  Uninstall Driver Updates
+  2026-03-04 15:19:24      0.021s  Delete Device - SWD\MMDEVAPI\{0.0.0.00000000}.{1BDA1813-D2FC-4D3A-95FC-185E2CEFF732}
+  2026-03-04 15:19:24      0.031s  Delete Device - SWD\MMDEVAPI\{0.0.1.00000000}.{8C400666-F5A0-4A64-B177-7F0272DB45F0}
+  2026-03-04 15:20:35      3.601s  Unstage Driver Updates
+  2026-03-04 15:20:38      0.000s  Enable Device Install
+  2026-03-04 15:24:33      0.000s  Enable Device Install
+  2026-03-04 19:49:00  165,762.554s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-06 19:41:32      2.410s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-07 10:46:38     70.732s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-07 15:09:34     70.781s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-07 16:53:09      2.391s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-08 15:19:09     57.964s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-08 15:29:43      2.484s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-10 15:16:59     61.597s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-10 19:56:38     70.659s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-11 20:38:24      2.484s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-13 19:00:03     57.940s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+
+--- 耗时最长的 20 个（全日志） ---
+  2026-03-04 19:49:00   165,762.554s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-30 01:54:30    37,634.978s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-04-19 00:06:40    10,952.635s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-15 15:04:42        70.785s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-07 15:09:34        70.781s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-07 10:46:38        70.732s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-10 19:56:38        70.659s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-29 11:20:09        68.492s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-23 18:59:34        64.730s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-30 19:04:05        64.342s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-24 18:58:39        64.322s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-29 21:10:43        63.031s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-28 17:18:04        62.611s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-27 20:05:19        62.040s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-10 15:16:59        61.597s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-26 11:48:23        61.560s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-25 19:21:08        61.359s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-23 15:21:13        61.010s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-27 15:18:17        60.979s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-03-22 13:17:43        60.879s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+
+==============================================================================
+  6. 当前显示/监视器设备的驱动绑定
+==============================================================================
+  共 6 个
+
+  [OK] 通用即插即用监视器
+      InstanceId : DISPLAY\LGD02E9\4&1C14D1DD&0&UID67568640
+      Problem    : CM_PROB_NONE
+      DEVPKEY_Device_DriverInfPath    : monitor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.5794
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_DriverDate       : 6/21/2006 8:00:00 AM
+      DEVPKEY_Device_Service          : monitor
+      DEVPKEY_Device_InstallDate      : 2/21/2026 7:59:52 AM
+
+  [OK] Intel(R) HD Graphics 3000
+      InstanceId : PCI\VEN_8086&DEV_0116&SUBSYS_166E103C&REV_09\3&11583659&0&10
+      Problem    : CM_PROB_NONE
+      DEVPKEY_Device_DriverInfPath    : oem5.inf
+      DEVPKEY_Device_DriverVersion    : 9.17.10.4459
+      DEVPKEY_Device_DriverProvider   : Intel Corporation
+      DEVPKEY_Device_DriverDate       : 5/19/2016 8:00:00 AM
+      DEVPKEY_Device_Service          : AMDKMDAP
+      DEVPKEY_Device_InstallDate      : 2/21/2026 7:59:52 AM
+
+  [Unknown] 通用即插即用监视器
+      InstanceId : DISPLAY\LGD02E9\4&1C14D1DD&0&UID0
+      Problem    : CM_PROB_PHANTOM
+      DEVPKEY_Device_DriverInfPath    : monitor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.5794
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_DriverDate       : 6/21/2006 8:00:00 AM
+      DEVPKEY_Device_Service          : monitor
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:50:58 PM
+
+  [Unknown] 通用非即插即用监视器
+      InstanceId : DISPLAY\DEFAULT_MONITOR\1&8713BCA&0&UID0
+      Problem    : CM_PROB_PHANTOM
+      DEVPKEY_Device_DriverInfPath    : monitor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.5794
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_DriverDate       : 6/21/2006 8:00:00 AM
+      DEVPKEY_Device_Service          : monitor
+      DEVPKEY_Device_InstallDate      : 2/21/2026 7:59:51 AM
+
+  [OK] AMD Radeon HD 7400M Series
+      InstanceId : PCI\VEN_1002&DEV_6760&SUBSYS_166E103C&REV_00\4&189A9B7F&0&0008
+      Problem    : CM_PROB_NONE
+      DEVPKEY_Device_DriverInfPath    : oem4.inf
+      DEVPKEY_Device_DriverVersion    : 15.201.1151.1008
+      DEVPKEY_Device_DriverProvider   : Advanced Micro Devices, Inc.
+      DEVPKEY_Device_DriverDate       : 11/4/2015 8:00:00 AM
+      DEVPKEY_Device_Service          : amdkmdap
+      DEVPKEY_Device_InstallDate      : 2/21/2026 7:58:48 AM
+
+  [Unknown] 通用即插即用监视器
+      InstanceId : DISPLAY\LGD02E9\1&8713BCA&0&UID0
+      Problem    : CM_PROB_PHANTOM
+      DEVPKEY_Device_DriverInfPath    : monitor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.5794
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_DriverDate       : 6/21/2006 8:00:00 AM
+      DEVPKEY_Device_Service          : monitor
+      DEVPKEY_Device_InstallDate      : 3/4/2026 3:25:34 PM
+
+==============================================================================
+  7. Enum\DISPLAY 与 Enum\PCI 下的显卡/监视器键
+==============================================================================
+
+--- HKLM:\SYSTEM\CurrentControlSet\Enum\DISPLAY ---
+  [键] Default_Monitor
+      实例 1&8713bca&0&UID0  ConfigFlags=0 Service=monitor Driver={4d36e96e-e325-11ce-bfc1-08002be10318}\0001
+           DeviceDesc = @monitor.inf,%nonpnpmonitor.devicedesc%;Generic Non-PnP Monitor
+  [键] LGD02E9
+      实例 1&8713bca&0&UID0  ConfigFlags=0 Service=monitor Driver={4d36e96e-e325-11ce-bfc1-08002be10318}\0003
+           DeviceDesc = @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor
+      实例 4&1c14d1dd&0&UID0  ConfigFlags=0 Service=monitor Driver={4d36e96e-e325-11ce-bfc1-08002be10318}\0000
+           DeviceDesc = @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor
+      实例 4&1c14d1dd&0&UID67568640  ConfigFlags=0 Service=monitor Driver={4d36e96e-e325-11ce-bfc1-08002be10318}\0002
+           DeviceDesc = @monitor.inf,%pnpmonitor.devicedesc%;Generic PnP Monitor
+
+--- HKLM:\SYSTEM\CurrentControlSet\Enum\Monitor ---
+  (不存在)
+
+--- PCI 下的两个显示控制器 ---
+  [设备键] VEN_8086&DEV_0116&SUBSYS_166E103C&REV_09
+      实例 3&11583659&0&10
+          ConfigFlags    = 0
+          Service        = AMDKMDAP
+          Driver         = {4d36e968-e325-11ce-bfc1-08002be10318}\0001
+  [设备键] VEN_1002&DEV_6760&SUBSYS_166E103C&REV_00
+      实例 4&189a9b7f&0&0008
+          ConfigFlags    = 0
+          Service        = amdkmdap
+          Driver         = {4d36e968-e325-11ce-bfc1-08002be10318}\0000
+  [设备键] VEN_1002&DEV_6760&SUBSYS_166E103C&REV_00
+      实例 4&189a9b7f&0&0008
+          ConfigFlags    = 0
+          Service        = amdkmdap
+          Driver         = {4d36e968-e325-11ce-bfc1-08002be10318}\0000
+
+==============================================================================
+  8. 显示驱动服务与文件
+==============================================================================
+  amdkmdap       : Start=3 Type=1 Group=Video ImagePath=\SystemRoot\system32\DRIVERS\atikmpag.sys
+                 文件 atikmpag.sys  674,288 B  改于 12/16/2015 8:07:40 PM  版本 8.14.01.6463
+  atikmdag       : (不存在)
+  amdkmdag       : Start=3 Type=1 Group=Video ImagePath=\SystemRoot\system32\DRIVERS\atikmdag.sys
+                 文件 atikmdag.sys  21,648,880 B  改于 12/16/2015 8:07:42 PM  版本 8.01.01.1500
+  igfx           : Start=3 Type=1 Group=Video ImagePath=\SystemRoot\system32\DRIVERS\igdkmd64.sys
+                 文件 igdkmd64.sys  5,382,856 B  改于 3/9/2017 1:16:06 AM  版本 9.17.10.4459
+  igfxtray       : (不存在)
+  monitor        : Start=3 Type=1 Group= ImagePath=\SystemRoot\System32\drivers\monitor.sys
+                 文件 monitor.sys  83,456 B  改于 3/4/2026 2:58:12 PM  版本 10.0.19041.5794 (WinBuild.160101.0800)
+  BasicDisplay   : Start=1 Type=1 Group=Video ImagePath=\SystemRoot\System32\DriverStore\FileRepository\basicdisplay.inf_amd64_19e58b6267591a82\BasicDisplay.sys
+                 文件 BasicDisplay.sys  68,608 B  改于 3/4/2026 2:58:13 PM  版本 10.0.19041.3636 (WinBuild.160101.0800)
+  BasicRender    : Start=1 Type=1 Group=Video ImagePath=\SystemRoot\System32\DriverStore\FileRepository\basicrender.inf_amd64_eebb5a8467eb88ec\BasicRender.sys
+                 文件 BasicRender.sys  46,080 B  改于 3/4/2026 2:58:13 PM  版本 10.0.19041.6216 (WinBuild.160101.0800)
+
+==============================================================================
+  9. Windows Update 客户端日志（2026-02-25 ~ 03-15）
+==============================================================================
+  共 51 条
+  03-04 14:43:14  id=26     Windows 更新成功找到 0 个更新。
+  03-04 14:44:13  id=26     Windows 更新成功找到 0 个更新。
+  03-04 14:44:46  id=26     Windows 更新成功找到 13 个更新。
+  03-04 14:54:07  id=26     Windows 更新成功找到 1 个更新。
+  03-04 14:54:14  id=26     Windows 更新成功找到 0 个更新。
+  03-04 14:54:18  id=41     已下载更新。
+  03-04 15:31:08  id=26     Windows 更新成功找到 1 个更新。
+  03-04 15:31:08  id=26     Windows 更新成功找到 0 个更新。
+  03-04 15:31:26  id=41     已下载更新。
+  03-06 17:52:22  id=26     Windows 更新成功找到 3 个更新。
+  03-06 17:53:34  id=26     Windows 更新成功找到 0 个更新。
+  03-06 17:55:34  id=26     Windows 更新成功找到 0 个更新。
+  03-06 17:55:40  id=41     已下载更新。
+  03-06 17:55:40  id=26     Windows 更新成功找到 13 个更新。
+  03-06 18:00:32  id=26     Windows 更新成功找到 1 个更新。
+  03-06 18:00:32  id=26     Windows 更新成功找到 0 个更新。
+  03-06 18:06:11  id=41     已下载更新。
+  03-07 10:50:31  id=26     Windows 更新成功找到 3 个更新。
+  03-07 10:51:36  id=26     Windows 更新成功找到 9 个更新。
+  03-07 10:52:06  id=41     已下载更新。
+  03-07 10:53:06  id=41     已下载更新。
+  03-08 10:11:34  id=26     Windows 更新成功找到 0 个更新。
+  03-08 10:11:48  id=26     Windows 更新成功找到 1 个更新。
+  03-08 10:11:55  id=26     Windows 更新成功找到 0 个更新。
+  03-08 10:12:51  id=41     已下载更新。
+  03-08 20:38:43  id=26     Windows 更新成功找到 1 个更新。
+  03-08 20:38:43  id=26     Windows 更新成功找到 0 个更新。
+  03-08 20:39:25  id=41     已下载更新。
+  03-09 19:03:41  id=26     Windows 更新成功找到 0 个更新。
+  03-09 19:03:49  id=26     Windows 更新成功找到 1 个更新。
+  03-09 19:04:36  id=41     已下载更新。
+  03-09 19:14:10  id=26     Windows 更新成功找到 0 个更新。
+  03-09 22:08:22  id=26     Windows 更新成功找到 0 个更新。
+  03-10 15:27:32  id=26     Windows 更新成功找到 1 个更新。
+  03-10 15:27:32  id=26     Windows 更新成功找到 0 个更新。
+  03-10 15:27:52  id=41     已下载更新。
+  03-11 20:39:26  id=26     Windows 更新成功找到 0 个更新。
+  03-11 20:47:34  id=26     Windows 更新成功找到 1 个更新。
+  03-11 20:47:34  id=26     Windows 更新成功找到 0 个更新。
+  03-11 20:47:54  id=41     已下载更新。
+  03-13 19:01:04  id=25     Windows 更新未能检测更新，错误为 0x8024402C。
+  03-13 19:01:32  id=25     Windows 更新未能检测更新，错误为 0x8024402C。
+  03-13 19:10:16  id=26     Windows 更新成功找到 1 个更新。
+  03-13 19:10:16  id=26     Windows 更新成功找到 0 个更新。
+  03-13 19:10:35  id=41     已下载更新。
+  03-14 22:33:50  id=26     Windows 更新成功找到 1 个更新。
+  03-14 22:34:36  id=26     Windows 更新成功找到 0 个更新。
+  03-14 22:35:11  id=26     Windows 更新成功找到 0 个更新。
+  03-14 22:42:15  id=26     Windows 更新成功找到 1 个更新。
+  03-14 22:42:15  id=26     Windows 更新成功找到 0 个更新。
+  03-14 22:42:52  id=41     已下载更新。
+
+==============================================================================
+  10. 第三方驱动包（pnputil）
+==============================================================================
+
+# 完整输出已写入: C:\更新改造\win10-tune\_reports\whatchanged.txt

@@ -1,0 +1,1256 @@
+# _pnp80b.ps1   2026-09-13 12:50:15
+# 计算机: DESKTOP-HRJVEKE
+
+==============================================================================
+  1. 当前非 OK 的设备（PnP 视角）
+==============================================================================
+  设备总数 172，非 OK 71 个
+
+  [Error       ]                      PCI 简单通讯控制器
+      InstanceId : PCI\VEN_8086&DEV_1C3A&SUBSYS_166E103C&REV_04\3&11583659&0&B0
+      Problem    : CM_PROB_FAILED_INSTALL = 
+      ClassGuid  : 
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:50:58 PM
+      DEVPKEY_Device_LastArrivalDate  : 9/13/2026 12:02:02 PM
+
+  [Error       ]                      PCI 设备
+      InstanceId : PCI\VEN_10EC&DEV_5209&SUBSYS_166E103C&REV_01\4&3867D905&0&00E2
+      Problem    : CM_PROB_FAILED_INSTALL = 
+      ClassGuid  : 
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:50:58 PM
+      DEVPKEY_Device_LastArrivalDate  : 9/13/2026 12:02:02 PM
+
+  [Unknown     ] CDROM                Linux File-CD Gadget USB Device
+      InstanceId : USBSTOR\CDROM&VEN_LINUX&PROD_FILE-CD_GADGET&REV_0601\8&271F52D7&0&10CF2Q0N9Y001M7&0
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e965-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 6/18/2026 1:09:22 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/20/2026 6:44:13 PM
+      DEVPKEY_Device_DriverInfPath    : cdrom.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4355
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : cdrom
+
+  [Unknown     ] DiskDrive             USB  SanDisk 3.2Gen1 USB Device
+      InstanceId : USBSTOR\DISK&VEN__USB&PROD__SANDISK_3.2GEN1&REV_1.00\090160F3069BED40372249E6FB444417BE706B27FAEF6BFCBAB1DC5CAFB9D41
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e967-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:50:52 PM
+      DEVPKEY_Device_LastArrivalDate  : 5/12/2026 10:41:12 PM
+      DEVPKEY_Device_DriverInfPath    : disk.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4597
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : disk
+
+  [Unknown     ] DiskDrive            ASolid USB USB Device
+      InstanceId : USBSTOR\DISK&VEN_ASOLID&PROD_USB&REV_\34458968&0
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e967-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 6/24/2026 7:27:38 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/26/2026 9:02:09 AM
+      DEVPKEY_Device_DriverInfPath    : disk.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4597
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : disk
+
+  [Unknown     ] DiskDrive            Generic MassStorageClass USB Device
+      InstanceId : USBSTOR\DISK&VEN_GENERIC&PROD_MASSSTORAGECLASS&REV_1536\000000001536&0
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e967-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 12:43:11 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:52:11 PM
+      DEVPKEY_Device_DriverInfPath    : disk.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4597
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : disk
+
+  [Unknown     ] DiskDrive            Mass Storage Device USB Device
+      InstanceId : USBSTOR\DISK&VEN_MASS&PROD_STORAGE_DEVICE&REV_1.00\121220160204&0
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e967-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 6/17/2026 3:08:07 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/17/2026 3:08:40 PM
+      DEVPKEY_Device_DriverInfPath    : disk.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4597
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : disk
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_1EA7&PID_0064\6&256D1BCC&0&1
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 2/21/2026 8:07:24 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/18/2026 11:36:28 AM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_1C4F&PID_0026&MI_01\7&31124595&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/22/2026 10:29:27 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:04:36 AM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_1C4F&PID_0026&MI_00\7&36324964&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_1EA7&PID_0064\6&2B415C2C&0&2
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/17/2026 11:17:28 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:00:21 AM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_1C4F&PID_0026&MI_00\7&31124595&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/22/2026 10:29:27 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:04:36 AM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_1C4F&PID_0026&MI_01\7&36324964&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_24AE&PID_4056&MI_00\7&3C5AFD4&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:58 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             USB 输入设备
+      InstanceId : USB\VID_24AE&PID_4056&MI_01\7&3C5AFD4&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:58 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : HidUsb
+
+  [Unknown     ] HIDClass             符合 HID 标准的供应商定义设备
+      InstanceId : HID\VID_1EA7&PID_0064&COL01\7&79AD6B6&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/17/2026 11:17:28 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:00:21 AM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的供应商定义设备
+      InstanceId : HID\VID_24AE&PID_4056&MI_01&COL07\8&387102AC&0&0006
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的供应商定义设备
+      InstanceId : HID\VID_24AE&PID_4056&MI_01&COL03\8&387102AC&0&0002
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的供应商定义设备
+      InstanceId : HID\VID_1EA7&PID_0064&COL01\7&1667030A&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 2/21/2026 8:07:24 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/18/2026 11:36:28 AM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的用户控制设备
+      InstanceId : HID\VID_24AE&PID_4056&MI_01&COL01\8&387102AC&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : hidserv.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的用户控制设备
+      InstanceId : HID\VID_1C4F&PID_0026&MI_01&COL01\8&8C74BD0&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/22/2026 10:29:27 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:04:37 AM
+      DEVPKEY_Device_DriverInfPath    : hidserv.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的用户控制设备
+      InstanceId : HID\VID_1C4F&PID_0026&MI_01&COL01\8&25F9647E&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_DriverInfPath    : hidserv.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的系统控制器
+      InstanceId : HID\VID_1C4F&PID_0026&MI_01&COL02\8&25F9647E&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的系统控制器
+      InstanceId : HID\VID_24AE&PID_4056&MI_01&COL02\8&387102AC&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] HIDClass             符合 HID 标准的系统控制器
+      InstanceId : HID\VID_1C4F&PID_0026&MI_01&COL02\8&8C74BD0&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {745a17a0-74d3-11d0-b6fe-00a0c90f57da}
+      DEVPKEY_Device_InstallDate      : 6/22/2026 10:29:27 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:04:37 AM
+      DEVPKEY_Device_DriverInfPath    : input.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] Keyboard             HID Keyboard Device
+      InstanceId : HID\VID_24AE&PID_4056&MI_01&COL05\8&387102AC&0&0004
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96b-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : keyboard.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : kbdhid
+
+  [Unknown     ] Keyboard             HID Keyboard Device
+      InstanceId : HID\VID_1C4F&PID_0026&MI_00\8&35EFFAB&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96b-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_DriverInfPath    : keyboard.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : kbdhid
+
+  [Unknown     ] Keyboard             HID Keyboard Device
+      InstanceId : HID\VID_24AE&PID_4056&MI_01&COL04\8&387102AC&0&0003
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96b-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : keyboard.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : kbdhid
+
+  [Unknown     ] Keyboard             HID Keyboard Device
+      InstanceId : HID\VID_24AE&PID_4056&MI_01&COL06\8&387102AC&0&0005
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96b-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : keyboard.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : kbdhid
+
+  [Unknown     ] Keyboard             HID Keyboard Device
+      InstanceId : HID\VID_24AE&PID_4056&MI_00\8&18E8301&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96b-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:59 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : keyboard.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : kbdhid
+
+  [Unknown     ] Keyboard             HID Keyboard Device
+      InstanceId : HID\VID_1C4F&PID_0026&MI_00\8&1B0FF1F2&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96b-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 6/22/2026 10:29:27 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:04:36 AM
+      DEVPKEY_Device_DriverInfPath    : keyboard.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : kbdhid
+
+  [Unknown     ] MEDIA                Microsoft 流服务代理
+      InstanceId : SW\{96E080C7-143C-11D1-B40F-00A0C9223196}\{3C0D501A-140B-11D1-B40F-00A0C9223196}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96c-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:51:20 PM
+      DEVPKEY_Device_LastArrivalDate  : 9/13/2026 12:04:04 PM
+      DEVPKEY_Device_DriverInfPath    : ksfilter.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : MSKSSRV
+
+  [Unknown     ] Monitor              通用即插即用监视器
+      InstanceId : DISPLAY\LGD02E9\4&1C14D1DD&0&UID0
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96e-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:50:58 PM
+      DEVPKEY_Device_LastArrivalDate  : 2/20/2026 11:52:31 PM
+      DEVPKEY_Device_DriverInfPath    : monitor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.5794
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : monitor
+
+  [Unknown     ] Monitor              通用即插即用监视器
+      InstanceId : DISPLAY\LGD02E9\1&8713BCA&0&UID0
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96e-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 3/4/2026 3:25:34 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/4/2026 3:25:34 PM
+      DEVPKEY_Device_DriverInfPath    : monitor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.5794
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : monitor
+
+  [Unknown     ] Monitor              通用非即插即用监视器
+      InstanceId : DISPLAY\DEFAULT_MONITOR\1&8713BCA&0&UID0
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96e-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 2/21/2026 7:59:51 AM
+      DEVPKEY_Device_LastArrivalDate  : 2/21/2026 7:59:51 AM
+      DEVPKEY_Device_DriverInfPath    : monitor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.5794
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : monitor
+
+  [Unknown     ] Mouse                HID-compliant mouse
+      InstanceId : HID\VID_1EA7&PID_0064&COL02\7&1667030A&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96f-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 2/21/2026 8:07:24 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/18/2026 11:36:28 AM
+      DEVPKEY_Device_DriverInfPath    : msmouse.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : mouhid
+
+  [Unknown     ] Mouse                HID-compliant mouse
+      InstanceId : HID\VID_1EA7&PID_0064&COL02\7&79AD6B6&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e96f-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 6/17/2026 11:17:28 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:00:21 AM
+      DEVPKEY_Device_DriverInfPath    : msmouse.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : mouhid
+
+  [Unknown     ] Ports                USB 串行设备 (COM3)
+      InstanceId : USB\VID_303A&PID_4001&MI_00\7&182C0AC9&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e978-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 4/6/2026 1:55:33 PM
+      DEVPKEY_Device_LastArrivalDate  : 4/6/2026 1:56:19 PM
+      DEVPKEY_Device_DriverInfPath    : usbser.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbser
+
+  [Unknown     ] Ports                USB 串行设备 (COM4)
+      InstanceId : USB\VID_303A&PID_1001&MI_00\7&A2962A5&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e978-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 4/6/2026 1:56:19 PM
+      DEVPKEY_Device_LastArrivalDate  : 4/6/2026 1:56:18 PM
+      DEVPKEY_Device_DriverInfPath    : usbser.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbser
+
+  [Unknown     ] Printer              HP LaserJet 1020
+      InstanceId : USBPRINT\HEWLETT-PACKARDHP_LASERJET_1020\7&28BC9F9B&0&USB001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {4d36e979-e325-11ce-bfc1-08002be10318}
+      DEVPKEY_Device_InstallDate      : 3/26/2026 7:02:55 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:44:44 PM
+      DEVPKEY_Device_DriverInfPath    : oem7.inf
+      DEVPKEY_Device_DriverVersion    : 2012.918.1.57980
+      DEVPKEY_Device_DriverProvider   : Hewlett-Packard
+
+  [Unknown     ] PrintQueue           HP LaserJet 1020
+      InstanceId : SWD\PRINTENUM\{D204443E-4A4C-4A50-86A6-CBE11EC118EC}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {1ed2bbf9-11f0-4084-b21f-ad83a8e6dcdc}
+      DEVPKEY_Device_InstallDate      : 3/26/2026 7:02:55 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:44:45 PM
+      DEVPKEY_Device_DriverInfPath    : printqueue.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] ScmVolume            卷
+      InstanceId : SCM\VOLUME\_??_USBSTOR#DISK&VEN_GENERIC&PROD_MASSSTORAGECLASS&REV_1536#000000001536&0#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {53ccb149-e543-4c84-b6e0-bce4f6b7e806}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 12:43:11 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 12:43:11 PM
+      DEVPKEY_Device_DriverInfPath    : scmvolume.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : volume
+
+  [Unknown     ] SoftwareDevice       LAPTOP-HP3B9V5R
+      InstanceId : SWD\DAFUPNPPROVIDER\UUID:B7F46887-2180-4CF5-BBC0-6BA0B4E873AA
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {62f9c741-b25a-46ce-b54c-9bccce08b6f2}
+      DEVPKEY_Device_InstallDate      : 4/30/2026 3:25:15 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/7/2026 7:10:54 PM
+      DEVPKEY_Device_DriverInfPath    : c_swdevice.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] USB                  USB Composite Device
+      InstanceId : USB\VID_24AE&PID_4056\6&2B415C2C&0&1
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:28:58 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:41:52 PM
+      DEVPKEY_Device_DriverInfPath    : usb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6456
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbccgp
+
+  [Unknown     ] USB                  USB Composite Device
+      InstanceId : USB\VID_303A&PID_4001\123456
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 4/6/2026 1:55:33 PM
+      DEVPKEY_Device_LastArrivalDate  : 4/6/2026 1:56:19 PM
+      DEVPKEY_Device_DriverInfPath    : usb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6456
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbccgp
+
+  [Unknown     ] USB                  USB Composite Device
+      InstanceId : USB\VID_2D95&PID_6013\10CF2Q0N9Y001M7
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 6/18/2026 1:09:22 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/20/2026 6:44:13 PM
+      DEVPKEY_Device_DriverInfPath    : usb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6456
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbccgp
+
+  [Unknown     ] USB                  USB Composite Device
+      InstanceId : USB\VID_1C4F&PID_0026\6&2B415C2C&0&1
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 7:52:03 PM
+      DEVPKEY_Device_DriverInfPath    : usb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6456
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbccgp
+
+  [Unknown     ] USB                  USB Composite Device
+      InstanceId : USB\VID_1C4F&PID_0026\6&256D1BCC&0&1
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 6/22/2026 10:29:27 AM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:04:36 AM
+      DEVPKEY_Device_DriverInfPath    : usb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6456
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbccgp
+
+  [Unknown     ] USB                  USB Composite Device
+      InstanceId : USB\VID_303A&PID_1001\48:27:E2:0D:2E:E8
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 4/6/2026 1:56:18 PM
+      DEVPKEY_Device_LastArrivalDate  : 4/6/2026 1:56:18 PM
+      DEVPKEY_Device_DriverInfPath    : usb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6456
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbccgp
+
+  [Unknown     ] USB                  USB 大容量存储设备
+      InstanceId : USB\VID_2D95&PID_6013&MI_01\7&1ACF55A2&0&0001
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 6/18/2026 1:09:22 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/20/2026 6:44:13 PM
+      DEVPKEY_Device_DriverInfPath    : usbstor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4355
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : USBSTOR
+
+  [Unknown     ] USB                  USB 大容量存储设备
+      InstanceId : USB\VID_0781&PID_5567\090160F3069BED40372249E6FB444417BE706B27FAEF6BFCBAB1DC5CAFB9D41CB792000000000000000000000C79794D00865520675581071FACA092
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:50:52 PM
+      DEVPKEY_Device_LastArrivalDate  : 5/12/2026 10:41:11 PM
+      DEVPKEY_Device_DriverInfPath    : usbstor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4355
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : USBSTOR
+
+  [Unknown     ] USB                  USB 大容量存储设备
+      InstanceId : USB\VID_24A9&PID_205A\34458968
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 6/24/2026 7:27:37 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/26/2026 9:02:09 AM
+      DEVPKEY_Device_DriverInfPath    : usbstor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4355
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : USBSTOR
+
+  [Unknown     ] USB                  USB 大容量存储设备
+      InstanceId : USB\VID_05E3&PID_0749\000000001536
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 12:43:10 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:52:11 PM
+      DEVPKEY_Device_DriverInfPath    : usbstor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4355
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : USBSTOR
+
+  [Unknown     ] USB                  USB 大容量存储设备
+      InstanceId : USB\VID_14CD&PID_1212\121220160204
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 6/17/2026 3:08:07 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/17/2026 3:08:40 PM
+      DEVPKEY_Device_DriverInfPath    : usbstor.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4355
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : USBSTOR
+
+  [Unknown     ] USB                  USB 打印支持
+      InstanceId : USB\VID_03F0&PID_2B17\JL01T0P
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 3/26/2026 6:56:19 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:44:44 PM
+      DEVPKEY_Device_DriverInfPath    : usbprint.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6157
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : usbprint
+
+  [Unknown     ] USB                  未知 USB 设备(设备描述符请求失败)
+      InstanceId : USB\VID_0000&PID_0002\6&2B415C2C&0&1
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {36fc9e60-c465-11cf-8056-444553540000}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 8:29:02 PM
+      DEVPKEY_Device_LastArrivalDate  : 3/30/2026 8:29:02 PM
+      DEVPKEY_Device_DriverInfPath    : usb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.6456
+      DEVPKEY_Device_DriverProvider   : Microsoft
+
+  [Unknown     ] USBDevice            ADB Interface
+      InstanceId : USB\VID_2D95&PID_6013&MI_02\7&1ACF55A2&0&0002
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+      DEVPKEY_Device_InstallDate      : 6/18/2026 1:09:22 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/20/2026 6:44:13 PM
+      DEVPKEY_Device_DriverInfPath    : winusb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WINUSB
+
+  [Unknown     ] USBDevice            iQOO Neo10
+      InstanceId : USB\VID_2D95&PID_6001\10CF2Q0N9Y001M7
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+      DEVPKEY_Device_InstallDate      : 4/10/2026 11:09:31 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/18/2026 1:09:20 PM
+      DEVPKEY_Device_DriverInfPath    : winusb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WINUSB
+
+  [Unknown     ] USBDevice            iQOO Neo9S Pro
+      InstanceId : USB\VID_2D95&PID_6001\10AE6A01NT000JH
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+      DEVPKEY_Device_InstallDate      : 3/30/2026 9:09:54 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/17/2026 11:44:06 PM
+      DEVPKEY_Device_DriverInfPath    : winusb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WINUSB
+
+  [Unknown     ] USBDevice            WinUSB 设备
+      InstanceId : USB\VID_303A&PID_1001&MI_02\7&A2962A5&0&0002
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {88bae032-5a81-49f0-bc3d-a4ff138216d6}
+      DEVPKEY_Device_InstallDate      : 4/6/2026 1:56:18 PM
+      DEVPKEY_Device_LastArrivalDate  : 4/6/2026 1:56:18 PM
+      DEVPKEY_Device_DriverInfPath    : winusb.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WINUSB
+
+  [Unknown     ] Volume               卷
+      InstanceId : STORAGE\VOLUME\_??_USBSTOR#DISK&VEN_ASOLID&PROD_USB&REV_#34458968&0#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {71a27cdd-812a-11d0-bec7-08002be2092f}
+      DEVPKEY_Device_InstallDate      : 6/24/2026 7:27:38 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/26/2026 9:02:09 AM
+      DEVPKEY_Device_DriverInfPath    : volume.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : volume
+
+  [Unknown     ] Volume               卷
+      InstanceId : STORAGE\VOLUME\_??_USBSTOR#DISK&VEN__USB&PROD__SANDISK_3.2GEN1&REV_1.00#090160F3069BED40372249E6FB444417BE706B27FAEF6BFCBAB1DC5CAFB9D41#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {71a27cdd-812a-11d0-bec7-08002be2092f}
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:50:52 PM
+      DEVPKEY_Device_LastArrivalDate  : 5/12/2026 10:41:12 PM
+      DEVPKEY_Device_DriverInfPath    : volume.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : volume
+
+  [Unknown     ] Volume               卷
+      InstanceId : STORAGE\VOLUME\{ADF9F990-2916-11F1-A6F1-441EA1E0D2EF}#0000000000100000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {71a27cdd-812a-11d0-bec7-08002be2092f}
+      DEVPKEY_Device_InstallDate      : 6/20/2026 3:14:43 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:52:11 PM
+      DEVPKEY_Device_DriverInfPath    : volume.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : volume
+
+  [Unknown     ] Volume               卷
+      InstanceId : STORAGE\VOLUME\_??_USBSTOR#DISK&VEN_MASS&PROD_STORAGE_DEVICE&REV_1.00#121220160204&0#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {71a27cdd-812a-11d0-bec7-08002be2092f}
+      DEVPKEY_Device_InstallDate      : 6/17/2026 3:08:07 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/17/2026 3:08:40 PM
+      DEVPKEY_Device_DriverInfPath    : volume.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : volume
+
+  [Unknown     ] Volume               卷
+      InstanceId : STORAGE\VOLUME\_??_USBSTOR#DISK&VEN_GENERIC&PROD_MASSSTORAGECLASS&REV_1536#000000001536&0#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {71a27cdd-812a-11d0-bec7-08002be2092f}
+      DEVPKEY_Device_InstallDate      : 6/24/2026 7:52:25 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/24/2026 7:53:29 PM
+      DEVPKEY_Device_DriverInfPath    : volume.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.1
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : volume
+
+  [Unknown     ] WPD                  D:\
+      InstanceId : SWD\WPDBUSENUM\{ADF9F990-2916-11F1-A6F1-441EA1E0D2EF}#0000000000100000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {eec5ad98-8080-425f-922a-dabf3de3f69a}
+      DEVPKEY_Device_InstallDate      : 6/20/2026 3:14:44 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/28/2026 4:52:11 PM
+      DEVPKEY_Device_DriverInfPath    : wpdfs.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WUDFWpdFs
+
+  [Unknown     ] WPD                  D:\
+      InstanceId : SWD\WPDBUSENUM\_??_USBSTOR#DISK&VEN_ASOLID&PROD_USB&REV_#34458968&0#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {eec5ad98-8080-425f-922a-dabf3de3f69a}
+      DEVPKEY_Device_InstallDate      : 6/24/2026 7:27:39 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/26/2026 9:02:09 AM
+      DEVPKEY_Device_DriverInfPath    : wpdfs.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WUDFWpdFs
+
+  [Unknown     ] WPD                  D:\
+      InstanceId : SWD\WPDBUSENUM\_??_USBSTOR#DISK&VEN_GENERIC&PROD_MASSSTORAGECLASS&REV_1536#000000001536&0#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {eec5ad98-8080-425f-922a-dabf3de3f69a}
+      DEVPKEY_Device_InstallDate      : 6/24/2026 7:53:35 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/24/2026 7:53:34 PM
+      DEVPKEY_Device_DriverInfPath    : wpdfs.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WUDFWpdFs
+
+  [Unknown     ] WPD                  iQOO Neo10
+      InstanceId : USB\VID_2D95&PID_6013&MI_00\7&1ACF55A2&0&0000
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {eec5ad98-8080-425f-922a-dabf3de3f69a}
+      DEVPKEY_Device_InstallDate      : 6/18/2026 1:09:23 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/20/2026 6:44:13 PM
+      DEVPKEY_Device_DriverInfPath    : wpdmtp.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.4355
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WUDFWpdMtp
+
+  [Unknown     ] WPD                  LUBUNTU 22_
+      InstanceId : SWD\WPDBUSENUM\_??_USBSTOR#DISK&VEN__USB&PROD__SANDISK_3.2GEN1&REV_1.00#090160F3069BED40372249E6FB444417BE706B27FAEF6BFCBAB1DC5CAFB9D41#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {eec5ad98-8080-425f-922a-dabf3de3f69a}
+      DEVPKEY_Device_InstallDate      : 2/20/2026 11:51:20 PM
+      DEVPKEY_Device_LastArrivalDate  : 5/12/2026 10:41:12 PM
+      DEVPKEY_Device_DriverInfPath    : wpdfs.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WUDFWpdFs
+
+  [Unknown     ] WPD                  新加卷
+      InstanceId : SWD\WPDBUSENUM\_??_USBSTOR#DISK&VEN_MASS&PROD_STORAGE_DEVICE&REV_1.00#121220160204&0#{53F56307-B6BF-11D0-94F2-00A0C91EFB8B}
+      Problem    : CM_PROB_PHANTOM = 
+      ClassGuid  : {eec5ad98-8080-425f-922a-dabf3de3f69a}
+      DEVPKEY_Device_InstallDate      : 6/17/2026 3:08:09 PM
+      DEVPKEY_Device_LastArrivalDate  : 6/17/2026 3:08:40 PM
+      DEVPKEY_Device_DriverInfPath    : wpdfs.inf
+      DEVPKEY_Device_DriverVersion    : 10.0.19041.3636
+      DEVPKEY_Device_DriverProvider   : Microsoft
+      DEVPKEY_Device_Service          : WUDFWpdFs
+
+==============================================================================
+  2. setupapi 日志：设备安装耗时排行（关键证据）
+==============================================================================
+  setupapi.dev.log            2,388,960 B   改于 6/29/2026 11:01:09 AM
+  setupapi.setup.log             51,290 B   改于 2/20/2026 11:51:22 PM
+  setupapi.dev.20260429_102531.log    4,478,056 B   改于 4/29/2026 10:25:31 AM
+  setupapi.dev.log 共 23,705 行
+  解析出 60 个带起止时间的 Section
+
+--- 耗时最长的 30 个 Section ---
+  131,134.369s  05-21 22:35:55  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+  70,759.159s  05-18 01:39:19  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+  60,919.361s  05-07 22:38:22  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+  57,702.799s  06-05 01:52:18  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+  31,259.348s  05-07 01:30:40  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+    503.913s  05-14 18:24:33  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     73.076s  06-25 09:14:56  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     72.781s  06-28 15:23:39  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     71.248s  06-20 15:11:36  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     70.774s  05-16 19:52:59  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     70.456s  05-21 17:57:58  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     70.326s  06-03 02:43:56  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     70.245s  05-17 20:52:25  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     70.216s  05-09 17:13:13  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     69.857s  05-25 01:33:48  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     69.831s  05-24 18:30:55  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     69.830s  06-08 01:47:55  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     69.477s  05-11 18:11:50  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     69.274s  05-14 14:50:15  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     66.500s  06-29 11:00:02  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0   <<<<
+     17.655s  05-15 00:16:16  Stage Driver Updates   <<<<
+     14.669s  06-23 08:49:03  Stage Driver Updates   <<<<
+      8.438s  04-29 10:25:31  Install Driver Updates
+      8.296s  05-15 00:16:34  Install Driver Updates
+      6.736s  06-23 08:49:18  Install Driver Updates
+      5.443s  06-24 19:52:31  Device Install (Hardware initiated) - SWD\WPDBUSENUM\_??_USBSTOR#Disk&Ven_Generic&Prod_MassStorageClass&Rev_1536#000000001536&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}
+      2.560s  06-18 11:06:08  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+      2.547s  05-27 17:05:04  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+      2.516s  05-23 13:27:40  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+      2.500s  05-13 16:31:57  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+
+--- 涉及 10EC / 5209 / 8086 / 1C3A 的 Section ---
+  （没有）
+
+--- 最近 25 次"设备安装"类 Section（按时间倒序） ---
+  06-24 19:53:34      1.125s  Device Install (Hardware initiated) - SWD\WPDBUSENUM\_??_USBSTOR#Disk&Ven_Generic&Prod_MassStorageClass&Rev_1536#000000001536&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}
+  06-24 19:52:31      5.443s  Device Install (Hardware initiated) - SWD\WPDBUSENUM\_??_USBSTOR#Disk&Ven_Generic&Prod_MassStorageClass&Rev_1536#000000001536&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}
+  06-24 19:27:38      1.140s  Device Install (Hardware initiated) - SWD\WPDBUSENUM\_??_USBSTOR#Disk&Ven_ASolid&Prod_USB&Rev_#34458968&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}
+  06-23 08:52:27      0.000s  Enable Device Install
+  06-23 08:52:11      0.000s  Enable Device Install
+  06-23 08:49:01      0.000s  Disable Device Install
+  06-20 15:14:43      1.322s  Device Install (Hardware initiated) - SWD\WPDBUSENUM\{adf9f990-2916-11f1-a6f1-441ea1e0d2ef}#0000000000100000
+  06-18 13:09:22      1.404s  Device Install (Hardware initiated) - USB\VID_2D95&PID_6013&MI_00\7&1acf55a2&0&0000
+  06-17 15:08:08      1.146s  Device Install (Hardware initiated) - SWD\WPDBUSENUM\_??_USBSTOR#Disk&Ven_Mass&Prod_Storage_Device&Rev_1.00#121220160204&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}
+  05-15 00:19:57      0.000s  Enable Device Install
+  05-15 00:19:40      0.000s  Enable Device Install
+  05-15 00:16:13      0.000s  Disable Device Install
+  04-29 10:29:11      0.000s  Enable Device Install
+  04-29 10:28:56      0.000s  Enable Device Install
+
+--- 日志里单次耗时 >= 5 秒的所有 Section ---
+  共 26 个
+  2026-04-29 10:25:31      8.438s  Install Driver Updates
+  2026-05-07 01:30:40  31,259.348s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-07 22:38:22  60,919.361s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-09 17:13:13     70.216s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-11 18:11:50     69.477s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-14 14:50:15     69.274s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-14 18:24:33    503.913s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-15 00:16:16     17.655s  Stage Driver Updates
+  2026-05-15 00:16:34      8.296s  Install Driver Updates
+  2026-05-16 19:52:59     70.774s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-17 20:52:25     70.245s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-18 01:39:19  70,759.159s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-21 17:57:58     70.456s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-21 22:35:55  131,134.369s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-24 18:30:55     69.831s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-05-25 01:33:48     69.857s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-06-03 02:43:56     70.326s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-06-05 01:52:18  57,702.799s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-06-08 01:47:55     69.830s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-06-20 15:11:36     71.248s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-06-23 08:49:03     14.669s  Stage Driver Updates
+  2026-06-23 08:49:18      6.736s  Install Driver Updates
+  2026-06-24 19:52:31      5.443s  Device Install (Hardware initiated) - SWD\WPDBUSENUM\_??_USBSTOR#Disk&Ven_Generic&Prod_MassStorageClass&Rev_1536#000000001536&0#{53f56307-b6bf-11d0-94f2-00a0c91efb8b}
+  2026-06-25 09:14:56     73.076s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-06-28 15:23:39     72.781s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+  2026-06-29 11:00:02     66.500s  Restart Device - PCI\VEN_168C&DEV_002B&SUBSYS_3040103C&REV_01\4&2261B1C2&0&00E0
+
+==============================================================================
+  3. 驱动搜索 / 设备安装策略（会不会跑去网上找驱动然后等超时）
+==============================================================================
+
+  [HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\DriverSearching]
+      SearchOrderConfig                    = 1
+      <子键> DriverUpdates
+      <子键> Plugin
+
+  [HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Device Metadata]
+      CheckBackMDNotRetrieved              = 5
+      CheckBackMDRetrieved                 = 8
+      PreventDeviceMetadataFromNetwork     = 0
+      <子键> ActiveDownloads
+
+  [HKLM:\SOFTWARE\Policies\Microsoft\Windows\DeviceInstall\Settings]
+      (不存在)
+
+  [HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\DeviceInstall\Settings]
+      (不存在)
+
+  [HKLM:\SYSTEM\CurrentControlSet\Control\DeviceInstallation]
+      (不存在)
+
+  [HKLM:\SYSTEM\CurrentControlSet\Control\PnP]
+      PollBootPartitionTimeout             = 30000
+      <子键> BusInformation
+      <子键> Pci
+
+==============================================================================
+  4. 超时类设置
+==============================================================================
+  Disk         : Start=0  Type=1  ErrorControl=1  ImagePath=System32\drivers\disk.sys  TimeOutValue=65  DisplayName=@disk.inf,%disk_ServiceDesc%;磁盘驱动程序
+  storahci     : Start=0  Type=1  ErrorControl=3  Group=SCSI Miniport  ImagePath=System32\drivers\storahci.sys  Tag=31  DisplayName=@mshdc.inf,%storahci_ServiceDescription%;Microsoft Standard SATA AHCI Driver
+  storport     : (不存在)
+  atapi        : Start=0  Type=1  ErrorControl=3  Group=SCSI Miniport  ImagePath=System32\drivers\atapi.sys  Tag=30  DisplayName=@mshdc.inf,%idechannel.DeviceDesc%;IDE Channel
+  cdrom        : Start=1  Type=1  ErrorControl=1  Group=SCSI CDROM Class  ImagePath=\SystemRoot\System32\drivers\cdrom.sys  Tag=1  DisplayName=@cdrom.inf,%cdrom_ServiceDesc%;CD-ROM Driver
+  sdbus        : Start=3  Type=1  ErrorControl=1  Group=System Bus Extender  ImagePath=\SystemRoot\System32\drivers\sdbus.sys  Tag=10
+  sdstor       : Start=3  Type=1  ErrorControl=1  ImagePath=\SystemRoot\System32\drivers\sdstor.sys  DisplayName=@sdstor.inf,%sdstor_ServiceDesc%;SD Storage Port Driver
+  pci          : Start=0  Type=1  ErrorControl=3  Group=Boot Bus Extender  ImagePath=System32\drivers\pci.sys  Tag=3  DisplayName=@pci.inf,%pci_svcdesc%;PCI Bus Driver
+  ACPI         : Start=0  Type=1  ErrorControl=3  Group=Core  ImagePath=System32\drivers\ACPI.sys  Tag=2  DisplayName=@acpi.inf,%ACPI.SvcDesc%;Microsoft ACPI Driver
+  usbhub       : Start=3  Type=1  ErrorControl=1  Group=Base  ImagePath=\SystemRoot\System32\drivers\usbhub.sys  Tag=20  DisplayName=@usbport.inf,%ROOTHUB.SvcDesc%;Microsoft USB 标准集线器驱动程序
+  USBHUB3      : Start=3  Type=1  ErrorControl=1  Group=Base  ImagePath=\SystemRoot\System32\drivers\UsbHub3.sys  Tag=21  DisplayName=@usbhub3.inf,%UsbHub3.SVCDESC%;SuperSpeed Hub
+  rtspstor     : (不存在)
+  RTSPER       : (不存在)
+  rtl8192ce    : (不存在)
+  ServicesPipeTimeout          : 未设置
+  WaitToKillServiceTimeout     : 未设置
+  WaitToKillAppTimeout         : 未设置
+  AutoChkTimeout               : 未设置
+  CriticalSectionTimeout       : 未设置
+
+==============================================================================
+  5. 两台问题设备的 Enum 注册表
+==============================================================================
+
+--- VEN_10EC&DEV_5209 ---
+  [设备键] VEN_10EC&DEV_5209&SUBSYS_166E103C&REV_01
+      [实例] 4&3867d905&0&00E2
+          ConfigFlags        = 64
+          DeviceDesc         = @System32\drivers\pci.sys,#65538;PCI Device
+          <子键> Device Parameters
+          <子键> LogConf
+
+--- VEN_8086&DEV_1C3A ---
+  [设备键] VEN_8086&DEV_1C3A&SUBSYS_166E103C&REV_04
+      [实例] 3&11583659&0&B0
+          ConfigFlags        = 64
+          DeviceDesc         = @System32\drivers\pci.sys,#1920;PCI Simple Communications Controller
+          <子键> Device Parameters
+          <子键> LogConf
+
+==============================================================================
+  6. 相关 Class 的过滤器（缺 UpperFilter/LowerFilter 也会卡）
+==============================================================================
+  {25dbce51-6c8f-4a72-8a6d-b54c2b4fc835}   WCEUSBS
+      UpperFilters = 
+      LowerFilters = 
+  {2db15374-706e-4131-a0c7-d7c78eb0289a}   SystemRecovery
+      UpperFilters = 
+      LowerFilters = 
+  {36fc9e60-c465-11cf-8056-444553540000}   USB
+      UpperFilters = 
+      LowerFilters = 
+  {4d36e96a-e325-11ce-bfc1-08002be10318}   HDC
+      UpperFilters = 
+      LowerFilters = 
+  {4d36e97b-e325-11ce-bfc1-08002be10318}   SCSIAdapter
+      UpperFilters = 
+      LowerFilters = 
+  {4d36e97d-e325-11ce-bfc1-08002be10318}   System
+      UpperFilters = 
+      LowerFilters = 
+  {50dd5230-ba8a-11d1-bf5d-0000f805f530}   SmartCardReader
+      UpperFilters = scfilter
+      LowerFilters = 
+      -> scfilter                 服务存在: True
+  {5d1b9aaa-01e2-46af-849f-272b3f324c46}   FSFilterSystem
+      UpperFilters = 
+      LowerFilters = 
+  {71aa14f8-6fad-4622-ad77-92bb9d7e6947}   ContinuousBackup
+      UpperFilters = 
+      LowerFilters = 
+  {88bae032-5a81-49f0-bc3d-a4ff138216d6}   USBDevice
+      UpperFilters = 
+      LowerFilters = 
+  {a0a588a4-c46f-4b37-b7ea-c82fe89870c6}   SDHost
+      UpperFilters = 
+      LowerFilters = 
+  {bbbe8734-08fa-4966-b6a6-4e5ad010cdd7}   USBFunctionController
+      UpperFilters = 
+      LowerFilters = 
+  {ce5939ae-ebde-11d0-b181-0000f8753ec4}   MediumChanger
+      UpperFilters = 
+      LowerFilters = 
+
+==============================================================================
+  7. 事件 100 全字段（最近 4 次启动）—— 复核 78.5 秒落在哪个阶段
+==============================================================================
+
+  === 启动 @ 2026-09-13 12:05:42 ===
+      BootTime                           = 171329
+      MainPathBootTime                   = 157929
+      BootSmssInitTime                   = 87714
+      Session0InitDuration               = 6020
+      Session1InitDuration               = 78525
+      WinLogonStartTimeMS                = 90260
+      BootExplorerInitTime               = 33569
+      BootPostBootTime                   = 13400
+      OtherLogonInitActivityDuration     = 32567
+      BootIsDegradation                  = false
+      BootIsRootCauseIdentified          = false
+      BootUserProfileProcessingTime      = 1424
+      BootPnPInitStartTimeMS             = 80
+      BootPnPInitDuration                = 1385
+      BootKernelInitTime                 = 80
+      ---- 全部字段 ----
+      BootTsVersion                      = 2
+      BootStartTime                      = 2026-09-13T04:02:01.7343222Z
+      BootEndTime                        = 2026-09-13T04:05:40.3433038Z
+      SystemBootInstance                 = 25
+      UserBootInstance                   = 25
+      BootTime                           = 171329
+      MainPathBootTime                   = 157929
+      BootKernelInitTime                 = 80
+      BootDriverInitTime                 = 1021
+      BootDevicesInitTime                = 526
+      BootPrefetchInitTime               = 0
+      BootPrefetchBytes                  = 0
+      BootAutoChkTime                    = 0
+      BootSmssInitTime                   = 87714
+      BootCriticalServicesInitTime       = 942
+      BootUserProfileProcessingTime      = 1424
+      BootMachineProfileProcessingTime   = 107
+      BootExplorerInitTime               = 33569
+      BootNumStartupApps                 = 2
+      BootPostBootTime                   = 13400
+      BootIsRebootAfterInstall           = false
+      BootRootCauseStepImprovementBits   = 0
+      BootRootCauseGradualImprovementBits = 0
+      BootRootCauseStepDegradationBits   = 0
+      BootRootCauseGradualDegradationBits = 0
+      BootIsDegradation                  = false
+      BootIsStepDegradation              = false
+      BootIsGradualDegradation           = false
+      BootImprovementDelta               = 0
+      BootDegradationDelta               = 0
+      BootIsRootCauseIdentified          = false
+      OSLoaderDuration                   = 1000
+      BootPNPInitStartTimeMS             = 80
+      BootPNPInitDuration                = 1385
+      OtherKernelInitDuration            = 235
+      SystemPNPInitStartTimeMS           = 1584
+      SystemPNPInitDuration              = 924
+      SessionInitStartTimeMS             = 2546
+      Session0InitDuration               = 6020
+      Session1InitDuration               = 78525
+      SessionInitOtherDuration           = 3167
+      WinLogonStartTimeMS                = 90260
+      OtherLogonInitActivityDuration     = 32567
+      UserLogonWaitDuration              = 2106
+
+  === 启动 @ 2026-09-12 09:54:30 ===
+      BootTime                           = 174726
+      MainPathBootTime                   = 145626
+      BootSmssInitTime                   = 95666
+      Session0InitDuration               = 5932
+      Session1InitDuration               = 78425
+      WinLogonStartTimeMS                = 98626
+      BootExplorerInitTime               = 12368
+      BootPostBootTime                   = 29100
+      OtherLogonInitActivityDuration     = 32523
+      BootIsDegradation                  = false
+      BootIsRootCauseIdentified          = true
+      BootUserProfileProcessingTime      = 1972
+      BootPnPInitStartTimeMS             = 181
+      BootPnPInitDuration                = 1659
+      BootKernelInitTime                 = 181
+      ---- 全部字段 ----
+      BootTsVersion                      = 2
+      BootStartTime                      = 2026-09-12T01:50:40.1327877Z
+      BootEndTime                        = 2026-09-12T01:54:28.8707749Z
+      SystemBootInstance                 = 24
+      UserBootInstance                   = 24
+      BootTime                           = 174726
+      MainPathBootTime                   = 145626
+      BootKernelInitTime                 = 181
+      BootDriverInitTime                 = 1072
+      BootDevicesInitTime                = 537
+      BootPrefetchInitTime               = 0
+      BootPrefetchBytes                  = 0
+      BootAutoChkTime                    = 0
+      BootSmssInitTime                   = 95666
+      BootCriticalServicesInitTime       = 1104
+      BootUserProfileProcessingTime      = 1972
+      BootMachineProfileProcessingTime   = 135
+      BootExplorerInitTime               = 12368
+      BootNumStartupApps                 = 4
+      BootPostBootTime                   = 29100
+      BootIsRebootAfterInstall           = false
+      BootRootCauseStepImprovementBits   = 16385
+      BootRootCauseGradualImprovementBits = 0
+      BootRootCauseStepDegradationBits   = 0
+      BootRootCauseGradualDegradationBits = 0
+      BootIsDegradation                  = false
+      BootIsStepDegradation              = false
+      BootIsGradualDegradation           = false
+      BootImprovementDelta               = 24819
+      BootDegradationDelta               = 0
+      BootIsRootCauseIdentified          = true
+      OSLoaderDuration                   = 2074
+      BootPNPInitStartTimeMS             = 181
+      BootPNPInitDuration                = 1659
+      OtherKernelInitDuration            = 335
+      SystemPNPInitStartTimeMS           = 1959
+      SystemPNPInitDuration              = 965
+      SessionInitStartTimeMS             = 2959
+      Session0InitDuration               = 5932
+      Session1InitDuration               = 78425
+      SessionInitOtherDuration           = 11307
+      WinLogonStartTimeMS                = 98626
+      OtherLogonInitActivityDuration     = 32523
+      UserLogonWaitDuration              = 2162
+
+  === 启动 @ 2026-06-28 04:03:37 ===
+      BootTime                           = 189822
+      MainPathBootTime                   = 113749
+      BootSmssInitTime                   = 87501
+      Session0InitDuration               = 5913
+      Session1InitDuration               = 78509
+      WinLogonStartTimeMS                = 90732
+      BootExplorerInitTime               = 17059
+      BootPostBootTime                   = 76073
+      OtherLogonInitActivityDuration     = 4101
+      BootIsDegradation                  = false
+      BootIsRootCauseIdentified          = true
+      BootUserProfileProcessingTime      = 1720
+      BootPnPInitStartTimeMS             = 83
+      BootPnPInitDuration                = 2009
+      BootKernelInitTime                 = 83
+      ---- 全部字段 ----
+      BootTsVersion                      = 2
+      BootStartTime                      = 2026-06-27T20:00:12.7343332Z
+      BootEndTime                        = 2026-06-27T20:03:25.4679017Z
+      SystemBootInstance                 = 23
+      UserBootInstance                   = 23
+      BootTime                           = 189822
+      MainPathBootTime                   = 113749
+      BootKernelInitTime                 = 83
+      BootDriverInitTime                 = 1079
+      BootDevicesInitTime                = 519
+      BootPrefetchInitTime               = 0
+      BootPrefetchBytes                  = 0
+      BootAutoChkTime                    = 0
+      BootSmssInitTime                   = 87501
+      BootCriticalServicesInitTime       = 646
+      BootUserProfileProcessingTime      = 1720
+      BootMachineProfileProcessingTime   = 136
+      BootExplorerInitTime               = 17059
+      BootNumStartupApps                 = 4
+      BootPostBootTime                   = 76073
+      BootIsRebootAfterInstall           = false
+      BootRootCauseStepImprovementBits   = 0
+      BootRootCauseGradualImprovementBits = 16384
+      BootRootCauseStepDegradationBits   = 0
+      BootRootCauseGradualDegradationBits = 0
+      BootIsDegradation                  = false
+      BootIsStepDegradation              = false
+      BootIsGradualDegradation           = false
+      BootImprovementDelta               = 0
+      BootDegradationDelta               = 0
+      BootIsRootCauseIdentified          = true
+      OSLoaderDuration                   = 1070
+      BootPNPInitStartTimeMS             = 83
+      BootPNPInitDuration                = 2009
+      OtherKernelInitDuration            = 237
+      SystemPNPInitStartTimeMS           = 2209
+      SystemPNPInitDuration              = 984
+      SessionInitStartTimeMS             = 3230
+      Session0InitDuration               = 5913
+      Session1InitDuration               = 78509
+      SessionInitOtherDuration           = 3077
+      WinLogonStartTimeMS                = 90732
+      OtherLogonInitActivityDuration     = 4101
+      UserLogonWaitDuration              = 2911
+
+  === 启动 @ 2026-06-26 09:03:13 ===
+      BootTime                           = 169386
+      MainPathBootTime                   = 117686
+      BootSmssInitTime                   = 87464
+      Session0InitDuration               = 5924
+      Session1InitDuration               = 78521
+      WinLogonStartTimeMS                = 90524
+      BootExplorerInitTime               = 14426
+      BootPostBootTime                   = 51700
+      OtherLogonInitActivityDuration     = 10322
+      BootIsDegradation                  = false
+      BootIsRootCauseIdentified          = false
+      BootUserProfileProcessingTime      = 2279
+      BootPnPInitStartTimeMS             = 81
+      BootPnPInitDuration                = 1808
+      BootKernelInitTime                 = 81
+      ---- 全部字段 ----
+      BootTsVersion                      = 2
+      BootStartTime                      = 2026-06-26T00:59:52.7187107Z
+      BootEndTime                        = 2026-06-26T01:03:11.5456611Z
+      SystemBootInstance                 = 22
+      UserBootInstance                   = 22
+      BootTime                           = 169386
+      MainPathBootTime                   = 117686
+      BootKernelInitTime                 = 81
+      BootDriverInitTime                 = 1114
+      BootDevicesInitTime                = 534
+      BootPrefetchInitTime               = 0
+      BootPrefetchBytes                  = 0
+      BootAutoChkTime                    = 0
+      BootSmssInitTime                   = 87464
+      BootCriticalServicesInitTime       = 685
+      BootUserProfileProcessingTime      = 2279
+      BootMachineProfileProcessingTime   = 133
+      BootExplorerInitTime               = 14426
+      BootNumStartupApps                 = 4
+      BootPostBootTime                   = 51700
+      BootIsRebootAfterInstall           = false
+      BootRootCauseStepImprovementBits   = 0
+      BootRootCauseGradualImprovementBits = 0
+      BootRootCauseStepDegradationBits   = 0
+      BootRootCauseGradualDegradationBits = 0
+      BootIsDegradation                  = false
+      BootIsStepDegradation              = false
+      BootIsGradualDegradation           = false
+      BootImprovementDelta               = 0
+      BootDegradationDelta               = 0
+      BootIsRootCauseIdentified          = false
+      OSLoaderDuration                   = 1473
+      BootPNPInitStartTimeMS             = 81
+      BootPNPInitDuration                = 1808
+      OtherKernelInitDuration            = 236
+      SystemPNPInitStartTimeMS           = 2005
+      SystemPNPInitDuration              = 1015
+      SessionInitStartTimeMS             = 3060
+      Session0InitDuration               = 5924
+      Session1InitDuration               = 78521
+      SessionInitOtherDuration           = 3018
+      WinLogonStartTimeMS                = 90524
+      OtherLogonInitActivityDuration     = 10322
+      UserLogonWaitDuration              = 2884
+
+==============================================================================
+  8. 光驱 / 读卡器 / SD 主机控制器
+==============================================================================
+  Win32_CDROMDrive : 0 个
+  Win32_DiskDrive : 1 个
+      BR120G | OK | \\.\PHYSICALDRIVE0
+  读卡器/SD 相关设备: 0 个
+
+==============================================================================
+  9. 全部非零 ConfigManagerErrorCode 的设备
+==============================================================================
+  共 2 个
+  Err=CM_PROB_FAILED_INSTALL PCI 设备                                         PCI\VEN_10EC&DEV_5209&SUBSYS_166E103C&REV_01\4&3867D905&0&00E2
+  Err=CM_PROB_FAILED_INSTALL PCI 简单通讯控制器                                    PCI\VEN_8086&DEV_1C3A&SUBSYS_166E103C&REV_04\3&11583659&0&B0
+
+==============================================================================
+  10. 最近 30 天 PnP / 驱动 / 设备安装 事件
+==============================================================================
+  失败: 在 localhost 计算机上没有与“Microsoft-Windows-Kernel-PnPConfig”匹配的事件提供程序。
+
+==============================================================================
+  11. Kernel-PnP 相关日志通道当前是否启用（决定下次重启能不能抓到驱动初始化）
+==============================================================================
+  Microsoft-Windows-Kernel-PnP/Configuration                 Enabled=True   记录数=355
+  Microsoft-Windows-Kernel-PnP/Driver Watchdog               Enabled=True   记录数=108
+  Microsoft-Windows-Kernel-Boot/Diagnostic                   (读不到)
+  Microsoft-Windows-Kernel-ShimEngine/Diagnostic             Enabled=False  记录数=
+  Microsoft-Windows-Kernel-PnP/Device Configuration          (读不到)
+  Microsoft-Windows-DeviceSetupManager/Admin                 Enabled=True   记录数=502
+  Microsoft-Windows-DeviceSetupManager/Operational           Enabled=True   记录数=25
+
+# 完整输出已写入: C:\更新改造\win10-tune\_reports\pnp80.txt

@@ -1,0 +1,165 @@
+########## A. 设备状态与问题代码 ##########
+
+--- AMD 独显 Radeon HD 7400M
+
+   FriendlyName = AMD Radeon HD 7400M Series
+
+   Status       = OK    Class = Display    Present = True
+
+   DEVPKEY_Device_ProblemCode       = 0
+
+   DEVPKEY_Device_ProblemStatus     = 
+
+   DEVPKEY_Device_DevNodeStatus     = 25174026
+
+--- Intel 核显 HD 3000
+
+   FriendlyName = Intel(R) HD Graphics 3000
+
+   Status       = OK    Class = Display    Present = True
+
+   DEVPKEY_Device_ProblemCode       = 0
+
+   DEVPKEY_Device_ProblemStatus     = 
+
+   DEVPKEY_Device_DevNodeStatus     = 25174026
+
+
+
+--- pnputil 的视角 ---
+
+   Microsoft PnP 工具
+
+   
+
+   实例 ID:                PCI\VEN_1002&DEV_6760&SUBSYS_166E103C&REV_00\4&189a9b7f&0&0008
+
+   设备描述:         AMD Radeon HD 7400M Series
+
+   类名:                 Display
+
+   类 GUID:                 {4d36e968-e325-11ce-bfc1-08002be10318}
+
+   制造商名称:          Advanced Micro Devices, Inc.
+
+   状态:                     已启动
+
+   驱动程序名称:                oem4.inf
+
+   
+
+
+
+########## B. PCI 资源分配（总线有没有真的把地址分给它）##########
+
+   注册表键: HKLM:\SYSTEM\CurrentControlSet\Enum\PCI\VEN_1002&DEV_6760&SUBSYS_166E103C&REV_00\4&189A9B7F&0&0008
+
+   ConfigFlags    = 0
+
+   Service        = amdkmdap
+
+   ClassGUID      = {4d36e968-e325-11ce-bfc1-08002be10318}
+
+   Driver         = {4d36e968-e325-11ce-bfc1-08002be10318}\0000
+
+   Capabilities   = 0
+
+   DeviceDesc     = @oem4.inf,%amd6760.1%;AMD Radeon HD 7400M Series
+
+   Mfg            = @oem4.inf,%ati%;Advanced Micro Devices, Inc.
+
+   --- LogConf（BootConfig = 系统分配给它的资源）---
+
+     BasicConfigVector = 
+
+   --- Device Parameters ---
+
+     VideoID = {ECFEC255-0E73-11F1-A6EB-806E6F6E6963}
+
+
+
+########## C. ★ 驱动从 GPU 里读出来的硬件信息（最关键）##########
+
+   这些值只能由驱动跟 GPU 通信后才能填出来，不是 INF 里的静态文本。
+
+--- 子键 0000 : AMD Radeon HD 7400M Series
+
+     InfPath              = oem4.inf
+
+     MatchingDeviceId     = pci\ven_1002&dev_6760
+
+     DriverVersion        = 15.201.1151.1008
+
+     DriverDate           = 11-4-2015
+
+     ProviderName         = Advanced Micro Devices, Inc.
+
+     --- HardwareInformation ---
+
+       HardwareInformation.BiosString           = [24 字节]
+
+       HardwareInformation.DacType              = [42 字节]
+
+       HardwareInformation.ChipType             = [78 字节]
+
+       HardwareInformation.AdapterString        = [54 字节]
+
+       HardwareInformation.qwMemorySize         = 1073741824
+
+       HardwareInformation.MemorySize           = 1073741824
+
+--- 子键 0001 : Intel(R) HD Graphics 3000
+
+     InfPath              = oem5.inf
+
+     MatchingDeviceId     = pci\ven_8086&dev_0116
+
+     DriverVersion        = 9.17.10.4459
+
+     DriverDate           = 5-19-2016
+
+     ProviderName         = Intel Corporation
+
+     --- HardwareInformation ---
+
+       HardwareInformation.ChipType             = [56 字节]
+
+       HardwareInformation.AdapterString        = [52 字节]
+
+       HardwareInformation.DacType              = [18 字节]
+
+       HardwareInformation.BiosString           = [34 字节]
+
+       HardwareInformation.MemorySize           = [4 字节]
+
+
+
+########## D. 驱动文件（谁在驱动它、版本、日期）##########
+
+   --- 服务 ImagePath ---
+
+   amdkmdap                     ImagePath = \SystemRoot\system32\DRIVERS\atikmpag.sys
+
+                                Start=3  Type=1
+
+   amdkmdag                     ImagePath = \SystemRoot\system32\DRIVERS\atikmdag.sys
+
+                                Start=3  Type=1
+
+   igfx                         ImagePath = \SystemRoot\system32\DRIVERS\igdkmd64.sys
+
+                                Start=3  Type=1
+
+   AMD External Events Utility  ImagePath = C:\Windows\system32\atiesrxx.exe
+
+                                Start=2  Type=16
+
+   --- 驱动文件本体 ---
+
+   atikmpag.sys     版本=8.14.01.6463           日期=2015-12-16  大小=0.6 MB
+
+   atikmdag.sys     版本=8.01.01.1500           日期=2015-12-16  大小=20.6 MB
+
+   igdkmd64.sys     版本=9.17.10.4459           日期=2017-03-09  大小=5.1 MB
+
+      （DriverStore 清单：正则写错把 amd64 全匹配了，已忽略）

@@ -1,0 +1,593 @@
+# _verify_disp.ps1   2026-09-13 12:58:47
+
+==============================================================================
+  1. Display 类驱动键（{4d36e968-...}\0000 与 \0001）
+==============================================================================
+
+--- HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0000 ---
+      3D_Refresh_Rate_Override_DEF       = 0
+      3to2Pulldown_NA                    = 0
+      AAF_NA                             = 0
+      ACE                                = 49, 0
+      ACPI_HKUseCCD                      = 1
+      AdapterDesc                        = AMD Radeon HD 7400M Series
+      Adaptive De-interlacing            = 1
+      AMDKMPFD                           = C:\Program Files\AMD\AMDKMPFD
+      AntiAlias_NA                       = 0
+      AreaAniso_NA                       = 1
+      AsicOnLowPower                     = 0
+      ASTT_NA                            = 1
+      AutoColorDepthReduction_NA         = 1
+      AutoTuneRequest_NA                 = 1
+      BD1E7E98BDE8B4EFFDFF               = 97, 207, 6, 218
+      BD7A8F98BDE8B4EFFDFF               = 66, 158, 5, 202
+      BD7AEF98BDE8B4EFFDFF               = 71, 146, 5, 228
+      BD8A8F98BDE8B4EFFDFF               = 66, 150, 5, 201
+      BD9A8F98BDE850EFFDFF               = 124, 232, 8, 108
+      BD9A8F98BDE878EFFDFF               = 124, 232, 8, 108
+      BD9A8F98BDE8B4EFFDFF               = 124, 232, 8, 108
+      BD9A8F98BDE97DEFFDFF               = 124, 232, 8, 108
+      BD9A8F98BDEB73EFFDFF               = 124, 232, 8, 108
+      BD9A8F98BDEB9DEFFDFF               = 124, 232, 8, 108
+      BD9A8F98BDEBA7EFFDFF               = 124, 232, 8, 108
+      BD9A8F98BDEFBCEFFDFF               = 124, 232, 8, 108
+      BDAA8F98BDE878EFFDFF               = 71, 158, 5, 231
+      BDAA8F98BDE8B4EFFDFF               = 71, 158, 5, 231
+      BDAA8F98BDEB73EFFDFF               = 71, 158, 5, 231
+      BDAA8F98BDEBA7EFFDFF               = 71, 158, 5, 231
+      BDCFFF989EE878EFFDFF               = 71, 147, 5, 229
+      BDDAF498BDEB9DEFFDFF               = 124, 232, 8, 108
+      BDValue                            = 0, 0, 0, 0, 0, 0, 0, 0, 0, 255, 133, 104, 8, 185, 133, 104, 8, 185, 46, 61, 13, 103, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,...
+      BuildNumber                        = 09700
+      CoInstallers32                     = coinst_15.20.dll,CoInstallerEntry
+      ColourDesktopBrightness_DEF        = 0 0 0
+      ColourDesktopContrast_DEF          = 1.0 1.0 1.0
+      ColourDesktopGamma_DEF             = 1.0 1.0 1.0
+      ColourFullscreenBrightness_DEF     = 0 0 0
+      ColourFullscreenContrast_DEF       = 1.0 1.0 1.0
+      ColourFullscreenGamma_DEF          = 1.0 1.0 1.0
+      D3DVendorName                      = atiumd64.dll, igdumd64.dll, atidxx64.dll, igd10umd64.dll
+      D3DVendorNameSave                  = atiumd64.dll, atiumd64.dll, atidxx64.dll, atidxx64.dll
+      D3DVendorNameWoW                   = atiumdag.dll, igdumd32.dll, atidxx32.dll, igd10umd32.dll
+      D3DVendorNameWoWSave               = atiumdag.dll, atiumdag.dll, atidxx32.dll, atidxx32.dll
+      DalAsicFIDOSForcedModeSupport      = 3
+      DalDisplayPreferredView            = 1
+      DalEnableRemoteDisplayPath         = 1
+      DALGameGammaScale                  = 6579300
+      DALNonStandardModesBCD1            = 8, 0, 4, 128, 0, 0, 0, 96, 16, 36, 6, 0, 0, 0, 0, 96, 18, 128, 7, 104, 0, 0, 0, 96, 20, 0, 16, 80, 0, 0, 0, 96
+      DALOPTION_MinResBCD                = 0, 0, 0, 0, 0, 0, 0, 96
+      DALR6 CRT_MaxModeInfo              = 0, 0, 0, 0, 64, 6, 0, 0, 176, 4, 0, 0, 0, 0, 0, 0, 60, 0, 0, 0
+      DalWFDEnable                       = 1
+      DDC2Disabled                       = 0
+      Deblocking_NA                      = 0
+      DemoMode_DEF                       = 0
+      DemoMode_NA                        = 0
+      Denoise_NA                         = 0
+      Detail_NA                          = 0
+      DFP_AddHDTVPixelFormats            = 3
+      DfpUsePixSlip                      = 1
+      DI_METHOD_NA                       = 0
+      Display_Detection_DEF              = 0
+      DMMEnableDDCPolling                = 1
+      DriverDate                         = 11-4-2015
+      DriverDateData                     = 0, 192, 138, 191, 147, 22, 209, 1
+      DriverDesc                         = AMD Radeon HD 7400M Series
+      DriverVersion                      = 15.201.1151.1008
+      DXVA_WMV_NA                        = 1
+      DynamicContrast_NA                 = 0
+      EdidPersistenceIsOn                = 0
+      EnableCrossFireAutoLink            = 1
+      EnableUlps                         = 1
+      EnableUlps_NA                      = 1
+      EQAA_NA                            = 1
+      ExtEvent_BIOSEventByInterrupt      = 1
+      ExtEvent_EnableAutoDisplayConfig   = 1
+      FeatureScore                       = 209
+      Force_CV_Detection_DEF             = 0
+      Force_TV_Detection_DEF             = 0
+      Gamma_NA                           = 1
+      GCOOPTION_DisableGPIOPowerSaveMode = 1
+      GCORULE_FlickerWA                  = 1
+      GI_NA                              = 1
+      Gxo24HzTimingSupport               = 1
+      Gxo50HzTimingSupport               = 1
+      HardwareInformation.AdapterString  = 65, 0, 77, 0, 68, 0, 32, 0, 82, 0, 97, 0, 100, 0, 101, 0, 111, 0, 110, 0, 32, 0, 72, 0, 68, 0, 32, 0, 55, 0, 52, 0, 48, 0, 48, 0, 77, 0, 32, 0, 83, 0, 101, 0, 114, 0, 105, 0, 101, 0, 115, 0, 0, 0
+      HardwareInformation.BiosString     = 66, 0, 82, 0, 51, 0, 57, 0, 48, 0, 53, 0, 50, 0, 46, 0, 48, 0, 49, 0, 50, 0, 0, 0
+      HardwareInformation.ChipType       = 65, 0, 77, 0, 68, 0, 32, 0, 82, 0, 97, 0, 100, 0, 101, 0, 111, 0, 110, 0, 32, 0, 71, 0, 114, 0, 97, 0, 112, 0, 104, 0, 105, 0, 99, 0, 115, 0, 32, 0, 80, 0, 114, 0, 111, 0, 99, 0, 101, 0, 115, 0, 115, 0, 111, 0, 114, 0, 32, 0, 40, 0, 48, 0, 120, 0, 54, 0, 55, 0, 54, 0, 48, 0, 41, 0, 0, 0
+      HardwareInformation.DacType        = 73, 0, 110, 0, 116, 0, 101, 0, 114, 0, 110, 0, 97, 0, 108, 0, 32, 0, 68, 0, 65, 0, 67, 0, 40, 0, 52, 0, 48, 0, 48, 0, 77, 0, 72, 0, 122, 0, 41, 0, 0, 0
+      HardwareInformation.MemorySize     = 1073741824
+      HardwareInformation.qwMemorySize   = 1073741824
+      InfPath                            = oem4.inf
+      InfSection                         = ati2mtag_Vancouver
+      InstalledDisplayDrivers            = aticfx64, aticfx64, aticfx64, amdxc64, aticfx32, aticfx32, aticfx32, amdxc32, atiumd64, atidxx64, atidxx64, atiumdag, atidxx32, atidxx32, atiumdva, atiumd6a, atitmm64
+      KD_TilingMode                      = 0
+      KMD_EnableBrightnessInterface2     = 1
+      KMD_SlsConfigCount                 = 0
+      KMD_UVDVideoStopDelay              = 2000
+      KMDTst                             = 1
+      LDA_ChainDescriptor                = 
+      LDA_Support                        = 1
+      MatchingDeviceId                   = pci\ven_1002&dev_6760
+      MemInitLatencyTimer                = <学号>
+      MLF_NA                             = 0
+      MosquitoNoiseRemoval_NA            = 0
+      MultiFunctionSupported             = 0
+      OpenGLDriverName                   = atig6pxx.dll
+      OpenGLDriverNameWow                = atiglpxx.dll
+      OpenGLDynamicPX                    = 1
+      OpenGLFlags                        = 3
+      OpenGLFlagsWow                     = 3
+      OpenGLVendorName                   = atio6axx.dll, atio6axx.dll
+      OpenGLVendorNameWoW                = atioglxx.dll, atioglxx.dll
+      OpenGLVersion                      = 1
+      OpenGLVersionWow                   = 1
+      Panning_Mode_DEF                   = 0
+      PowerXpressLoad                    = -1
+      PP_ACPowerSourceUIMapping          = 5
+      PP_BACODelayIntervalInMilliSeconds = 0
+      PP_DCPowerSourceUIMapping          = 1
+      PP_DisableMultiUVDStates           = 0
+      PP_FPSFeatureEnable                = 0
+      PP_ULPSDelayIntervalInMilliSeconds = 30000
+      ProviderName                       = Advanced Micro Devices, Inc.
+      ProxyLDA_ChainID                   = 1
+      ProxyLDA_ChainLength               = 2
+      ProxyLDA_DeviceID                  = 2
+      ProxyLDA_Status                    = 0
+      ProxyLDA_Support                   = 1
+      PX2EnableConnectivityAPI           = 1
+      PX2HotkeySwitch                    = 1
+      PX2HPDEnable                       = 1
+      PXACAdapter                        = 2
+      PXACAutoSwitch                     = 0
+      PXDCAdapter                        = 1
+      PXDCAutoSwitch                     = 0
+      PXReducePopUps                     = 1
+      PXSplashScreen                     = 0
+      PXUseAPLForSwitch                  = 1
+      ReleaseVersion                     = 15.201.1151.1008-151104a-296217E
+      RemovableSources                   = 2
+      SameOnAllUsingStandardInVideoTheaterCloneMode = 1
+      SMOOTHVISION_NAME                  = 
+      SplitScreen_NA                     = 0
+      StaticGamma_NA                     = 0
+      SurfaceFormatReplacements_NA       = 0
+      TemporalAAMultiplier_NA            = 1
+      TestEnv                            = 0
+      TestOnceRequest_NA                 = 1
+      TextureLod_NA                      = 1
+      TFQ_NA                             = 0
+      TheaterMode_NA                     = 1
+      TimingSelection                    = 0
+      TVDisableModes                     = 0
+      TVEnableOverscan                   = 1
+      TVForceDetection                   = 0
+      TVM6Flag                           = 0
+      UserModeDriverGUID                 = {4242B984-6C36-4FC8-8626-DE5E8B11886D}
+      UserModeDriverName                 = aticfx64.dll, aticfx64.dll, aticfx64.dll, amdxc64.dll
+      UserModeDriverNameWow              = aticfx32.dll, aticfx32.dll, aticfx32.dll, amdxc32.dll
+      UserMustConfirm                    = 1
+      VgaCompatible                      = 0
+      VIDEO_NAME_SUFFIX                  = Avivo(TM)
+      VPE Adaptive De-interlacing        = 1
+      WmAgpMaxIdleClk                    = 32
+      <子键> UMD
+
+--- HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0001 ---
+      @BatmanAC.exe                      = 1
+      @BlackOps.exe                      = 1
+      @CivilizationV_DX11.exe            = 1
+      @FFXIVWinBenchmark.exe             = 1
+      @fifa.exe                          = 1
+      @mnc.exe                           = 1
+      @SSFIV.exe                         = 1
+      _oglapp_Amnesia.exe                = 32
+      _oglapp_Doom3BFG.exe               = 512
+      _oglapp_FJVPS.exe                  = 1024
+      _oglapp_GpuCapsViewer.exe          = 64
+      _oglapp_Photoshop.exe              = 5
+      _oglapp_Rage.exe                   = 256
+      _oglapp_UT2004.exe                 = 1
+      _oglapp_Viewperf.exe               = 8
+      _oglapp_VPSFreeViewer.exe          = 1024
+      _oglapp_WormsRevolution.exe        = 2048
+      _oglapp_X-Plane.exe                = 64
+      ACPowerPolicyVersion               = 8706
+      ACUserPreferencePolicy             = 0
+      AlwaysUseSWRotation                = 0
+      ApplyNativeMode                    = 0
+      AS_LFP12E9E4300_AS                 = 1, 0, 0, 0, 86, 5, 0, 3, 32, 0, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,...
+      BIOSHPDSupport                     = 0
+      CoInstallers32                     = igfxCoIn_v4459.dll, CoDeviceInstall
+      ConfigID                           = 0
+      CUIGamma4070400                    = 0, 0, 0, 1, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6, 0, 7, 0, 8, 0, 9, 0, 10, 0, 11, 0, 12, 0, 13, 0, 14, 0, 15, 0, 16, 0, 17, 0, 18, 0, 19, 0, 20, 0, 21, 0, 22, 0, 23, 0, 24, 0, 25, 0, 26, 0, 27, 0, 28, 0, 29, 0, 30, 0, 31, 0, 32, 0, 33, 0, 34, 0, 35, 0, 36, 0, 37, 0, 38, 0, 39, 0, 40, 0, 41, 0, 42, 0, 43, 0,...
+      CUINotRequired                     = 0
+      CurrentState                       = 1, 0, 0, 0, 86, 5, 0, 3, 32, 0, 60, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 8, 0, 0, 0, 64, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,...
+      D3DVendorName                      = atiumd64.dll, igdumd64.dll, atidxx64.dll, igd10umd64.dll
+      D3DVendorNameWoW                   = atiumdag.dll, igdumd32.dll, atidxx32.dll, igd10umd32.dll
+      DCPowerPolicyVersion               = 8450
+      DCUserPreferencePolicy             = 0
+      DDC_Flag                           = 0
+      DeepColorHDMIDisable               = 0
+      DelayedDetectionForDP              = 500
+      DelayedDetectionForHDMI            = 1000
+      Disable_OverlayDSQualityEnhancement = 0
+      DisableT3Optimization              = 1
+      Display1_AddUnderscanPercentageHDMI = 0
+      Display1_Brightness                = 0
+      Display1_Contrast                  = 0
+      Display1_DisableAsyncFlips         = 0
+      Display1_DisplayFlags              = 33562684
+      Display1_DisplayPosition           = 0
+      Display1_DisplaySize               = 50333014
+      Display1_DownScalingSupported      = 0
+      Display1_DPSPanel_Type             = 255
+      Display1_DVIHotPlugWAFlag          = 0
+      Display1_EnableCRTHotPlugDefaultVrefVoltage = 1
+      Display1_EnableIDDC_WA             = 0
+      Display1_EnableIndependentRotation = 0
+      Display1_EnableLFPPrimaryInDDC     = 0
+      Display1_EnableRotation            = 1
+      Display1_Gamma                     = 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ...
+      Display1_IndependentRotation       = 0
+      Display1_PortraitMode              = 0
+      Display1_RotationCaps              = 7
+      Display1_Saturation                = 0
+      Display1_TVFlags                   = 0
+      Display1_UID1                      = 0
+      Display1_UID2                      = 0
+      Display2_Brightness                = 0
+      Display2_Contrast                  = 0
+      Display2_DisplayFlags              = 0
+      Display2_DisplayPosition           = 0
+      Display2_DisplaySize               = 0
+      Display2_Gamma                     = 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ...
+      Display2_PortraitMode              = 0
+      Display2_RotationCaps              = 7
+      Display2_Saturation                = 0
+      Display2_TVFlags                   = 0
+      Display2_UID1                      = 0
+      Display2_UID2                      = 0
+      DisplayDeviceMode                  = 0
+      DPSBaseLoRRValue                   = 0
+      DPSCheckboxDefault                 = 1
+      DPSMotionArtifactMitigation        = 1
+      DriverDate                         = 5-19-2016
+      DriverDateData                     = 0, 128, 235, 98, 97, 177, 209, 1
+      DriverDesc                         = Intel(R) HD Graphics 3000
+      DriverVersion                      = 9.17.10.4459
+      DTD_1                              = 102, 33, 86, 170, 81, 0, 30, 48, 70, 143, 51, 0, 0, 0, 0, 0, 0, 30, 39, 0
+      DTD_2                              = 1, 29, 128, 208, 114, 28, 22, 32, 16, 44, 26, 128, 0, 0, 0, 0, 0, 134, 55, 1
+      DTD_3                              = 1, 29, 0, 188, 82, 208, 30, 32, 184, 40, 37, 64, 0, 0, 0, 0, 0, 4, 55, 1
+      DTD_4                              = 1, 29, 0, 114, 81, 208, 30, 32, 110, 40, 37, 0, 0, 0, 0, 0, 0, 6, 55, 1
+      DTD_5                              = 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0
+      DualLFPEnable                      = 0
+      EnableFakeCRT                      = 1
+      EnableFakeTV                       = 1
+      EnableHDMIUnderScan                = 1
+      FeatureScore                       = 209
+      FeatureTestControl                 = 63488
+      FirstBootDone                      = 1
+      FirstInstallVista                  = 1
+      GsvApplyIACapForDesktop            = 0
+      GsvApplyIACapForMobile             = 14
+      HardwareInformation.AdapterString  = 73, 0, 110, 0, 116, 0, 101, 0, 108, 0, 40, 0, 82, 0, 41, 0, 32, 0, 72, 0, 68, 0, 32, 0, 71, 0, 114, 0, 97, 0, 112, 0, 104, 0, 105, 0, 99, 0, 115, 0, 32, 0, 51, 0, 48, 0, 48, 0, 48, 0, 0, 0
+      HardwareInformation.BiosString     = 73, 0, 110, 0, 116, 0, 101, 0, 108, 0, 32, 0, 86, 0, 105, 0, 100, 0, 101, 0, 111, 0, 32, 0, 66, 0, 73, 0, 79, 0, 83, 0, 0, 0
+      HardwareInformation.ChipType       = 73, 0, 110, 0, 116, 0, 101, 0, 108, 0, 40, 0, 82, 0, 41, 0, 32, 0, 72, 0, 68, 0, 32, 0, 71, 0, 114, 0, 97, 0, 112, 0, 104, 0, 105, 0, 99, 0, 115, 0, 32, 0, 70, 0, 97, 0, 109, 0, 105, 0, 108, 0, 121, 0, 0, 0
+      HardwareInformation.DacType        = 73, 0, 110, 0, 116, 0, 101, 0, 114, 0, 110, 0, 97, 0, 108, 0, 0, 0
+      HardwareInformation.MemorySize     = 0, 0, 192, 129
+      HDMI_OptionalIFPriority            = 33
+      HDMI_SupportCEA861D                = 0
+      HotPlug_CRT                        = 2
+      HotPlug_DVO_SDVO                   = 2
+      IncreaseFixedSegment               = 0
+      INF_VBT_Override_EnableFeature     = 0
+      InfPath                            = oem5.inf
+      InfSection                         = iSNBM0
+      InstalledDisplayDrivers            = igdumd64, igd10umd64, igd10umd64, igdumd32, igd10umd32, igd10umd32
+      IntelDefaultPers                   = 0
+      IntLVDSSwingSetting                = 0
+      IsExtCloneSuppt                    = 0
+      LDA_Support                        = 1
+      MatchingDeviceId                   = pci\ven_8086&dev_0116
+      MAXDevicesInView                   = 3
+      MAXIntelDevicesActive              = 3
+      MAXOtherDevicesActive              = 4
+      MAXViews                           = 3
+      MediaRefreshRateMask               = 0
+      ModeEnumerationPreference          = -1
+      MosaicModeSupport                  = 0
+      MultifunctionSupported             = 1
+      NativeBPP                          = 1
+      NativeResolution                   = 1
+      NextDisplay_UID1                   = 0
+      NextDisplay_UID2                   = 0
+      NNDI_STATIC_CAPS_REG_VALUE         = 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, ...
+      OpenGLDriverName                   = atig6pxx.dll
+      OpenGLDriverNameSave               = ig4icd64.dll
+      OpenGLDriverNameWow                = atiglpxx.dll
+      OpenGLDriverNameWoWSave            = ig4icd32.dll
+      OpenGLDynamicPX                    = 1
+      OpenGLFlags                        = 3
+      OpenGLFlagsWow                     = 3
+      OpenGLInstalled                    = 1
+      OpenGLVendorName                   = atio6axx.dll, ig4icd64.dll
+      OpenGLVendorNameWoW                = atioglxx.dll, ig4icd32.dll
+      OpenGLVersion                      = 1
+      OpenGLVersionWow                   = 1
+      OSGamma4070400                     = 0, 0, 0, 1, 0, 2, 0, 3, 0, 4, 0, 5, 0, 6, 0, 7, 0, 8, 0, 9, 0, 10, 0, 11, 0, 12, 0, 13, 0, 14, 0, 15, 0, 16, 0, 17, 0, 18, 0, 19, 0, 20, 0, 21, 0, 22, 0, 23, 0, 24, 0, 25, 0, 26, 0, 27, 0, 28, 0, 29, 0, 30, 0, 31, 0, 32, 0, 33, 0, 34, 0, 35, 0, 36, 0, 37, 0, 38, 0, 39, 0, 40, 0, 41, 0, 42, 0, 43, 0,...
+      PC_Release_Major                   = 15
+      PC_Release_Minor                   = 0
+      PdTogglingTimerValue               = 191
+      PNMClkDeviation                    = 0
+      PNMFlags                           = 0
+      PowerAcPolicy                      = 6160478
+      PowerDcPolicy                      = 6160478
+      PowerDpstAggressivenessLevel       = 4
+      PowerGpsAggressivenessLevel        = 1
+      PowerOption                        = 0
+      PrimaryDisplayDevice               = 0
+      ProviderName                       = Intel Corporation
+      ProxyLDA_ChainID                   = 1
+      ProxyLDA_ChainLength               = 2
+      ProxyLDA_DeviceID                  = 1
+      ProxyLDA_Status                    = 1
+      ProxyLDA_Support                   = 1
+      RotationSPLCase                    = 0
+      RsDisableDeepRC6                   = 1
+      SGHide3DandMediaTabs               = 0
+      SmoothRotationSupport              = 0
+      SPDIFVendorDesc                    = 9xxxx
+      SPDIFVendorName                    = Intel
+      SupportAIL                         = 1
+      SupportForStaticDRRS               = 0
+      TotalDTDCount                      = 1
+      TotalStaticModes                   = 0
+      TPVSolutionEnabled                 = 1
+      TurboAcPolicy                      = 1
+      TurboDcPolicy                      = 1
+      UserModeDriverGUID                 = {6C4BE3D5-831A-42ED-AA62-2AEB34C8CBA4}
+      UserModeDriverName                 = aticfx64.dll, aticfx64.dll, aticfx64.dll, amdxc64.dll
+      UserModeDriverNameSave             = igdumd64.dll, igd10umd64.dll, igd10umd64.dll
+      UserModeDriverNameWow              = aticfx32.dll, aticfx32.dll, aticfx32.dll, amdxc32.dll
+      UserModeDriverNameWoWSave          = igdumd32.dll, igd10umd32.dll, igd10umd32.dll
+      VgaCompatible                      = 0
+      WaToshibaSNBTDROnResChange         = 1
+      WideGamutFeatureEnable             = 0
+      XVYCCFeatureEnable                 = 1
+      z AIM_Debug_Lvl                    = 1
+      z AssertEnableMask                 = 8175
+      z D3D_Debug_Lvl                    = 1
+      z DebugEnableMask                  = 8191
+      z DXVA_Debug_Lvl                   = 1
+      z GHAL3D_Debug_Lvl                 = 1
+      z GMM_Debug_Lvl                    = 1
+      z KCH_Debug_Lvl                    = 1
+      z KMD_Debug_Lvl                    = 1
+      z MINIPORT_Debug_Lvl               = 1
+      z OGL_Debug_Lvl                    = 1
+      z PWRCONS_Debug_Lvl                = 1
+      z RESOURCEMANAGER_Debug_Lvl        = 1
+      z RingBufDbgMask                   = 0
+      z SOFTBIOS_Debug_Lvl               = 1
+      z UMD_Debug_Lvl                    = 1
+      <子键> DEFAULT
+      <子键> VolatileSettings
+
+--- HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0002 ---
+  (不存在)
+
+--- HKLM:\SYSTEM\CurrentControlSet\Control\Class\{4d36e968-e325-11ce-bfc1-08002be10318}\0003 ---
+  (不存在)
+
+==============================================================================
+  2. Display 类的过滤器
+==============================================================================
+  Class                = Display
+
+==============================================================================
+  3. oem*.inf 列表（按修改时间）
+==============================================================================
+  共 8 个
+  2026-03-26 19:01:39       5,231 B  oem7.inf
+  2026-03-04 14:42:59     436,594 B  oem6.inf
+  2026-02-21 07:59:45      90,494 B  oem5.inf
+  2026-02-21 07:58:26     384,322 B  oem4.inf
+  2026-02-21 07:56:50       6,087 B  oem3.inf
+  2026-02-21 07:56:42   1,652,424 B  oem2.inf
+  2026-02-21 07:54:30       2,374 B  oem1.inf
+  2026-02-21 07:54:29       2,484 B  oem0.inf
+
+==============================================================================
+  4. oem4.inf / oem5.inf 关键内容（Version / Manufacturer / AddService）
+==============================================================================
+
+--- C:\Windows\INF\oem4.inf ---
+  共 8,905 行
+  [Version]
+  Signature="$Windows NT$"
+  Provider=%ATI%
+  ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
+  Class=Display
+  DriverVer=11/04/2015, 15.201.1151.1008
+  ;;LayoutFile=layout.inf
+  CatalogFile=C0296217.CAT
+
+  --- 所有 AddService / Include / Needs 行 ---
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_R505, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Trinity_Desktop, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_TrinityGL, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Trinity_Mobile, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Evergreen, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Evergreen, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Evergreen, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_EvergreenGL, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_EvergreenGL, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Kaveri_Desktop, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Kaveri_Mobile, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Carrizo, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_Kabini_Mobile, R300_EventLog_Inst
+  AddService = AMD External Events Utility, 0x00000000, Ati2evxx_Generic_Service_Inst, Ati2evxx_EventLog_Inst, APPLICATION, ATIeRecord
+  AddService = amdkmdap, 0x00000002, Proxy_Service_Inst_PX_2ID, R300_EventLog_Inst
+  AddService = amdkmdag, 0x00000000, AMD_Service_Inst_MullinsPA_Mobile, R300_EventLog_Inst
+  ...(截断)
+
+  --- [Manufacturer] 段 ---
+  [Manufacturer]
+  %ATI% = ATI.Mfg, NTamd64.10.0, NTamd64.6.0, NTamd64.6.1, NTamd64.6.2, NTamd64.6.3
+
+--- C:\Windows\INF\oem5.inf ---
+  共 2,243 行
+  [Version]
+  Signature="$WINDOWS NT$"
+  Provider=%Intel%
+  ClassGUID={4D36E968-E325-11CE-BFC1-08002BE10318}
+  Class=Display
+  CatalogFile=igdlh.cat
+  DriverVer=05/19/2016,9.17.10.4459
+  ;
+  ; Package Info for Co-Installer
+  ;
+
+  --- 所有 AddService / Include / Needs 行 ---
+  AddService = igfx, 0x00000002, igfx_Service_Inst
+  AddService = cphs,, CP_HECI_Service_Inst
+  AddService = igfx, 0x00000002, igfx_Service_Inst
+  AddService = cphs,, CP_HECI_Service_Inst
+  AddService = igfx, 0x00000002, igfx_Service_Inst
+  AddService = cphs,, CP_HECI_Service_Inst
+  AddService = igfx, 0x00000002, igfx_Service_Inst
+  AddService = cphs,, CP_HECI_Service_Inst
+
+  --- [Manufacturer] 段 ---
+  [Manufacturer]
+  %Intel%   = Intel.Mfg, NTamd64
+
+==============================================================================
+  5. 显卡控制器实况（Win32_VideoController）
+==============================================================================
+  共 2 个
+
+  Name            : Intel(R) HD Graphics 3000
+  PNPDeviceID     : PCI\VEN_8086&DEV_0116&SUBSYS_166E103C&REV_09\3&11583659&0&10
+  DriverVersion   : 9.17.10.4459
+  DriverDate      : 5/19/2016 8:00:00 AM
+  Status          : OK
+  InstalledDisplayDrivers : aticfx64.dll,aticfx64.dll,aticfx64.dll,amdxc64.dll
+  VideoProcessor  : Intel(R) HD Graphics Family
+  AdapterRAM      : 2176843776
+  CurrentHorizontalResolution : 1366 x 768
+
+  Name            : AMD Radeon HD 7400M Series
+  PNPDeviceID     : PCI\VEN_1002&DEV_6760&SUBSYS_166E103C&REV_00\4&189A9B7F&0&0008
+  DriverVersion   : 15.201.1151.1008
+  DriverDate      : 11/4/2015 8:00:00 AM
+  Status          : OK
+  InstalledDisplayDrivers : aticfx64.dll,aticfx64.dll,aticfx64.dll,amdxc64.dll
+  VideoProcessor  : AMD Radeon Graphics Processor (0x6760)
+  AdapterRAM      : 1073741824
+  CurrentHorizontalResolution : 1366 x 768
+
+==============================================================================
+  6. 三个显示服务的完整注册表
+==============================================================================
+
+--- igfx ---
+      Start              = 3
+      Type               = 1
+      ErrorControl       = 0
+      Group              = Video
+      Tag                = 7
+      ImagePath          = \SystemRoot\system32\DRIVERS\igdkmd64.sys
+      <子键> Video
+
+--- amdkmdap ---
+      Start              = 3
+      Type               = 1
+      ErrorControl       = 0
+      Group              = Video
+      Tag                = 5
+      ImagePath          = \SystemRoot\system32\DRIVERS\atikmpag.sys
+      <子键> Video, Enum
+
+--- amdkmdag ---
+      Start              = 3
+      Type               = 1
+      ErrorControl       = 0
+      Group              = Video
+      Tag                = 6
+      ImagePath          = \SystemRoot\system32\DRIVERS\atikmdag.sys
+      <子键> UMD
+
+--- monitor ---
+      Start              = 3
+      Type               = 1
+      ErrorControl       = 1
+      ImagePath          = \SystemRoot\System32\drivers\monitor.sys
+      DisplayName        = @monitor.inf,%Monitor.SVCDESC%;Microsoft Monitor Class Function Driver Service
+      <子键> Parameters, Enum
+
+==============================================================================
+  7. DriverStore 里的显示驱动包目录
+==============================================================================
+  命中 10 个
+  2026-03-04 15:14:21  display.inf_amd64_35d5534e5de21a4b
+  2026-03-04 15:14:12  basicrender.inf_amd64_eebb5a8467eb88ec
+  2026-03-04 15:14:12  basicdisplay.inf_amd64_19e58b6267591a82
+  2026-03-04 15:14:08  monitor.inf_amd64_619fca89b0812a99
+  2026-02-21 07:59:46  igdlh64.inf_amd64_e0797375598370d1
+  2019-12-07 17:13:18  displayoverride.inf_amd64_c7a5777273c98ebf
+  2019-12-07 17:13:07  c_linedisplay.inf_amd64_a720ddb820f10790
+  2019-12-07 17:13:06  c_monitor.inf_amd64_f02375bf47a4adb2
+  2019-12-07 17:13:06  c_fsactivitymonitor.inf_amd64_cccd1b2cb61d2440
+  2019-12-07 17:13:06  c_display.inf_amd64_c7457a37d16eaadf
+
+==============================================================================
+  8. 显示设备的 Driver 值指向的类键，和"当前是否在跑"
+==============================================================================
+  Intel(R) HD Graphics 3000      Status=OK Err=CM_PROB_NONE
+      PCI\VEN_8086&DEV_0116&SUBSYS_166E103C&REV_09\3&11583659&0&10
+      Service=AMDKMDAP
+  AMD Radeon HD 7400M Series     Status=OK Err=CM_PROB_NONE
+      PCI\VEN_1002&DEV_6760&SUBSYS_166E103C&REV_00\4&189A9B7F&0&0008
+      Service=amdkmdap
+
+==============================================================================
+  9. 当前正在运行的显示相关内核模块
+==============================================================================
+  amdkmdag         State=Running    Started=True Path=C:\Windows\system32\DRIVERS\atikmdag.sys
+  amdkmdap         State=Running    Started=True Path=C:\Windows\system32\DRIVERS\atikmpag.sys
+  BasicDisplay     State=Running    Started=True Path=C:\Windows\system32\DriverStore\FileRepository\basicdisplay.inf_amd64_19e58b6267591a82\BasicDisplay.sys
+  BasicRender      State=Running    Started=True Path=C:\Windows\system32\DriverStore\FileRepository\basicrender.inf_amd64_eebb5a8467eb88ec\BasicRender.sys
+  DXGKrnl          State=Running    Started=True Path=C:\Windows\system32\drivers\dxgkrnl.sys
+  igfx             State=Running    Started=True Path=C:\Windows\system32\DRIVERS\igdkmd64.sys
+  monitor          State=Running    Started=True Path=C:\Windows\system32\drivers\monitor.sys
+
+  --- 已加载的内核模块文件 ---
+
+# 完整输出已写入: C:\更新改造\win10-tune\_reports\verify_disp.txt

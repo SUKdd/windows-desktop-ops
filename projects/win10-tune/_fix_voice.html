@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>语音修复</title>
+<style>
+  body { font-family: "Microsoft YaHei", sans-serif; background:#F6F3EC; padding:40px; font-size:20px; }
+  .ok { color:#1a7f37; } .bad { color:#c62828; }
+  pre { background:#fff; padding:16px; border-radius:8px; white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<h2>语音修复工具</h2>
+<div id="out">处理中…</div>
+<pre id="detail"></pre>
+<script>
+(function () {
+  var out = document.getElementById('out');
+  var detail = document.getElementById('detail');
+  var log = [];
+  try {
+    var name = '\u6B22\u6B22'; // 欢欢
+    var key = 'yaya_progress_v1_' + encodeURIComponent(name);
+    var raw = localStorage.getItem(key);
+    if (!raw) { out.innerHTML = '<span class="bad">找不到存档：' + key + '</span>'; return; }
+    // 备份
+    localStorage.setItem('__backup__' + key + '__' + Date.now(), raw);
+    var data = JSON.parse(raw);
+    var before = data.settings && data.settings.voiceOn;
+    data.settings = data.settings || {};
+    data.settings.voiceOn = true;
+    data.settings.readOptions = true;
+    localStorage.setItem(key, JSON.stringify(data));
+    // 回读校验
+    var check = JSON.parse(localStorage.getItem(key));
+    var after = check.settings.voiceOn;
+    log.push('存档: ' + name + ' (★' + (data.stars || 0) + ')');
+    log.push('voiceOn: ' + before + ' -> ' + after);
+    log.push('readOptions: ' + check.settings.readOptions);
+    log.push('备份已写入 __backup__ 键');
+    detail.textContent = log.join('\n');
+    out.innerHTML = after === true
+      ? '<span class="ok">修复完成：朗读已重新开启。回游戏刷新页面即可生效。</span>'
+      : '<span class="bad">写入后校验失败，请勿关闭本页，联系台式机这边。</span>';
+  } catch (e) {
+    out.innerHTML = '<span class="bad">出错: ' + e.message + '</span>';
+    detail.textContent = String(e && e.stack || e);
+  }
+})();
+</script>
+</body>
+</html>
