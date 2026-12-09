@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Task version="1.2" xmlns="http://schemas.microsoft.com/windows/2004/02/mit/task">
+  <RegistrationInfo><Description>Wake the laptop display when the desktop display comes back on. No scheduled trigger.</Description></RegistrationInfo>
+  <Triggers />
+  <Principals><Principal id="Author"><UserId>DESKTOP-HRJVEKE\SKDD</UserId><LogonType>InteractiveToken</LogonType><RunLevel>LeastPrivilege</RunLevel></Principal></Principals>
+  <Settings><MultipleInstancesPolicy>IgnoreNew</MultipleInstancesPolicy><DisallowStartIfOnBatteries>false</DisallowStartIfOnBatteries><StopIfGoingOnBatteries>false</StopIfGoingOnBatteries><AllowHardTerminate>true</AllowHardTerminate><StartWhenAvailable>false</StartWhenAvailable><AllowStartOnDemand>true</AllowStartOnDemand><Enabled>true</Enabled><Hidden>false</Hidden><ExecutionTimeLimit>PT1M</ExecutionTimeLimit></Settings>
+  <Actions Context="Author"><Exec><Command>C:\Program Files\Python312\pythonw.exe</Command><Arguments>"C:\Users\SKDD\DeskMon\screen_wake_v1.py" --wake</Arguments><WorkingDirectory>C:\Users\SKDD\DeskMon</WorkingDirectory></Exec></Actions>
+</Task>

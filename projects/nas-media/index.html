@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>媒体库</title>
+<style>
+  :root{
+    --bg:#0b0e12; --panel:#12161c; --panel2:#0f1319; --line:#1e2530;
+    --txt:#c7d0dc; --dim:#6b7787; --key:#8fa0b5; --acc:#6ee7d7; --warn:#f4b26a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:"Microsoft YaHei","Segoe UI",system-ui,sans-serif;
+    font-size:13px;padding:20px 24px 40px;-webkit-font-smoothing:antialiased}
+  header{display:flex;align-items:baseline;gap:14px;margin-bottom:6px}
+  h1{font-size:15px;font-weight:600;color:#e6edf6;letter-spacing:.4px}
+  .meta{font-size:11.5px;color:var(--dim)}
+  .meta b{color:var(--key);font-weight:500;font-family:Consolas,monospace}
+  .bar{display:flex;align-items:center;gap:10px;margin:12px 0 16px;font-size:11.5px;color:var(--dim)}
+  .bar .k{font-family:Consolas,monospace;color:var(--key)}
+  .chips{display:flex;gap:6px;margin-left:auto}
+  .chip{font-size:11px;color:var(--key);background:#161c24;border:1px solid var(--line);
+    padding:4px 10px;border-radius:5px;cursor:pointer;user-select:none}
+  .chip.on{background:#1b2a2b;border-color:#2f5a55;color:var(--acc)}
+
+  .group{margin:0 0 18px}
+  .gh{font-size:11.5px;color:#7d8b9d;letter-spacing:.5px;margin:0 0 7px 2px}
+  #list{max-width:1240px}
+  .hdr{display:grid;grid-template-columns:26px 1fr 84px 68px 60px 58px 46px 50px;
+    align-items:center;gap:10px;padding:0 10px 6px;border-bottom:1px solid var(--line);
+    font-size:10.5px;color:#4b5666;letter-spacing:.4px;margin-bottom:10px}
+  .hdr .c{text-align:right}
+  .row{display:grid;grid-template-columns:26px 1fr 84px 68px 60px 58px 46px 50px;
+    align-items:center;gap:10px;padding:8px 10px;border-radius:7px;cursor:pointer;
+    border:1px solid transparent}
+  .row:hover{background:var(--panel);border-color:var(--line)}
+  .row .n{font-family:Consolas,monospace;font-size:11px;color:#4b5666}
+  .row .t{color:#dbe4ef;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .row .c{font-family:Consolas,monospace;font-size:11px;color:var(--dim);text-align:right}
+  .badge{font-size:10px;padding:2px 6px;border-radius:4px;text-align:center}
+  .b-ok{background:#14251f;color:#6ee7d7}
+  .b-tr{background:#2a2113;color:#f4b26a}
+  footer{margin-top:26px;font-size:10.5px;color:#4b5666;line-height:1.8}
+  footer code{font-family:Consolas,monospace;color:#5f6d7d}
+
+  .mask{position:fixed;inset:0;background:rgba(4,6,9,.92);display:none;align-items:center;
+    justify-content:center;padding:28px;z-index:9}
+  .mask.on{display:flex}
+  .player{width:min(1180px,96vw);background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .player header{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+  .player .title{font-size:12.5px;color:#dbe4ef;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  .player .info{font-size:11px;color:var(--dim);font-family:Consolas,monospace;margin-left:auto;white-space:nowrap}
+  .player video{width:100%;display:block;background:#000;max-height:78vh}
+  video::cue{font-family:"Microsoft YaHei","Segoe UI",sans-serif;font-size:19px;
+    line-height:1.45;color:#fff;background:rgba(0,0,0,.34)}
+  .psub{background:#161c24;color:var(--key);border:1px solid var(--line);border-radius:5px;
+    padding:4px 6px;font-size:11px;font-family:inherit;max-width:150px}
+  .close{background:#18212b;color:var(--txt);border:1px solid var(--line);border-radius:6px;
+    padding:4px 12px;cursor:pointer;font-size:11.5px;font-family:inherit}
+</style>
+</head>
+<body>
+<header>
+  <h1>媒体库</h1>
+  <div class="meta"><b id="cnt">--</b> 个文件 · 总时长 <b id="dur">--</b> · 来源 <b id="roots">--</b></div>
+</header>
+<div class="bar">
+  <span>本次会话已发送 <span class="k" id="sent">0 B</span></span>
+  <span>实时 <span class="k" id="rate">0</span> KB/s</span>
+  <div class="chips">
+    <span class="chip on" data-f="all">全部</span>
+    <span class="chip" data-f="direct">直连播放</span>
+    <span class="chip" data-f="trans">需转码</span>
+  </div>
+</div>
+<div id="list"></div>
+<footer>
+  播放走 HTTP Range，可直接拖动进度条。<code>直连播放</code> 指浏览器能原生解该编码，笔记本不产生解码负担以外的开销；
+  <code>需转码</code> 的文件浏览器不能直接解，要在服务端先转码。<br>
+  1 Mbps ≈ 0.125 MB/s。页面上「实时」即为当前占用带宽，用来判断 Wi-Fi 余量。
+</footer>
+
+<div class="mask" id="mask">
+  <div class="player">
+    <header>
+      <span class="title" id="ptitle"></span>
+      <span class="info" id="pinfo"></span>
+      <select class="psub" id="psub"></select>
+      <button class="close" id="pclose">关闭</button>
+    </header>
+    <video id="pv" controls playsinline preload="metadata"></video>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let ITEMS = [], FILTER = 'all';
+
+function fmtDur(s) {
+  if (!s) return '--';
+  const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60);
+  return h > 0 ? `${h}:${String(m).padStart(2, '0')}:${String(Math.floor(s % 60)).padStart(2, '0')}`
+               : `${m}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+}
+
+function render() {
+  const list = $('list');
+  const rows = ITEMS.filter(i => FILTER === 'all' || (FILTER === 'direct' ? i.direct : !i.direct));
+  if (!rows.length) {
+    list.innerHTML = '<div style="color:#4b5666;padding:20px 4px">没有符合条件的内容。</div>';
+    return;
+  }
+  const groups = {};
+  rows.forEach(i => (groups[i.group] = groups[i.group] || []).push(i));
+  list.innerHTML = '<div class="hdr"><span>#</span><span>标题</span>'
+    + '<span class="c">分辨率</span><span class="c">编码</span><span class="c">时长</span>'
+    + '<span class="c">大小</span><span class="c">字幕</span><span class="c">状态</span></div>'
+    + Object.keys(groups).map(g => {
+    const body = groups[g].map(i => `
+      <div class="row" data-id="${i.id}">
+        <span class="n">${i.br ? i.br.toFixed(1) : '-'}</span>
+        <span class="t" title="${i.name}">${i.name.replace(/\.[^.]+$/, '')}</span>
+        <span class="c">${i.w ? i.w + '×' + i.h : '--'}</span>
+        <span class="c">${i.vcodec || '--'}</span>
+        <span class="c">${i.dur ? fmtDur(i.dur) : '--'}</span>
+        <span class="c">${i.size_h}</span>
+        <span class="c">${i.subs && i.subs.length ? i.subs.length : '—'}</span>
+        <span class="badge ${i.direct ? 'b-ok' : 'b-tr'}">${i.direct ? '直连' : '转码'}</span>
+      </div>`).join('');
+    return `<div class="group"><div class="gh">${g} · ${groups[g].length}</div>${body}</div>`;
+  }).join('');
+  list.querySelectorAll('.row').forEach(r => r.onclick = () => play(r.dataset.id));
+}
+
+let CURSUB = localStorage.getItem('nas.sub') || '';
+let CURID = '';
+
+function applySub(id, key) {
+  const v = $('pv');
+  Array.from(v.querySelectorAll('track')).forEach(t => t.remove());
+  if (!key) return;
+  const tr = document.createElement('track');
+  tr.kind = 'subtitles';
+  tr.label = key;
+  tr.srclang = 'zh';
+  tr.src = `/subs/${id}/${key}.vtt`;
+  tr.default = true;
+  v.appendChild(tr);
+  setTimeout(() => {
+    for (let i = 0; i < v.textTracks.length; i++) v.textTracks[i].mode = 'showing';
+  }, 60);
+}
+
+async function play(id) {
+  const it = ITEMS.find(x => x.id === id);
+  if (!it) return;
+  CURID = id;
+  $('ptitle').textContent = it.name;
+  $('pinfo').textContent = `${it.w ? it.w + '×' + it.h : ''} ${it.vcodec}/${it.acodec} ${it.br ? it.br.toFixed(2) + ' Mbps' : ''}`;
+  const v = $('pv');
+  Array.from(v.querySelectorAll('track')).forEach(t => t.remove());
+  v.src = '/stream/' + id;
+  const seek = parseFloat((location.hash.split('@')[1] || '').trim());
+  if (!isNaN(seek)) {
+    v.addEventListener('loadedmetadata', () => { v.currentTime = seek; }, {once: true});
+  }
+  $('mask').classList.add('on');
+  if (location.hash.slice(1) !== id) history.replaceState(null, '', '#' + id);
+  v.play().catch(() => {});
+
+  const sel = $('psub');
+  const subs = it.subs || [];
+  sel.innerHTML = '<option value="">无字幕</option>';
+  subs.forEach(s => {
+    const o = document.createElement('option');
+    o.value = s.key;
+    o.textContent = s.label;
+    sel.appendChild(o);
+  });
+  sel.disabled = subs.length === 0;
+  let pick = (CURSUB && subs.some(s => s.key === CURSUB)) ? CURSUB : '';
+  if (!pick && subs.length) {
+    const best = subs.find(s => s.label === '双语') || subs.find(s => s.label === '中文') || subs[0];
+    pick = best.key;
+  }
+  sel.value = pick;
+  applySub(id, pick);
+}
+
+$('pclose').onclick = () => {
+  const v = $('pv');
+  v.pause();
+  Array.from(v.querySelectorAll('track')).forEach(t => t.remove());
+  v.removeAttribute('src'); v.load();
+  $('mask').classList.remove('on');
+  if (location.hash) history.replaceState(null, '', location.pathname);
+};
+$('psub').onchange = e => {
+  CURSUB = e.target.value;
+  localStorage.setItem('nas.sub', CURSUB);
+  applySub(CURID, CURSUB);
+};
+$('mask').onclick = e => { if (e.target === $('mask')) $('pclose').click(); };
+document.querySelectorAll('.chip').forEach(c => c.onclick = () => {
+  document.querySelectorAll('.chip').forEach(x => x.classList.remove('on'));
+  c.classList.add('on');
+  FILTER = c.dataset.f;
+  render();
+});
+
+async function load() {
+  const d = await (await fetch('/api/list')).json();
+  ITEMS = d.items;
+  $('cnt').textContent = ITEMS.length;
+  $('dur').textContent = fmtDur(d.total_dur);
+  $('roots').textContent = (d.roots || []).map(r => r.split(/[\\/]/).pop()).join(' + ');
+  render();
+}
+
+async function stat() {
+  try {
+    const d = await (await fetch('/api/stat')).json();
+    $('sent').textContent = d.sent_h;
+    $('rate').textContent = d.rate;
+  } catch (e) {}
+}
+
+load();
+stat();
+setInterval(stat, 1000);
+
+window.addEventListener('hashchange', () => {
+  const id = location.hash.slice(1).split('@')[0];
+  if (id && id !== CURID) play(id);
+});
+window.addEventListener('load', () => {
+  const id = location.hash.slice(1).split('@')[0];
+  if (id) setTimeout(() => play(id), 300);
+});
+</script>
+</body>
+</html>

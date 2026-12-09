@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>家庭桌面</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-cloudy">
+  <div id="sky" aria-hidden="true"></div>
+
+  <main class="board">
+    <header class="top">
+      <div class="clockbox">
+        <div id="clock" class="clock">--:--</div>
+        <div id="date" class="date">&nbsp;</div>
+      </div>
+      <div class="weather" id="weatherBox">
+        <div class="w-now">
+          <span id="wIcon" class="w-icon">⏳</span>
+          <span id="wTemp" class="w-temp">--°</span>
+        </div>
+        <div id="wText" class="w-text">正在获取天气…</div>
+        <div id="wRain" class="w-rain">&nbsp;</div>
+      </div>
+    </header>
+
+    <section class="buttons">
+      <a class="big-btn btn-bili" href="https://www.bilibili.com/anime/" target="_blank" rel="noopener">
+        <span class="btn-icon">🎬</span>
+        <span class="btn-label">看动画片</span>
+        <span class="btn-sub">B站 · 妹妹的免费动画片</span>
+      </a>
+      <a class="big-btn btn-cctv" href="https://tv.cctv.com/live/cctv1/" target="_blank" rel="noopener">
+        <span class="btn-icon">📺</span>
+        <span class="btn-label">CCTV直播</span>
+        <span class="btn-sub">CCTV-1 综合 · 爷爷的频道</span>
+      </a>
+    </section>
+
+    <footer class="foot">
+      <button id="fsBtn" type="button" title="放大到整个屏幕">⛶ 全屏</button>
+      <span id="wUpdated" class="foot-note"></span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

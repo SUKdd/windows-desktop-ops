@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MacBook Duo · Windows 液态玻璃</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="stage" class="stage">
+    <div id="scene" class="scene">
+      <img id="bg" alt="桌面截图" draggable="false" />
+      <div id="glass" class="glass" aria-hidden="true"></div>
+      <div id="compareVeil" class="compare-veil hidden"></div>
+      <div id="hud" class="hud">
+        <div class="hud-line"><span>角度</span><strong id="hudAngle">0°</strong></div>
+        <div class="hud-line"><span>终点</span><strong id="hudEnd">130°</strong></div>
+        <div class="hud-line"><span>效果</span><strong id="hudMode">预览</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <aside id="panel" class="panel">
+    <header>
+      <div>
+        <p class="eyebrow">MACBOOK DUO · WINDOWS</p>
+        <h1>液态玻璃 · 铰链角度</h1>
+      </div>
+      <button id="btnFullscreen" class="ghost" type="button">全屏</button>
+    </header>
+
+    <section id="welcome" class="card">
+      <h2>导入桌面截图</h2>
+      <p class="muted">Windows 没有 MacBook 铰链传感器。可先导入桌面截图，再用摄像头/滑杆模拟 0–180° 开合。</p>
+      <div class="row">
+        <label class="file-btn">
+          选择截图
+          <input id="fileInput" type="file" accept="image/*" />
+        </label>
+        <button id="btnDemo" type="button">使用演示桌面</button>
+      </div>
+      <p id="importHint" class="muted small"></p>
+    </section>
+
+    <section id="controls" class="card hidden">
+      <h2>控制</h2>
+
+      <label class="field">
+        <div class="field-head"><span>铰链角度</span><strong id="angleVal">0°</strong></div>
+        <input id="angle" type="range" min="0" max="180" value="0" />
+      </label>
+
+      <label class="field">
+        <div class="field-head"><span>终点角度（K 保存）</span><strong id="endVal">130°</strong></div>
+        <input id="endAngle" type="range" min="30" max="180" value="130" />
+      </label>
+
+      <label class="field">
+        <div class="field-head"><span>深度 / 透视强度</span><strong id="depthVal">1.0</strong></div>
+        <input id="depth" type="range" min="0" max="200" value="100" />
+      </label>
+
+      <label class="field">
+        <div class="field-head"><span>磨砂强度</span><strong id="frostVal">0.70</strong></div>
+        <input id="frost" type="range" min="0" max="100" value="70" />
+      </label>
+
+      <label class="field">
+        <div class="field-head"><span>玻璃层亮度</span><strong id="brightVal">1.05</strong></div>
+        <input id="bright" type="range" min="50" max="160" value="105" />
+      </label>
+
+      <div class="row wrap">
+        <button id="btnCompare" type="button">原图对比 (B)</button>
+        <button id="btnResetAngle" type="button" class="ghost">角度归零</button>
+        <button id="btnHide" type="button" class="ghost">隐藏界面 (H)</button>
+        <button id="btnReselect" type="button" class="ghost">换一张截图</button>
+      </div>
+
+      <div class="cam-block">
+        <div class="field-head">
+          <span>摄像头测角</span>
+          <strong id="camStatus">未开启</strong>
+        </div>
+        <p class="muted small">原理：摄像头在屏幕顶部。坐正、脸在画面中且较大≈开合更大；把屏幕往前压低、脸离开画面≈更合。建议先「校准全开」，再缓慢压低屏幕看变化；也可「校准全关」提高精度。</p>
+        <div class="row wrap">
+          <button id="btnCam" type="button">开启摄像头</button>
+          <button id="btnCamCalOpen" type="button" class="ghost" disabled>校准全开</button>
+          <button id="btnCamCalClosed" type="button" class="ghost" disabled>校准全关</button>
+        </div>
+        <div class="cam-preview">
+          <video id="camVideo" playsinline muted autoplay></video>
+          <canvas id="camCanvas" width="160" height="120"></canvas>
+          <div id="camDebug" class="cam-debug">等待摄像头</div>
+        </div>
+      </div>
+
+      <div class="tips">
+        <p><kbd>H</kbd> 隐藏/恢复 UI　<kbd>Esc</kbd> 显示 UI　<kbd>K</kbd> 把当前角度存为终点　<kbd>B</kbd> 原图对比　<kbd>←/→</kbd> 微调角度</p>
+        <p class="muted small">效果随角度从 0° 起连续变化；终点表示你“完全展开”的位置。</p>
+      </div>
+    </section>
+
+    <footer class="muted small">
+      基于 ChatGPT 分享对话中的 MacBook Duo / Hinge Glass 需求重做为 Windows 网页版。本机渲染，不上传截图。
+    </footer>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
