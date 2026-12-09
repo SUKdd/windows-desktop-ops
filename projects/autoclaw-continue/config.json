@@ -1,0 +1,60 @@
+{
+  "roi": [
+    979,
+    105,
+    1886,
+    1737
+  ],
+  "input_point": [
+    1496,
+    1888
+  ],
+  "send_point": [
+    2778,
+    1967
+  ],
+  "keywords": [
+    "系统繁忙",
+    "服务繁忙",
+    "服务器繁忙",
+    "繁忙",
+    "请稍后重试",
+    "稍后重试",
+    "稍后再试",
+    "使用人数较多",
+    "人数较多",
+    "排队",
+    "请求过多",
+    "服务不可用"
+  ],
+  "interval": 2.5,
+  "cooldown": 25.0,
+  "bottom_only": false,
+  "bottom_ratio": 0.45,
+  "fuzzy": 0.85,
+  "engine": "auto",
+  "reply_text": "继续",
+  "send_by": "enter",
+  "typing": "clipboard",
+  "dry_run": false,
+  "restore_clipboard": true,
+  "verify_input": true,
+  "input_left": 979,
+  "follow_window": true,
+  "window_title": "AutoClaw",
+  "window_hwnd": 328742,
+  "roi_rel": [
+    0.25646997929606624,
+    0.<身份证>,
+    0.4880952380952381,
+    0.8271428571428572
+  ],
+  "input_rel": [
+    0.39026915113871635,
+    0.9047619047619048
+  ],
+  "send_rel": [
+    0.7220496894409938,
+    0.9423809523809524
+  ]
+}
