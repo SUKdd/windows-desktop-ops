@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<gadget>
+    <name>AIDA64</name>
+    <namespace>FinalWire.AIDA64</namespace>
+    <version>7.70</version>
+    <author name="FinalWire Ltd.">
+        <info url="http://www.aida64.com/" />
+    </author>
+    <copyright>&#169; 1995-2025</copyright>
+    <description>Monitor temperature, voltage and fan speed values via AIDA64.</description>
+    <icons>
+      <icon height="64" width="64" src="aida.png"/>
+    </icons>
+    <hosts>
+        <host name="sidebar">
+            <base type="HTML" apiVersion="1.0.0" src="AIDA64.html" />
+			<permissions>full</permissions>
+			<autoscaleDPI>true</autoscaleDPI>
+            <platform minPlatformVersion="1.0" />
+            <defaultImage src="aida.png"/>
+        </host>
+    </hosts>
+</gadget>

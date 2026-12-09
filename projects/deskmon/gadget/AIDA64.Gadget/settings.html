@@ -1,0 +1,64 @@
+<html>
+<head>
+<title>AIDA64 Gadget Settings</title>
+<script type="text/javascript" language="javascript" src="js/settings.js"></script>
+<script type="text/javascript" src="js/jscolor.js"></script>
+<link rel="stylesheet" href="css/settings.css">
+</head>  
+<body onload="stinit()">
+<div id="settings">
+<h1>Text Settings</h1>
+	<div class="form">
+	<div>
+		Text align: 
+		<select id="textAlign">
+		<option>Left</option>
+		<option>Right</option>
+		<option>Center</option>
+		</select>
+	</div>
+	<div>
+		<input id="wrapText" type="checkbox" /> Wrap text
+	</div>
+	<div>
+		<input id="showHeader" type="checkbox" /> Show header
+	</div>
+	<div>
+		<input id="showLabel" type="checkbox" /> Show labels
+	</div>
+	</div>
+
+<h1>Color Settings</h1>
+	<div class="form">
+	<div>
+		Predefined color themes:
+		<select id="themeSelect" onChange="javascript:applySelection(this);">
+		<option>Select theme</option>
+		<option>Black</option>
+		<option>Blue</option>
+		<option>Dark Blue</option>
+		<option>Gold</option>
+		<option>Gray</option>
+		<option>Green</option>
+		<option>Dark Green</option>
+		<option>Orange</option>
+		<option>Red</option>
+		<option>Silver</option>
+		<option>White</option>
+		</select>
+	</div>
+	<div>
+		Gadget background top color: <input id="btop" class="color" />
+	</div>
+	<div>
+		Gadget background bottom color: <input id="bbottom" class="color" />
+	</div>
+	<div>
+		Gadget header text color: <input id="hc" class="color" />
+	</div>
+	<div>
+		Gadget border color: <input id="bc" class="color" />
+	</div>
+	</div>	
+</div>
+</body>

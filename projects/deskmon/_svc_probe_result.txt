@@ -1,0 +1,9 @@
+HOME = None
+USERPROFILE = 'C:\\Users\\SKDD.I5-14600KF-SKDD'
+ssh = C:\Program Files\Git\usr\bin\ssh.exe
+A quoted known_hosts (current)         rc=255  command-line line 0: invalid quotes
+B unquoted known_hosts                 rc=0  文件夹: \
+C NUL known_hosts                      rc=255  Host key verification failed.
+D no UserKnownHostsFile, accept-new    rc=0  文件夹: \
+E unquoted + HOME set                  rc=0  文件夹: \
+F quoted + HOME set                    rc=255  command-line line 0: invalid quotes

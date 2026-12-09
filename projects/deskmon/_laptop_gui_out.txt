@@ -1,0 +1,18 @@
+=== SELFTEST === 
+{"status": "live", "sensor_count": 207, "source_age_seconds": 0.3}
+Traceback (most recent call last):
+  File "C:\Users\SKDD\DeskMon\deskmon_gui.py", line 1725, in <module>
+    main()
+  File "C:\Users\SKDD\DeskMon\deskmon_gui.py", line 1666, in main
+    assert 'FIXTURE SECTION' in advice_text, advice_text[:200]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: WHAT TO WEAR TODAY
+    - Today: Warm — T-shirt and light trousers or shorts
+    - Day range is 10 C (06:00 17 C → 14:00 26 C); dress so you can shed or add a layer.
+    - Hottest around 14:00 (26 C).
+
+ 
+=== IMPORT === 
+ok C:\Users\SKDD\DeskMon\assets
+ 
+=== START 5s === 

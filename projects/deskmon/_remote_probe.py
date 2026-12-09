@@ -1,0 +1,10 @@
+import json, urllib.request
+op = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+w = json.loads(op.open('http://127.0.0.1:8777/weather', timeout=15).read().decode('utf-8'))
+print('ok', w.get('ok'), 'err', w.get('err'))
+print('city', w['location']['city'], w['location']['region'])
+print('current', w['current']['temperature_c'], w['current']['weather_text'], w['current']['humidity_pct'])
+print('air', w['air']['pm2_5'], w['air']['pm10'], w['air']['us_aqi'], w['air']['level'])
+print('hourly', len(w['hourly']))
+d = json.loads(op.open('http://127.0.0.1:8777/data', timeout=15).read().decode('utf-8'))
+print('sensors', len(d['items']), 'age', d['age'])

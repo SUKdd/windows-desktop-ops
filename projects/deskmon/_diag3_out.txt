@@ -1,0 +1,9 @@
+STEP1
+Add-Content : 文件“C:\Users\SKDD\_diag3_out.txt”正由另一进程使用，因此该进程无法访问此文件。
+所在位置 C:\Users\SKDD\_diag3.ps1:1 字符: 1
++ Add-Content C:\Users\SKDD\_diag3_out.txt 'PS1-FILE-RAN'
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : WriteError: (C:\Users\SKDD\_diag3_out.txt:String) [Add-Content], IOException
+    + FullyQualifiedErrorId : GetContentWriterIOError,Microsoft.PowerShell.Commands.AddContentCommand
+ 
+RC=0

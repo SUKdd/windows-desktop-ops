@@ -1,0 +1,3 @@
+@echo off
+chcp 936 >nul
+start "DESKMON" "C:\Users\SKDD\Desktop\?????-????.bat"
